@@ -20,13 +20,13 @@ export const CATEGORIES: Category[] = [
   { slug: 'art', name: 'Art', template: 'image' },
   { slug: 'pinball', name: 'Pinball', template: 'image' },
   { slug: 'music', name: 'Music', template: 'media' },
-  { slug: 'projects', name: 'Projects', template: 'image-text' },
-  { slug: 'photography', name: 'Photography', short: 'Photo', template: 'image' },
-  { slug: 'writing', name: 'Writing', template: 'long' },
   {
     slug: 'the-grocer', name: 'The Grocer', short: 'Grocer', template: 'image-text',
     home: ['cut-watermelon', 'lemon', 'buddhas-hand-at-the-g40'],
   },
+  { slug: 'photography', name: 'Photography', short: 'Photo', template: 'image' },
+  { slug: 'writing', name: 'Writing', template: 'long' },
+  { slug: 'projects', name: 'Projects', template: 'image-text' },
 ];
 
 export const CATEGORY_SLUGS = CATEGORIES.map((c) => c.slug) as [string, ...string[]];

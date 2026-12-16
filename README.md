@@ -23,7 +23,7 @@ To see it before publishing, run `npm run dev` and open http://localhost:4321. D
 ---
 title: "Rebuilding the Taxi backbox"
 date: 2026-12-20T14:00:00
-category: "pinball"      # art, pinball, music, projects, photography, writing, the-grocer
+category: "pinball"      # art, pinball, music, the-grocer, photography, writing, projects
 template: "image-text"   # optional, see below
 tags: ["taxi", "backbox"]
 cover: /media/2026/12/IMG_1234.jpg   # optional

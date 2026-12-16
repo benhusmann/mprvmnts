@@ -16,7 +16,7 @@ Replace Ben's WordPress site (mprvmnts.com) with a static site he can update a f
 
 ## Decisions Ben made for the redesign
 
-- **Seven categories, one per post** (`category:`), in this order: 01 Art · 02 Pinball · 03 Music · 04 Projects · 05 Photography · 06 Writing · 07 The Grocer. The phone nav is two rows of four squares; the eighth is Archive. Defined in `src/data/categories.ts`.
+- **Seven categories, one per post** (`category:`), in this order: 01 Art · 02 Pinball · 03 Music · 04 The Grocer · 05 Photography · 06 Writing · 07 Projects. The phone nav is two rows of four squares; the eighth is Archive. Defined in `src/data/categories.ts`.
   - "Land" in the design handoff was renamed **Projects**.
   - **Photography** was added. To keep eight tiles, Lists became part of Music (`category: music`, `template: list`).
   - Old categories are gone: landscape and obverstraction went to Art, poetry and cooking to Writing.

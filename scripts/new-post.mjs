@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const CATS = ['art', 'pinball', 'music', 'projects', 'photography', 'writing', 'the-grocer'];
+const CATS = ['art', 'pinball', 'music', 'the-grocer', 'photography', 'writing', 'projects'];
 const [title, category = 'writing'] = process.argv.slice(2);
 if (!title || !CATS.includes(category)) {
   console.log(`Usage: npm run new "Post title" <category>\nCategories: ${CATS.join(', ')}`);
