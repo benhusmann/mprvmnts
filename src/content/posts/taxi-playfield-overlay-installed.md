@@ -1,7 +1,7 @@
 ---
 title: "Taxi playfield overlay installed"
 date: 2017-01-09T13:05:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "playfield-overlay", "taxi"]
 cover: "/media/2025/03/155689681700.jpg"
 ---

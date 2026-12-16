@@ -1,7 +1,7 @@
 ---
 title: "Taxi speaker panel mod"
 date: 2017-03-19T12:09:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "speaker-panel", "taxi"]
 cover: "/media/2025/03/158613149510-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Making metal look great"
 date: 2016-09-18T14:34:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/149244554840_0.jpg"
 ---

@@ -1,0 +1,61 @@
+---
+// The newest post, big, at the top of home. Its shape follows its template.
+import Pic from './Pic.astro';
+import { templateOf, coverOf, imagesOf, excerpt, readTime, poemOf, catOf, catNum, fmtDate, videosOf, mediaInfo, type Post } from '../lib/site';
+
+interface Props { post: Post }
+const { post } = Astro.props;
+const d = post.data;
+const t = templateOf(post);
+const url = `/${post.id}/`;
+const cover = coverOf(post);
+const imgs = imagesOf(post);
+const poem = t === 'short' ? poemOf(post, 12) : null;
+const video = videosOf(post)[0];
+const poster = video ? mediaInfo(video)?.poster : undefined;
+const c = catOf(post);
+const total = d.entries?.length ? d.entries.at(-1)!.num.split('-').pop() : '';
+const textOnly = !poem && (!cover || t === 'long' || t === 'short');
+---
+<section class="latest wrap g12" aria-label="Latest post">
+  <div class="latest-label">
+    <p class="meta"><span class="num">Latest</span>  ·  {c.name} · {fmtDate(d.date)}</p>
+    <p class="desk-label">Latest</p>
+    <p class="meta desk-only">{fmtDate(d.date)} · <span class="num">{catNum(c)}</span> {c.name}</p>
+  </div>
+
+  {poem ? (
+    <a class="plain latest-text" href={url}><p class="poem">{poem}</p><p class="meta">{d.title}</p></a>
+  ) : textOnly ? (
+    <div class="latest-text">
+      <a class="plain" href={url}><h2 class="latest-title">{d.title}</h2></a>
+      <p class="standfirst">{excerpt(post, 260)}</p>
+      <p class="meta">{readTime(post)} min read</p>
+      <div class="btns"><a class="btn primary" href={url}>Read <span aria-hidden="true">→</span></a></div>
+    </div>
+  ) : (
+    <>
+      <a class="plain latest-media" href={url}>
+        {poster ? (
+          <div class="poster"><img src={poster} alt="" width="800" height="450" fetchpriority="high" /><span class="play" aria-hidden="true"></span></div>
+        ) : (
+          <Pic src={cover!.src} eager sizes="(min-width: 1024px) 30vw, 100vw" ratio={t === 'list' || t === 'media' ? '1/1' : undefined} />
+        )}
+      </a>
+      <div class="latest-text">
+        {t === 'list' ? (
+          <a class="plain" href={url}><h2 class="list-title"><span class="big-num acc">{total}</span><span class="from">from {d.year}</span></h2></a>
+        ) : (
+          <a class="plain" href={url}><h2 class="latest-title small">{d.title}</h2></a>
+        )}
+        <p class="standfirst">{excerpt(post, 220)}</p>
+        {t !== 'list' && imgs.length > 1 && <p class="meta">{imgs.length} images{video && ' · video'}</p>}
+        <div class="btns">
+          <a class="btn primary" href={url}>{t === 'list' ? 'Read the list' : 'Open'} <span aria-hidden="true">→</span></a>
+          {t === 'list' && d.mix?.url && <a class="btn" href={d.mix.url}>Play the mix{d.mix.minutes && <span class="meta desk-only-i"> · {d.mix.minutes} min</span>}</a>}
+          {d.bandcamp && <a class="btn" href={d.bandcamp}>Listen on Bandcamp ↗</a>}
+        </div>
+      </div>
+    </>
+  )}
+</section>

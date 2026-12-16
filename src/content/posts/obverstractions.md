@@ -1,7 +1,8 @@
 ---
 title: "Obverstractions"
 date: 2020-11-02T17:01:13
-categories: ["art", "obverstraction"]
+category: "art"
+template: "image-text"
 tags: ["abstract", "abstract-art", "abstraction", "acrylic", "art", "color", "experiment", "improvisation", "nature", "painting", "study", "wonder"]
 cover: "/media/2020/11/obverstraction_2.png"
 ---

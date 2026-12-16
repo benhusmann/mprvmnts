@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: underside completed"
 date: 2016-09-15T13:46:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150433778750_4.jpg"
 ---

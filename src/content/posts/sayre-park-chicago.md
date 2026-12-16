@@ -1,7 +1,7 @@
 ---
 title: "Sayre Park, Chicago"
 date: 2019-04-05T00:04:24
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "chicago", "gouache", "landscape", "painting", "paper", "sayre-park", "tiny-landscapes", "tiny-paintings", "urban"]
 cover: "/media/2020/01/20190404_223555-01-01.jpg"
 ---

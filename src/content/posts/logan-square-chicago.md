@@ -1,7 +1,7 @@
 ---
 title: "Logan Square, Chicago"
 date: 2019-04-11T17:25:40
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "chicago", "gouache", "landscape", "logan-square", "painting", "paper", "tiny-landscapes", "tiny-paintings", "urban"]
 cover: "/media/2020/01/20190410_215005-01.jpg"
 ---

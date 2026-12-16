@@ -1,0 +1,33 @@
+---
+// The type-only index, grouped by year (the "Home B" screen). Used for
+// /archive/, each category page and each tag page.
+import Base from '../layouts/Base.astro';
+import { catOf, catNum, fmtMon, imagesOf, videosOf, youtubeOf, year, type Post } from '../lib/site';
+
+interface Props { posts: Post[]; allCount: number; current: string; title: string; heading?: string }
+const { posts, allCount, current, title, heading } = Astro.props;
+const years = [...new Set(posts.map((p) => year(p.data.date)))];
+const extra = (p: Post) => {
+  const n = imagesOf(p).length;
+  return [n > 1 && `${n} img`, (videosOf(p).length || youtubeOf(p).length) && 'video'].filter(Boolean).join(' · ');
+};
+---
+<Base title={title} current={current} allCount={allCount} meta={`${heading ?? 'Archive'} · ${posts.length} posts`}>
+  <div class="archive wrap g12">
+    <h1 class="archive-h">{heading ?? 'Archive'}<span class="meta"> · {posts.length} posts</span></h1>
+    <div class="archive-list">
+      {years.map((y) => (
+        <section>
+          <h2 class="yr">{y}</h2>
+          {posts.filter((p) => year(p.data.date) === y).map((p) => (
+            <a class="row plain" href={`/${p.id}/`}>
+              <span class="meta num">{catNum(catOf(p))}</span>
+              <span>{p.data.title}{extra(p) && <span class="meta"> · {extra(p)}</span>}</span>
+              <span class="meta">{fmtMon(p.data.date)}</span>
+            </a>
+          ))}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

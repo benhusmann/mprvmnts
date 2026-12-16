@@ -1,7 +1,7 @@
 ---
 title: "Rebuilding Spanish Eyes pops"
 date: 2016-03-07T15:36:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "pop-bumpers", "spanish-eyes"]
 cover: "/media/2025/03/140670792455.jpg"
 ---

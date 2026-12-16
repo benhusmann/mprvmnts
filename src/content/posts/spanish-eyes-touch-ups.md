@@ -1,7 +1,7 @@
 ---
 title: "Spanish Eyes: playfield touch ups"
 date: 2016-02-27T16:02:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield-restoration", "spanish-eyes"]
 cover: "/media/2025/03/140135913395_0.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "The Grocer: first works"
 date: 2007-07-10T20:44:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "chicago", "fruit", "grocer", "painting", "paste-up", "street-art", "the-grocer", "vegetables"]
 cover: "/media/2007/07/red-onions-context_542681803_o-768x1024-1.png"
 ---

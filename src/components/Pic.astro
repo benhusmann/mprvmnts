@@ -1,0 +1,24 @@
+---
+// One image from /media: WebP srcset, real width/height, a --ph placeholder
+// while it loads. `ratio` crops it to a shape (e.g. "4/5"); without it the
+// image keeps its own proportions.
+import { sized, srcset, mediaInfo } from '../lib/site';
+
+interface Props { src: string; alt?: string; sizes: string; ratio?: string; eager?: boolean; class?: string; size?: 400 | 800 | 1600 }
+const { src, alt = '', sizes, ratio, eager = false, class: cls, size = 800 } = Astro.props;
+const info = mediaInfo(src);
+const set = srcset(src);
+---
+<div class:list={['ph', cls]} style={ratio ? `aspect-ratio:${ratio}` : info ? `aspect-ratio:${info.w}/${info.h}` : undefined}>
+  <img
+    src={sized(src, size)}
+    srcset={set || undefined}
+    sizes={set ? sizes : undefined}
+    width={info?.w}
+    height={info?.h}
+    alt={alt}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchpriority={eager ? 'high' : undefined}
+    decoding="async"
+  />
+</div>

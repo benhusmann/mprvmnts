@@ -1,4 +1,26 @@
-# Old WordPress URLs (Cloudflare Pages and Netlify both read this file)
+# Old WordPress URLs (Cloudflare and Netlify both read this file). First match wins.
 /feed              /rss.xml        301
 /feed/             /rss.xml        301
 /wp-content/uploads/*  /media/:splat  301
+
+# Old category pages -> the new top-level category pages
+/category/art/landscape        /art/          301
+/category/art/landscape/*      /art/          301
+/category/art/the-grocer       /the-grocer/   301
+/category/art/the-grocer/*     /the-grocer/   301
+/category/art/obverstraction   /art/          301
+/category/art/obverstraction/* /art/          301
+/category/art                  /art/          301
+/category/art/*                /art/          301
+/category/pinball              /pinball/      301
+/category/pinball/*            /pinball/      301
+/category/music                /music/        301
+/category/music/*              /music/        301
+/category/poetry               /writing/      301
+/category/poetry/*             /writing/      301
+/category/cooking              /writing/      301
+/category/cooking/*            /writing/      301
+/category/*                    /archive/      301
+
+# Home page pagination is gone; everything is in the archive
+/page/*            /archive/       301

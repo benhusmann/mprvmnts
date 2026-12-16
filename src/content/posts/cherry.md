@@ -1,7 +1,7 @@
 ---
 title: "Cherry"
 date: 2007-06-29T08:46:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "cherry", "painting", "paste-up", "street-art", "the-grocer", "vegan"]
 cover: "/media/2025/08/2007-06JUN_cherryjpg_1477879541_o.jpg"
 ---

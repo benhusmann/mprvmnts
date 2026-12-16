@@ -1,75 +1,100 @@
 ---
 title: "20 from 2018"
 date: 2019-02-20T23:33:36
-categories: ["music"]
+category: "music"
+template: "list"
 tags: ["best-of", "compilation", "list", "mixtape", "music"]
 cover: "/media/2019/02/twentyfrom18.jpg"
-description: "I've put together a mix of the twenty best songs I heard first in 2018. From hip hop to indie rock, folk, instrumental, and R&B—it's a diverse mix of tunes that resonated with me."
+excerpt: "I've put together a mix of the twenty best songs I heard first in 2018. From hip hop to indie rock, folk, instrumental, and R&B—it's a diverse mix of tunes that resonated with me."
+year: 2018
+mix:
+  service: spotify
+  url: "https://open.spotify.com/playlist/2zFltA2rWDKxmPO08O940M"
+  genres: "hip hop, indie rock, folk"
+entries:
+  - num: "1"
+    title: "The Man Who Has Everything"
+    artist: "Chance the Rapper"
+    lyric: "please, man, we need some freeze pops"
+  - num: "2"
+    title: "Need A Little Time"
+    artist: "Courtney Barnett"
+    lyric: "I’m sorry that I lost my patience. you deserve better, It’s true"
+  - num: "3"
+    title: "The Return"
+    artist: "Logic"
+    lyric: "And all that superficial shit you love I’m just not into"
+  - num: "4"
+    title: "everything (feat. The-Dream & Kanye West)"
+    artist: "Nas"
+    lyric: "See cause you’ve never been the same as anyone else, don’t think the same as everyone else"
+  - num: "5"
+    title: "Lifting You"
+    artist: "Michael Blume"
+    lyric: "You gotta trust your insides, you gotta fuck with your own shine"
+  - num: "6"
+    title: "These Days"
+    artist: "Manwolves"
+    lyric: "I am getting so tough, but it’s getting so rough"
+  - num: "7"
+    title: "Loading Zones"
+    artist: "Kurt Vile"
+    lyric: "Cause I walk the beat like I’m the mayor of some god-forsaken town"
+  - num: "8"
+    title: "Thinking About Leaving"
+    artist: "Mooneye"
+    lyric: "I’ve seen it all before my eyes"
+  - num: "9"
+    title: "C'est La Vie No.2"
+    artist: "Phosphorescent"
+    lyric: "I don’t wait up for days for your voice to answer to me no more."
+  - num: "10"
+    title: "Fall Apart"
+    artist: "Scott Orr"
+    lyric: "I still feel like i did when we were just starting out"
+  - num: "11"
+    title: "If The Car Beside You Moves Ahead"
+    artist: "James Blake"
+    lyric: "as much as it feels as though (as though) your dead (dead)"
+  - num: "12"
+    title: "Fly"
+    artist: "Low"
+    lyric: "I don’t know, and I don’t mind"
+  - num: "13"
+    title: "Cómo Me Quieres"
+    artist: "Khruangbin"
+  - num: "14"
+    title: "Quand on arrive en ville"
+    artist: "Fhin"
+    lyric: "On prend tout c'qu'on peut prend en attendant, Quand on arrive en"
+  - num: "15"
+    title: "Nanã"
+    artist: "Polo & Pan"
+  - num: "16"
+    title: "What the Hell"
+    artist: "So Percussion"
+  - num: "17"
+    title: "Pay No Mind"
+    artist: "Beach House"
+    lyric: "Not dumber just a little bit older"
+  - num: "18"
+    title: "Gonna Love Me"
+    artist: "Teyana Taylor"
+    lyric: "I’m sorry if I made you feel less than you are"
+  - num: "19"
+    title: "Parking Lot"
+    artist: "Anderson .Paak"
+    lyric: "Alone in my own thoughts, enough is enough"
+  - num: "20"
+    title: "Reborn"
+    artist: "KIDS SEE GHOSTS"
+    lyric: "Had so much on mind, i didn’t know where to go"
 ---
 
 From 2004 to 2008 it was my habit to make a compilation of the twenty best songs I heard *first* during that year. After nearly ten years off, the music I heard in 2018 inspired me enough to put the work into making a new mix. This year, rather than linking each mp3 individually I’ve decided to present it as a single mp3 *(link removed in 2020, [contact me](mailto:ben@mprvmnts.com) if you'd like a copy)*.
-
-![](/media/2019/02/twentyfrom18.jpg)
 
 As i was whittling the list down from about 80 contenders, I noticed that lyrics played a big role in what made the cut. 2018 has been a rough year for me, full of change and hardships as well as personal leaps. Nearly all of these songs are ones that resonated with my emotional landscape in some way, and I find every one of these songs sonically engaging. The track-list below includes my favorite lyric from each song.
 
 I hope you’ll download and listen and tell me what you think.
 
 [**Listen to "20 from 2018" on spotify**](https://open.spotify.com/playlist/2zFltA2rWDKxmPO08O940M?si=I1aQ-P7BS3u_8tTpqhAhJQ)
-
-**1. The Man Who Has Everything** - Chance the Rapper
-*“please, man, we need some freeze pops”*
-
-**2. Need A Little Time** - Courtney Barnett
-*“I’m sorry that I lost my patience. you deserve better, It’s true”*
-
-**3. The Return** - Logic
-*“And all that superficial shit you love I’m just not into”*
-
-**4. everything**(feat. The-Dream & Kanye West) - Nas
-*“See cause you’ve never been the same as anyone else, don’t think the same as everyone else”*
-
-**5. Lifting You** - Michael Blume
-*“You gotta trust your insides, you gotta fuck with your own shine”*
-
-**6. These Days** - Manwolves
-*“I am getting so tough, but it’s getting so rough”*
-
-**7. Loading Zones** - Kurt Vile
-*“Cause I walk the beat like I’m the mayor of some god-forsaken town”*
-
-**8. Thinking About Leaving** - Mooneye
-*“I’ve seen it all before my eyes”*
-
-**9. C'est La Vie No.2** - Phosphorescent
-*“I don’t wait up for days for your voice to answer to me no more.”*
-
-**10. Fall Apart** - Scott Orr
-*“I still feel like i did when we were just starting out”*
-
-**11. If The Car Beside You Moves Ahead**- James Blake
-*“as much as it feels as though (as though) your dead (dead)”*
-
-**12. Fly** - Low
-*“I don’t know, and I don’t mind”*
-
-**13. Cómo Me Quieres** - Khruangbin
-
-**14. Quand on arrive en ville** - Fhin
-*“On prend tout c'qu'on peut prend en attendant, Quand on arrive en”*
-
-**15. Nanã**- Polo & Pan
-
-**16. What the Hell**- So Percussion
-
-**17. Pay No Mind** - Beach House
-*“Not dumber just a little bit older”*
-
-**18. Gonna Love Me** - Teyana Taylor
-*“I’m sorry if I made you feel less than you are”*
-
-**19. Parking Lot**- Anderson .Paak
-*“Alone in my own thoughts, enough is enough”*
-
-**20. Reborn** - KIDS SEE GHOSTS
-*“Had so much on mind, i didn’t know where to go”*

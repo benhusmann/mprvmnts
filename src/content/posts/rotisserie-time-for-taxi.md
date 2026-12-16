@@ -1,7 +1,7 @@
 ---
 title: "Rotisserie time for Taxi"
 date: 2015-10-25T10:20:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "taxi"]
 cover: "/media/2015/10/131862812945-1024x1024-1.jpg"
 ---

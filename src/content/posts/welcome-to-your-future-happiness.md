@@ -1,10 +1,10 @@
 ---
 title: "Welcome To Your Future Happiness"
 date: 2026-04-28T11:52:28
-categories: ["music"]
+category: "music"
 tags: ["guitar", "music", "song", "songwriting"]
 cover: "/media/2026/04/happiness_horiz-scaled.png"
-description: "After finally getting around to releasing some new tunes, I wanted to package together the few songs I wrote during the lockdown days. I posted these to YouTube back in the day but I always planned on including them in a larger release. Five years later and I think they stand on their own, and belong together."
+excerpt: "After finally getting around to releasing some new tunes, I wanted to package together the few songs I wrote during the lockdown days. I posted these to YouTube back in the day but I always planned on including them in a larger release. Five years later and I think they stand on their own, and belong together."
 ---
 
 After finally getting around to releasing some new tunes (see "[LOCAL MUSIC](/local-music/)") I wanted to package together the few songs I wrote during the lockdown days. I posted these to YouTube back in the day but I always planned on including them in a larger release. Five years later and I think they stand on their own, and belong together.

@@ -1,10 +1,11 @@
 ---
 title: "The Invitation"
 date: 2020-08-09T13:35:49
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["chicago", "personal-writing", "poem", "poetry", "sunrise"]
 cover: "/media/2020/08/invitation.png"
-description: "I came back to watch the glowing magenta lift off, hungover with grief and hungry to feel loved."
+excerpt: "I came back to watch the glowing magenta lift off, hungover with grief and hungry to feel loved."
 ---
 
 **The Invitation**

@@ -1,7 +1,7 @@
 ---
 title: "Buyukada, Turkey"
 date: 2019-04-08T00:16:54
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "buyukada", "gouache", "landscape", "painting", "paper", "tiny-landscapes", "turkey", "waves"]
 cover: "/media/2020/01/20190407_204346-01.jpeg"
 ---

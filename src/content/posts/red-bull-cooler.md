@@ -1,7 +1,7 @@
 ---
 title: "Red Bull Cooler"
 date: 2014-04-18T20:57:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "apple", "art", "asparagus", "bananas", "cooler", "painting", "red-bull", "the-grocer"]
 cover: "/media/2025/08/2014-canvasCooler.jpg"
 ---

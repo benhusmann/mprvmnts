@@ -1,9 +1,9 @@
 ---
 title: "Good in 10 (2023 version)"
 date: 2023-11-02T13:01:41
-categories: ["music"]
+category: "music"
 tags: ["2023", "best-of", "best-of-list", "music"]
-description: "Good in 10 is a playlist of ten songs that together paint a picture of what “good music” is to me. Created on Nov 1, 2023."
+excerpt: "Good in 10 is a playlist of ten songs that together paint a picture of what “good music” is to me. Created on Nov 1, 2023."
 ---
 
 Over the last few weeks I’ve attempted to create a playlist of ten songs (including one from 2023) that together paint a picture of what “good music” is to me. It was a lot harder to put together than I thought it would be, and I’m sure that I’d end up with a different list if I did it again next year.

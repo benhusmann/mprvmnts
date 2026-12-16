@@ -1,7 +1,7 @@
 ---
 title: "Space Mission playfield: wet sand, cut, and polish!"
 date: 2015-12-12T08:21:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "pinball", "pinball-restoration", "playfield-restoration"]
 cover: "/media/2025/03/135031676275.jpg"
 ---

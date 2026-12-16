@@ -1,7 +1,8 @@
 ---
 title: "Surf Champ - before & after photos"
 date: 2015-06-04T12:34:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["before-and-after", "gottlieb", "pinball", "pinball-restoration", "surf-champ"]
 cover: "/media/2025/03/122973934590_1.jpg"
 ---

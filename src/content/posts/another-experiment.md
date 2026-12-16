@@ -1,7 +1,7 @@
 ---
 title: "Another experiment"
 date: 2020-02-09T15:16:33
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "landscape", "painting"]
 cover: "/media/2020/02/3DA6298C-B997-449F-9081-299BDEC6C9F0.jpeg"
 ---

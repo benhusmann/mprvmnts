@@ -1,7 +1,8 @@
 ---
 title: "First repairs on Spanish Eyes"
 date: 2016-01-31T08:12:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["pinball", "pinball-restoration", "spanish-eyes"]
 ---
 

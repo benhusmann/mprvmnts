@@ -1,7 +1,7 @@
 ---
 title: "Wildcat Canyon"
 date: 2019-06-08T18:46:01
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "california", "friendscapes", "gouache", "hills", "landscape", "painting", "paper", "tiny-landscapes", "wildcat-canyon"]
 cover: "/media/2020/01/ADD763FE-232C-4590-A678-EBF601CB218B.jpg"
 ---

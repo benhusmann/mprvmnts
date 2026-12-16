@@ -1,7 +1,7 @@
 ---
 title: "Surf Champ drop target rebuild"
 date: 2016-09-20T13:56:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["drop-targets", "em", "pinball", "surf-champ"]
 cover: "/media/2025/03/150712700970_0.jpg"
 ---

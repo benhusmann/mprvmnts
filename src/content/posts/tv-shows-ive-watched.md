@@ -1,6 +1,7 @@
 ---
 title: "TV shows I've watched"
 date: 2024-11-15T15:51:23
+category: "writing"
 draft: true
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Polishing stuff can be fun"
 date: 2017-05-31T15:09:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "pinball", "polishing", "shooter", "team-one"]
 cover: "/media/2025/03/161277400620-scaled.jpg"
 ---

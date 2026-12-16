@@ -1,7 +1,7 @@
 ---
 title: "Zizzle Pirates & Taxi"
 date: 2015-09-13T11:22:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "taxi", "zizzle"]
 cover: "/media/2025/03/129044204035_1.jpg"
 ---

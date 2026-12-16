@@ -1,7 +1,7 @@
 ---
 title: "Sunset, Istanbul"
 date: 2019-04-21T18:08:59
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "istanbul", "landscape", "painting", "paper", "sunset", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/IMG_20190420_233755_901.jpg"
 ---

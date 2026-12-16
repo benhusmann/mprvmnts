@@ -1,0 +1,127 @@
+---
+// One category's section on the desktop home page. Each category has its own
+// pattern (design handoff §3); the Latest post is never repeated here.
+import Pic from './Pic.astro';
+import { catNum, catUrl, coverOf, imagesOf, excerpt, fmtMonth, year, templateOf, videosOf, youtubeOf, type Post } from '../lib/site';
+import type { Category } from '../data/categories';
+
+interface Props { cat: Category; posts: Post[] }
+const { cat, posts } = Astro.props;
+const url = (p: Post) => `/${p.id}/`;
+const n = (p: Post) => imagesOf(p).length;
+const imgsMeta = (p: Post) => [fmtMonth(p.data.date), n(p) > 1 && `${n(p)} images`].filter(Boolean).join(' · ');
+// A category can hand-pick its home page posts (categories.ts `home`); otherwise the newest with a picture.
+const picked = (cat.home ?? []).map((slug) => posts.find((p) => p.id === slug)).filter((p): p is Post => !!p && !!coverOf(p));
+const withImg = picked.length ? picked : posts.filter((p) => coverOf(p));
+const lists = posts.filter((p) => templateOf(p) === 'list').sort((a, b) => (b.data.year ?? 0) - (a.data.year ?? 0));
+const music = posts.filter((p) => templateOf(p) !== 'list');
+const hasVideo = (p: Post) => videosOf(p).length > 0 || youtubeOf(p).length > 0;
+---
+<section class="sec wrap g12">
+  <div class="lab">
+    <p class="meta num">{catNum(cat)}</p>
+    <h2>{cat.name}</h2>
+    <a class="meta ink all" href={catUrl(cat)}>All {cat.name.toLowerCase()} →</a>
+  </div>
+
+  {(cat.slug === 'art') && (
+    <>
+      {withImg[0] && (
+        <a class="plain c4-5" href={url(withImg[0])}>
+          <Pic src={coverOf(withImg[0])!.src} sizes="35vw" ratio="1/1" />
+          <p class="t">{withImg[0].data.title}</p><p class="meta">{imgsMeta(withImg[0])}</p>
+        </a>
+      )}
+      <div class="c9-4 stack">
+        {withImg.slice(1, 3).map((p) => (
+          <a class="plain" href={url(p)}><Pic src={coverOf(p)!.src} sizes="28vw" ratio="3/2" /><p class="t">{p.data.title}</p><p class="meta">{imgsMeta(p)}</p></a>
+        ))}
+      </div>
+    </>
+  )}
+
+  {cat.slug === 'pinball' && (
+    <>
+      {withImg[0] && (
+        <a class="plain c4-6" href={url(withImg[0])}>
+          <div class="poster-wrap">
+            <Pic src={coverOf(withImg[0])!.src} sizes="45vw" ratio="16/9" />
+            {hasVideo(withImg[0]) && <span class="play" aria-hidden="true"></span>}
+          </div>
+          <p class="t">{withImg[0].data.title}</p>
+          <p class="meta">{[imgsMeta(withImg[0]), hasVideo(withImg[0]) && 'video'].filter(Boolean).join(' · ')}</p>
+        </a>
+      )}
+      <div class="c10-3 textlist">
+        {posts.filter((p) => p !== withImg[0]).slice(0, 4).map((p) => (
+          <a class="plain" href={url(p)}><p class="meta">{fmtMonth(p.data.date)}</p><p class="t">{p.data.title}</p></a>
+        ))}
+      </div>
+    </>
+  )}
+
+  {cat.slug === 'music' && (
+    <div class="c4-9">
+      <div class="three">
+        {music.slice(0, 3).map((p) => (
+          <a class="plain music-row" href={url(p)}>
+            {coverOf(p) ? <Pic src={coverOf(p)!.src} sizes="96px" size={400} ratio="1/1" class="cover96" /> : <span class="cover96 nocover" aria-hidden="true">♪</span>}
+            <span><span class="meta">{p.data.music_kind && (p.data.music_kind === 'share' ? 'Share · ' : 'Mine · ')}{fmtMonth(p.data.date)}</span><span class="t">{p.data.title}</span>
+              {p.data.bandcamp && <span class="meta ink">Bandcamp ↗</span>}</span>
+          </a>
+        ))}
+      </div>
+      {lists.length > 0 && (
+        <>
+          <div class="sub-head"><span class="meta">Year-end lists</span><a class="meta ink" href="/tag/list/">All lists →</a></div>
+          <div class="three">
+            {lists.slice(0, 3).map((p) => (
+              <a class="plain" href={url(p)}>
+                {coverOf(p) && <Pic src={coverOf(p)!.src} sizes="25vw" ratio="1/1" />}
+                <p class="t">{p.data.title}</p>
+                <p class="meta">{[p.data.mix?.genres, p.data.mix?.minutes && `${p.data.mix.minutes} min`].filter(Boolean).join(' · ')}</p>
+              </a>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  )}
+
+  {(cat.slug === 'projects' || cat.slug === 'photography') && (
+    <div class="c4-9 four">
+      {posts.slice(0, 4).map((p) => (
+        <a class="plain" href={url(p)}>
+          {coverOf(p) ? <Pic src={coverOf(p)!.src} sizes="20vw" ratio={cat.slug === 'photography' ? '4/5' : '1/1'} /> : <div class="tile-text">{p.data.title}</div>}
+          {coverOf(p) && <p class="t">{p.data.title}</p>}
+          <p class="meta">{coverOf(p) ? imgsMeta(p) : year(p.data.date)}</p>
+        </a>
+      ))}
+    </div>
+  )}
+
+  {cat.slug === 'writing' && (
+    <>
+      {posts[0] && (
+        <a class="plain c4-5" href={url(posts[0])}>
+          <p class="meta">{fmtMonth(posts[0].data.date)}</p>
+          <h3 class="w-title">{posts[0].data.title}</h3>
+          <p class="lede">{excerpt(posts[0], 220)}</p>
+        </a>
+      )}
+      <div class="c9-4 textlist">
+        {posts.slice(1, 6).map((p) => (
+          <a class="plain" href={url(p)}><p class="meta">{fmtMonth(p.data.date)}</p><p class="t">{p.data.title}</p></a>
+        ))}
+      </div>
+    </>
+  )}
+
+  {cat.slug === 'the-grocer' && (
+    <div class="c4-9 three">
+      {withImg.slice(0, 3).map((p) => (
+        <a class="plain" href={url(p)}><Pic src={coverOf(p)!.src} sizes="25vw" ratio="3/2" /><p class="t">{p.data.title}</p><p class="meta">{imgsMeta(p)}</p></a>
+      ))}
+    </div>
+  )}
+</section>

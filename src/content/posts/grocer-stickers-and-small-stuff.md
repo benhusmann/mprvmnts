@@ -1,7 +1,7 @@
 ---
 title: "Grocer stickers and small stuff"
 date: 2007-10-03T10:03:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "imaginary-fruit", "painting", "paste-up", "sticker", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-imaginaryfruitstickers071107jpg_1478732540_o-scaled.jpg"
 ---

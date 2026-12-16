@@ -1,7 +1,7 @@
 ---
 title: "Updating Star Wars code"
 date: 2018-08-28T20:44:20
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "star-wars", "stern"]
 cover: "/media/2020/01/177519102615_1-scaled.jpg"
 ---

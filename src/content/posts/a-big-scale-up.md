@@ -1,7 +1,8 @@
 ---
 title: "A big scale-up"
 date: 2020-02-28T19:31:15
-categories: ["art", "landscape"]
+category: "art"
+template: "image-text"
 tags: ["acrylic", "art", "colorado", "drawing", "landscape", "mountain", "painting", "process"]
 cover: "/media/2020/02/IMG_5340.jpg"
 ---

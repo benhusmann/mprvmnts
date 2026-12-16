@@ -1,7 +1,7 @@
 ---
 title: "An apple for Big Horse"
 date: 2007-07-24T10:48:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["apple", "art", "big-horse", "chicago", "collab", "collaboration", "contextual", "painting", "paste-up", "street-art-2", "the-grocer"]
 cover: "/media/2025/08/2007-07JUL_bighorsejpg_1477878709_o-scaled.jpg"
 ---

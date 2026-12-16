@@ -1,7 +1,8 @@
 ---
 title: "Tree woes"
 date: 2020-01-12T21:33:29
-categories: ["art", "landscape"]
+category: "art"
+template: "image-text"
 tags: ["acrylic", "art", "landscape", "painting", "trees", "urban", "wood"]
 cover: "/media/2020/01/IMG_4936-1.jpg"
 ---

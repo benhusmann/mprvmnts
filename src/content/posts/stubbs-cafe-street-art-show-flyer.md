@@ -1,7 +1,7 @@
 ---
 title: "Stubbs Cafe - street art show flyer"
 date: 2007-08-31T11:46:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["flyer", "show", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-08AUG_chicago-street-art-show-on-friday_1277901566_o.jpg"
 ---

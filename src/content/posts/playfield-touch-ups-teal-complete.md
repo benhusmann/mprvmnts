@@ -1,7 +1,7 @@
 ---
 title: "Space Mission touch ups: teal complete"
 date: 2015-08-30T11:29:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/127994029865_1.jpg"
 ---

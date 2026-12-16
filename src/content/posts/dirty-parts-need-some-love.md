@@ -1,7 +1,7 @@
 ---
 title: "Dirty parts need some love"
 date: 2017-02-05T12:41:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["drop-targets", "flippers", "mechs", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/156831856480.jpg"
 ---

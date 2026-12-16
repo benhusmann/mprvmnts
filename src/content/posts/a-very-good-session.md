@@ -1,7 +1,7 @@
 ---
 title: "A very good painting session"
 date: 2020-02-23T06:45:13
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "colorado", "landscape", "mountain", "painting", "process", "sky-pond", "wood"]
 cover: "/media/2020/02/C071FC83-60CB-4E3B-8149-FDA7CCC3847E-scaled.jpeg"
 ---

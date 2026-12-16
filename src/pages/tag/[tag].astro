@@ -1,18 +1,14 @@
 ---
-import Base from '../../layouts/Base.astro';
-import PostGrid from '../../components/PostGrid.astro';
+import ArchivePage from '../../components/ArchivePage.astro';
 import { getPosts } from '../../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
   const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
-  return tags.map((tag) => ({ params: { tag }, props: { posts: posts.filter((p) => p.data.tags.includes(tag)) } }));
+  return tags.map((tag) => ({ params: { tag }, props: { tag } }));
 }
-const { tag } = Astro.params;
-const { posts } = Astro.props;
+const { tag } = Astro.props as { tag: string };
+const all = await getPosts();
+const posts = all.filter((p) => p.data.tags.includes(tag));
 ---
-<Base title={tag.replace(/-/g, ' ')}>
-  <h1 class="page-title">{tag.replace(/-/g, ' ')}</h1>
-  <p class="page-sub">{posts.length} {posts.length === 1 ? 'post' : 'posts'} tagged</p>
-  <PostGrid posts={posts} />
-</Base>
+<ArchivePage posts={posts} allCount={all.length} current="tag" title={`Tagged ${tag.replace(/-/g, ' ')}`} heading={`Tagged “${tag.replace(/-/g, ' ')}”`} />

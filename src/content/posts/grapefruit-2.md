@@ -1,7 +1,7 @@
 ---
 title: "Grapefruit"
 date: 2007-08-13T11:25:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "grapefruit", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-08AUG_grapefruitjpg_1477873609_o.jpg"
 ---

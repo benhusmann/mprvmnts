@@ -1,7 +1,7 @@
 ---
 title: "The Grocer @ Foursided Gallery"
 date: 2007-10-05T11:52:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["flyer", "foursided", "gallery", "painting", "pepper", "show", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-08AUG_grocer-show-promo-4x6_1287353526_o.jpg"
 ---

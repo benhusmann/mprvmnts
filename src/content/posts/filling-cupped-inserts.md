@@ -1,7 +1,7 @@
 ---
 title: "Filling cupped inserts"
 date: 2015-09-12T11:38:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "inserts", "pinball", "pinball-restoration", "playfield-restoration"]
 cover: "/media/2025/03/128950871400.jpg"
 ---

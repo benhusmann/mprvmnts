@@ -1,7 +1,8 @@
 ---
 title: "Sanctum repair and more"
 date: 2016-03-27T15:04:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "pinball-restoration", "sanctum", "sanctum-wear", "spanish-eyes"]
 cover: "/media/2025/03/141803700255_2.jpg"
 ---

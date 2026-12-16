@@ -1,7 +1,7 @@
 ---
 title: "Clear coating Space Mission"
 date: 2015-12-01T09:50:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/133845517960.jpg"
 ---

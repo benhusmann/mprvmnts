@@ -1,7 +1,7 @@
 ---
 title: "Mushrooms up high"
 date: 2007-08-22T11:03:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "mushroom", "painting", "paste-up", "shrooms", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-08AUG_shroomjpg_1478740840_o-scaled.jpg"
 ---

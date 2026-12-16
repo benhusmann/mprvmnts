@@ -1,7 +1,7 @@
 ---
 title: "Orange and Apple on panel"
 date: 2017-02-15T21:12:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "apple", "art", "map", "orange", "painting", "panel", "paste-up", "studio", "the-grocer"]
 cover: "/media/2025/08/2017-panel_orange-detail_33873398423_o.jpg"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Keeping Watch"
 date: 2021-05-23T13:25:07
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["art", "artist", "fatherhood", "poem", "poetry"]
-description: "A poem written about fatherhood."
+excerpt: "A poem written about fatherhood."
 ---
 
 Keeping Watch

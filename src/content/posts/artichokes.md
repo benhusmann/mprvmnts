@@ -1,6 +1,7 @@
 ---
 title: "Artichokes"
 date: 2007-06-11T14:12:00
+category: "the-grocer"
 cover: "/media/2025/08/2007-06JUN_artichokes-context_540977361_o.jpg"
 ---
 

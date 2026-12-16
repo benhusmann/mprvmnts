@@ -1,7 +1,7 @@
 ---
 title: "HBD (neon) to me!"
 date: 2016-07-14T14:40:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["neon", "pinball", "williams"]
 cover: "/media/2025/03/147424959640.jpg"
 ---

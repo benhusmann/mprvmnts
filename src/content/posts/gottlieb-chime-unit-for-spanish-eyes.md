@@ -1,7 +1,7 @@
 ---
 title: "Gottlieb chime unit for Spanish Eyes"
 date: 2016-03-18T15:52:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["chime-unit", "pinball", "spanish-eyes"]
 cover: "/media/2025/03/141279483210.jpg"
 ---

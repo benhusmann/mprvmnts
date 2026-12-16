@@ -1,7 +1,7 @@
 ---
 title: "Mutant Cucumber"
 date: 2008-04-20T12:17:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "cucumber", "mutant", "mutant-cucumber", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2008-mutant1-cucumber_2428632263_o.jpg"
 ---

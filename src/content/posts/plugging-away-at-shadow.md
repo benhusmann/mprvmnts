@@ -1,7 +1,7 @@
 ---
 title: "Plugging away at Shadow"
 date: 2016-02-07T16:10:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/03/138959032869_2-scaled.jpg"
 ---

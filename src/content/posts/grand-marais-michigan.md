@@ -1,7 +1,7 @@
 ---
 title: "Grand Marais, Michigan"
 date: 2019-04-10T00:24:40
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "grand-marais", "ice", "lake-superior", "landscape", "michigan", "painting", "shore", "tiny-landscapes", "tiny-paintings", "up", "up-michigan", "uppper-michigan"]
 cover: "/media/2020/01/IMG_20190409_202038_541.jpg"
 ---

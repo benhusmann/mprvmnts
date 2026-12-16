@@ -1,7 +1,7 @@
 ---
 title: "Red Onions"
 date: 2007-06-04T09:16:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "onion", "painting", "paste-up", "red-onion", "street-art-2", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_red-onions-in-context_529765678_o.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Cast Iron Skillet Pizza"
 date: 2022-04-26T12:44:42
-categories: ["cooking"]
+category: "writing"
 tags: ["cast-iron", "cast-iron-skillet", "pizza", "pizza-dough", "pizza-sauce", "recipe"]
 cover: "/media/2022/04/castironpizza.jpg"
 ---

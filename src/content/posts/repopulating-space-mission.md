@@ -1,7 +1,7 @@
 ---
 title: "Repopulating Space Mission"
 date: 2016-02-13T07:51:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration", "space-mission"]
 cover: "/media/2025/03/139259236195_1.jpg"
 ---

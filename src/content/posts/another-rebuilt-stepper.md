@@ -1,7 +1,7 @@
 ---
 title: "Another rebuilt stepper"
 date: 2017-05-30T16:45:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration", "stepper"]
 cover: "/media/2025/02/161262081200_0-scaled.jpg"
 ---

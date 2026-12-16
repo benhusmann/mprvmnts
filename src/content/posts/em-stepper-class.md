@@ -1,7 +1,7 @@
 ---
 title: "EM Stepper class"
 date: 2017-05-20T16:53:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration", "stepper"]
 cover: "/media/2025/02/160944018475_2-scaled.jpg"
 ---

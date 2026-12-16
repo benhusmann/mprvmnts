@@ -1,7 +1,7 @@
 ---
 title: "Taxi post puzzle: solved!"
 date: 2017-05-04T11:32:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "taxi"]
 cover: "/media/2025/03/160325892905_1-scaled.jpg"
 ---

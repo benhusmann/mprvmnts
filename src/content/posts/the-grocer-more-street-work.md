@@ -1,7 +1,7 @@
 ---
 title: "The Grocer: more street work"
 date: 2007-09-04T21:14:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "chicago", "fruit", "grocer", "painting", "paste-up", "street-art", "the-grocer", "vegetables"]
 cover: "/media/2020/02/single_cut-watermelon-context_5126329324_o.jpg"
 ---

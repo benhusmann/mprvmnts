@@ -1,10 +1,10 @@
 ---
 title: "Returning to painting"
 date: 2020-06-13T14:47:59
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "colorado", "landscape", "mountains", "painting", "paper"]
 cover: "/media/2020/06/img_7041-scaled.jpg"
-description: "Has it really been nearly four months since I started this painting? In this period of quarantine stress, lockdowns, social upheaval, and massive shifts in my daily life, I have been without the motivation to paint."
+excerpt: "Has it really been nearly four months since I started this painting? In this period of quarantine stress, lockdowns, social upheaval, and massive shifts in my daily life, I have been without the motivation to paint."
 ---
 
 ![](/media/2020/06/img_7041-scaled.jpg)

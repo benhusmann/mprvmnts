@@ -1,7 +1,7 @@
 ---
 title: "Finished painting Space Mission"
 date: 2015-09-10T11:36:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/128821833370_0.jpg"
 ---

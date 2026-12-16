@@ -1,6 +1,6 @@
 import rss from '@astrojs/rss';
 import type { APIContext } from 'astro';
-import { getPosts, excerpt, SITE } from '../lib/site';
+import { getPosts, excerpt, catOf, SITE } from '../lib/site';
 
 export async function GET(context: APIContext) {
   const posts = (await getPosts()).slice(0, 30);
@@ -13,7 +13,7 @@ export async function GET(context: APIContext) {
       pubDate: p.data.date,
       description: excerpt(p, 300),
       link: `/${p.id}/`,
-      categories: p.data.categories,
+      categories: [catOf(p).name],
     })),
   });
 }

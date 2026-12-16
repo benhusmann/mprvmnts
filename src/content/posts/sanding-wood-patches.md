@@ -1,7 +1,7 @@
 ---
 title: "Sanding wood patches"
 date: 2016-10-09T13:24:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "playfield-repair", "taxi"]
 cover: "/media/2025/03/151576383460_1.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Can't Ignore"
 date: 2023-06-20T14:08:00
-categories: ["music"]
+category: "music"
 tags: ["music", "song", "songwriting"]
 cover: "/media/2023/06/cant_ignore_news.jpg"
 ---

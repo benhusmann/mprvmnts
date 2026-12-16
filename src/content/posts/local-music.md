@@ -1,10 +1,10 @@
 ---
 title: "LOCAL MUSIC"
 date: 2026-04-29T10:53:25
-categories: ["music"]
+category: "music"
 tags: ["guitar", "music", "song", "songwriting"]
 cover: "/media/2026/04/local_music_horiz-2-scaled.png"
-description: "I recorded a few new songs this week and bundled them into aan EP called \"LOCAL MUSIC.\" These songs are the product of porch sitting at night and in the early morning, and I hope you'll liste"
+excerpt: "I recorded a few new songs this week and bundled them into aan EP called \"LOCAL MUSIC.\" These songs are the product of porch sitting at night and in the early morning, and I hope you'll liste"
 ---
 
 I recorded a few new songs this week and bundled them into an EP called "LOCAL MUSIC"

@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: pop stuff"
 date: 2016-09-11T14:14:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "pop-bumpers", "pops", "sinbad"]
 cover: "/media/2025/03/150292840650_2.jpg"
 ---

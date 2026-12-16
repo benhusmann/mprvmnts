@@ -1,7 +1,7 @@
 ---
 title: "Space Mission, (mostly) complete!"
 date: 2016-02-14T07:55:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/139322910890.jpg"
 ---
@@ -15,10 +15,6 @@ There are a couple of cosmetic blemishes and the issue with the clear coat splot
 <div class="gallery" style="--cols:2">
   <a href="/media/2025/03/139322910890.jpg"><img src="/media/2025/03/139322910890.jpg" alt="" loading="lazy"></a>
   <a href="/media/2025/03/139363208005_1.jpg"><img src="/media/2025/03/139363208005_1.jpg" alt="" loading="lazy"></a>
-</div>
-
-<div class="gallery" style="--cols:1">
-
 </div>
 
 Unfortunately when I plugged it in and tried playing a game I discovered that there must be a couple of playfield switches that need adjusting, the 10s and 100s are stuck on. Shouldn’t take me long to fix. Absolutely can’t wait to play this for real!

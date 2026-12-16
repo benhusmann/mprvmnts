@@ -2,6 +2,15 @@
 import Base from '../layouts/Base.astro';
 ---
 <Base title="Not found">
-  <h1 class="page-title">Nothing here</h1>
-  <p>That page doesn't exist anymore. Try the <a href="/archive/">archive</a> or the <a href="/">home page</a>.</p>
+  <div class="wrap g12 notfound">
+    <div class="nf">
+      <p class="n200">404</p>
+      <h1 class="post-title">Nothing here</h1>
+      <p class="lede">That page doesn't exist anymore. Try the <a href="/archive/">archive</a> or the <a href="/">home page</a>.</p>
+    </div>
+  </div>
 </Base>
+<style>
+  .nf { padding-top: 48px; }
+  @media (min-width: 1024px) { .nf { grid-column: 4 / span 6; } }
+</style>

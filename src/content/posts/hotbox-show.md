@@ -1,7 +1,7 @@
 ---
 title: "HOTBOX show"
 date: 2010-10-09T12:40:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "chicago", "hotbox", "nice-one", "painting", "paste-up", "sidewalk-chalk", "street-art", "the-grocer"]
 cover: "/media/2025/08/2010-show_sidewalk-chalk-plays-the-hotbox_5065291793_o-scaled.jpg"
 ---

@@ -1,10 +1,10 @@
 ---
 title: "Small abstract paintings"
 date: 2000-08-02T17:56:00
-categories: ["art"]
+category: "art"
 tags: ["abstract", "painting", "printmaking"]
 cover: "/media/2025/08/1998-history_abstract0-scaled.jpg"
-description: "In the late 1990s my work was focused on small abstract paintings that were born out of the printmaking studio."
+excerpt: "In the late 1990s my work was focused on small abstract paintings that were born out of the printmaking studio."
 ---
 
 I started making these at the tail end of 1997 and on through around 1999. The themes in this series of paintings (of which there are around 10) have run through all of my work since. These are black and white collagraph prints with mono-printed color on top. Then pencil and and paint on top of that.

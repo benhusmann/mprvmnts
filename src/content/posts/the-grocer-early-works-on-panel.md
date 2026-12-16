@@ -1,7 +1,7 @@
 ---
 title: "The Grocer: early works on panel"
 date: 2007-10-05T21:37:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "fruit", "grocer", "painting", "the-grocer", "vegetables"]
 cover: "/media/2020/02/trio-of-peppers-minor-reflect_1193763421_o.jpg"
 ---

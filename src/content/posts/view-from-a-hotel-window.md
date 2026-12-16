@@ -1,7 +1,7 @@
 ---
 title: "View from a hotel window"
 date: 2019-04-26T18:23:58
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "florida", "gouache", "landscape", "painting", "paper", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/IMG_20190426_123609_405.jpg"
 ---

@@ -1,10 +1,11 @@
 ---
 title: "Hotwiring old flaky bulb sockets"
 date: 2018-11-13T18:20:09
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["bulbs", "em", "gottlieb", "lights", "pinball", "surf-champ"]
 cover: "/media/2019/02/180095653840_0-1.jpg"
-description: "A number of sockets on Surf Champ were flickering or not even working. Thanks again to pinside for the recommended fix that I used to do 16 sockets."
+excerpt: "A number of sockets on Surf Champ were flickering or not even working. Thanks again to pinside for the recommended fix that I used to do 16 sockets."
 ---
 
 <div class="gallery" style="--cols:2">

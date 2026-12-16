@@ -1,7 +1,7 @@
 ---
 title: "May river, palmetto tree"
 date: 2020-08-26T19:50:45
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "landscape", "marsh", "may-river", "nature", "observational-drawing", "painting", "palmetto", "palmetto-tree", "paper", "pen", "river", "salt-marsh", "south-carolina"]
 cover: "/media/2020/08/oldHouseCay_paintingOnly_sm.png"
 ---

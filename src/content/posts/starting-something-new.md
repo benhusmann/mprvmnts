@@ -1,7 +1,8 @@
 ---
 title: "Starting something new"
 date: 2020-02-21T01:49:26
-categories: ["art", "landscape"]
+category: "art"
+template: "image-text"
 tags: ["acrylic", "art", "colorado", "landscape", "painting", "process", "sky-pond", "view", "wood"]
 cover: "/media/2020/02/0CAD260D-C497-49C4-860B-30A154BCAE95.jpeg"
 ---

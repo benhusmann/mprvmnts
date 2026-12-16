@@ -1,7 +1,7 @@
 ---
 title: "Metal metal metal"
 date: 2016-07-16T14:41:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/03/147593686795_1.jpg"
 ---

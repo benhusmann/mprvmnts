@@ -1,7 +1,7 @@
 ---
 title: "Shadow sanctum repair"
 date: 2016-05-21T14:52:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sanctum", "sanctum-wear", "shadow"]
 cover: "/media/2016/05/144729320415_1.jpg"
 ---

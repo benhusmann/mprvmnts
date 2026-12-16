@@ -1,10 +1,10 @@
 ---
 title: "Wisconsin Waterfall"
 date: 2020-02-03T16:22:07
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "interstate-falls", "landscape", "process", "small-painting", "waterfall", "wisconsin", "wood"]
 cover: "/media/2020/02/Version-2.jpg"
-description: "Last night I found a couple of old paintings from 2002, and I had the overwhelming urge to paint over one of them."
+excerpt: "Last night I found a couple of old paintings from 2002, and I had the overwhelming urge to paint over one of them."
 ---
 
 ![](/media/2020/02/Version-2.jpg)

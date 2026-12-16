@@ -1,7 +1,7 @@
 ---
 title: "Lake Michigan"
 date: 2019-04-13T17:44:00
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "great-lakes", "lake-michigan", "landscape", "painting", "self", "shore", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/IMG_20190413_224228_119.jpg"
 ---

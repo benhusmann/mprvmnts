@@ -1,7 +1,7 @@
 ---
 title: "Horned Melon (Kiwano)"
 date: 2007-07-18T10:54:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "horned-melon", "kiwano", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-07JUL_kiwanojpg_1478739058_o.jpg"
 ---

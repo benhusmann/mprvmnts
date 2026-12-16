@@ -1,7 +1,7 @@
 ---
 title: "Big Guns: assembly complete!"
 date: 2015-10-16T10:48:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/131274430070.jpg"
 ---

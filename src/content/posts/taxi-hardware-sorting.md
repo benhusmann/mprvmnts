@@ -1,7 +1,7 @@
 ---
 title: "Taxi: hardware sorting"
 date: 2015-11-04T10:16:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2015/11/hardwares11224.jpg"
 ---

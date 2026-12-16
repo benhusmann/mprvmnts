@@ -1,7 +1,7 @@
 ---
 title: "Tumble time for Space Mission parts"
 date: 2016-02-08T07:45:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "pinball", "pinball-restoration", "space-mission", "tumbler"]
 cover: "/media/2025/03/138972251105_1.jpg"
 ---

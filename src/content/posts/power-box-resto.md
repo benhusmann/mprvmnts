@@ -1,7 +1,7 @@
 ---
 title: "Power box resto"
 date: 2015-07-13T12:32:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["before-and-after", "big-guns", "pinball", "pinball-restoration", "power-box"]
 cover: "/media/2025/03/124038124625_0.jpg"
 ---

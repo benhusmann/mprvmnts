@@ -1,7 +1,7 @@
 ---
 title: "Big Guns even closer"
 date: 2015-10-12T10:48:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/131112025150.jpg"
 ---

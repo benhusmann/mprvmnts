@@ -1,7 +1,7 @@
 ---
 title: "Vectorizing Team One fundamentals"
 date: 2018-08-21T20:52:36
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "process", "re-theme", "team-one"]
 cover: "/media/2020/01/177288321431_2.png"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Added some light feature mods to Blackout"
 date: 2015-06-29T12:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["blackout", "eject-hole", "flipper-buttons", "lighting", "mods", "pinball", "pinball-restoration", "saucer"]
 cover: "/media/2025/03/122910895780_3.jpg"
 ---

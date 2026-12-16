@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: rebuilding flipper mechs"
 date: 2016-09-10T14:13:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["flipper-rebuild", "flippers", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150244150270.jpg"
 ---

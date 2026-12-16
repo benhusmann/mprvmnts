@@ -1,7 +1,7 @@
 ---
 title: "Taxi: working down the list"
 date: 2017-03-11T12:06:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/158299389535_0-scaled.jpg"
 ---

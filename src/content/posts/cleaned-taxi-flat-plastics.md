@@ -1,7 +1,8 @@
 ---
 title: "Cleaned Taxi flat plastics"
 date: 2017-05-09T11:36:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "pinball-restoration", "plastics", "taxi"]
 cover: "/media/2025/03/160504803845_0-scaled.jpg"
 ---

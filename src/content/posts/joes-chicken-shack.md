@@ -1,7 +1,7 @@
 ---
 title: "Joe's Chicken Shack"
 date: 1995-06-08T13:49:00
-categories: ["art"]
+category: "art"
 tags: ["drawing"]
 cover: "/media/2025/08/1995-historyMCAD1-scaled.jpg"
 ---

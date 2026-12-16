@@ -1,7 +1,7 @@
 ---
 title: "Space Mission troubles"
 date: 2017-01-01T13:13:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["electromechanical", "pinball", "space-mission"]
 cover: "/media/2025/03/155309720495_0-scaled.jpg"
 ---

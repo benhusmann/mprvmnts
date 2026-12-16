@@ -1,7 +1,7 @@
 ---
 title: "Parts from Marco"
 date: 2015-12-16T08:22:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "parts", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/135300888925.jpg"
 ---

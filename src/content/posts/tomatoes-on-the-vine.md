@@ -1,7 +1,7 @@
 ---
 title: "Tomatoes on the vine"
 date: 2007-06-16T10:32:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "painting", "paste-up", "street-art", "the-grocer", "tomato", "tomatoes"]
 cover: "/media/2025/08/2007-06JUN_tomatoesjpg_1477874585_o.jpg"
 ---

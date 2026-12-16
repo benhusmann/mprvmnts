@@ -1,7 +1,8 @@
 ---
 title: "A “Make it work” moment for Big Guns"
 date: 2015-07-25T12:23:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "cabinet", "custom-paint", "pinball", "pinball-restoration", "stencil"]
 cover: "/media/2025/03/125113971835_1.jpg"
 ---

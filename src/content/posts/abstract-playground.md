@@ -1,7 +1,7 @@
 ---
 title: "Abstract playground"
 date: 2019-03-13T23:36:42
-categories: ["art"]
+category: "photography"
 tags: ["abstraction", "color-block", "color-field", "inspiration", "photo", "playground"]
 cover: "/media/2020/01/20190313_153410-scaled.jpg"
 ---

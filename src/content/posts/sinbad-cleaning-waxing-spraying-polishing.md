@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: cleaning, waxing, spraying, polishing"
 date: 2016-08-28T14:01:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/149623028115_1.jpg"
 ---

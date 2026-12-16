@@ -1,7 +1,7 @@
 ---
 title: "Taxi spinout kicker ain’t kicking"
 date: 2017-06-25T15:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["out-of-order", "pinball", "taxi"]
 cover: "/media/2025/03/162262212965-scaled.jpg"
 ---

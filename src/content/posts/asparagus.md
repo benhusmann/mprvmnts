@@ -1,7 +1,7 @@
 ---
 title: "Asparagus"
 date: 2007-06-04T14:45:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "asparagus", "grocer", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_asparagusjpg_1477876553_o.jpg"
 ---

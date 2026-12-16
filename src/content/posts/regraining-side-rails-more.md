@@ -1,7 +1,7 @@
 ---
 title: "Regraining side rails & more"
 date: 2015-08-14T11:57:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "metal", "pinball", "pinball-restoration", "side-rails"]
 cover: "/media/2025/03/126719323450.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Finding the screw holes"
 date: 2017-04-10T11:50:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/159451930810_1-scaled.jpg"
 ---

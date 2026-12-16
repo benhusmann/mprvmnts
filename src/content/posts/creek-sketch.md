@@ -1,7 +1,7 @@
 ---
 title: "Creek sketch"
 date: 2021-04-01T12:57:54
-categories: ["art", "landscape"]
+category: "art"
 tags: ["creek", "drawing", "hiking", "nature", "north-carolina", "sketch", "wildcat-rock", "woods"]
 cover: "/media/2021/04/IMG_2440-scaled.jpeg"
 ---

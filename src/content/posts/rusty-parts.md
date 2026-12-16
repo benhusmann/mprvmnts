@@ -1,7 +1,7 @@
 ---
 title: "Rusty parts"
 date: 2015-03-25T13:38:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "rust", "transformer"]
 cover: "/media/2025/03/imag2022_16107476583_o.jpg"
 ---

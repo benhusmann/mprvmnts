@@ -1,9 +1,9 @@
 ---
 title: "Getting better at pinball"
 date: 2018-01-05T16:15:00
-categories: ["pinball"]
+category: "pinball"
 cover: "/media/2025/02/169408334300_1-scaled.jpg"
-description: "I’m getting better at pinball. I suppose practicing 30min a day for a year will do that. Last night I got my highest score in Shadow, making it to the Final Battle before my final ball, and generally playing awesome."
+excerpt: "I’m getting better at pinball. I suppose practicing 30min a day for a year will do that. Last night I got my highest score in Shadow, making it to the Final Battle before my final ball, and generally playing awesome."
 ---
 
 <div class="gallery" style="--cols:3">

@@ -1,7 +1,7 @@
 ---
 title: "Coin door teardown"
 date: 2015-06-10T13:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "coin-door", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/imag0227_19755785586_o-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Honey Boy (Self exploration day, part 2)"
 date: 2020-02-16T17:20:26
-categories: ["art"]
+category: "writing"
 cover: "/media/2020/02/Screen-Shot-2020-02-18-at-11.06.54-AM.jpg"
 ---
 

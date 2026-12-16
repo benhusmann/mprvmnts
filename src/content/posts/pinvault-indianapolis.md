@@ -1,7 +1,7 @@
 ---
 title: "PinVault (Indianapolis)"
 date: 2018-06-05T21:30:21
-categories: ["pinball"]
+category: "pinball"
 tags: ["future-spa", "gorgar", "indianapolis", "indy", "location-pinball", "mead", "new-day", "pinball", "pinvault"]
 cover: "/media/2020/01/174698174945_0-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Removing mylar from around the pops"
 date: 2015-08-06T12:06:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["mylar", "pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/126068462610.jpg"
 ---

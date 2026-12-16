@@ -1,7 +1,7 @@
 ---
 title: "Shadow Bling"
 date: 2017-08-10T16:19:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/02/165202308540_0.jpg"
 ---

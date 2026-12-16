@@ -1,7 +1,7 @@
 ---
 title: "Big Guns odds & ends"
 date: 2015-07-27T12:25:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/125311236585.jpg"
 ---

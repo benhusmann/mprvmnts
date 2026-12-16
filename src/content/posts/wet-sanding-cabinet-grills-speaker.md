@@ -1,7 +1,7 @@
 ---
 title: "Wet sanding, cabinet grills, speaker"
 date: 2015-07-19T12:17:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "speaker"]
 cover: "/media/2025/03/124547224775.jpg"
 ---

@@ -1,11 +1,28 @@
 ---
 import Base from '../layouts/Base.astro';
-import PostList from '../components/PostList.astro';
-import { getPosts } from '../lib/site';
-export const PER_PAGE = 20;
+import Latest from '../components/Latest.astro';
+import Card from '../components/Card.astro';
+import Section from '../components/Section.astro';
+import { CATEGORIES } from '../data/categories';
+import { getPosts, coverOf } from '../lib/site';
+import { orderFeed } from '../lib/home';
+
 const posts = await getPosts();
+const [latest, ...rest] = posts;
+const feed = orderFeed(rest, 8);
+const sections = CATEGORIES.filter((c) => !c.href)
+  .map((c) => ({ cat: c, posts: rest.filter((p) => p.data.category === c.slug) }))
+  .filter((s) => s.posts.length > 0);
 ---
-<Base home>
-  <PostList posts={posts.slice(0, PER_PAGE)} />
-  {posts.length > PER_PAGE && <nav class="pager"><span /><a href="/page/2/">Older posts</a></nav>}
+<Base image={coverOf(latest)?.src}>
+  <Latest post={latest} />
+
+  <div class="feed phone-only">
+    {feed.map((p) => <Card post={p} />)}
+    <div class="wrap more"><a class="btn" href="/archive/">Older posts <span aria-hidden="true">→</span></a></div>
+  </div>
+
+  <div class="sections desk-block">
+    {sections.map((s) => <Section cat={s.cat} posts={s.posts} />)}
+  </div>
 </Base>

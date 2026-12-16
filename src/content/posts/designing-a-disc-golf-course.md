@@ -1,9 +1,11 @@
 ---
 title: "Designing a disc golf course"
 date: 2024-01-31T15:56:54
+category: "projects"
 tags: ["design", "disc-golf", "illustration"]
 cover: "/media/2024/01/course.png"
-description: "Decided to design and build out a short disc golf course on our property."
+excerpt: "Decided to design and build out a short disc golf course on our property."
+draft: true
 ---
 
 Decided to design and build out a short disc golf course on our property. I came up with a design for a 7 hole course using 5 baskets. Here's the design I'm going (until I change my mind).

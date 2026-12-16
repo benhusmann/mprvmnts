@@ -1,7 +1,7 @@
 ---
 title: "A full day’s work"
 date: 2015-07-10T12:54:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "coin-door", "pinball", "pinball-restoration", "space-mission", "speaker"]
 cover: "/media/2025/03/123780172295_7.jpg"
 ---

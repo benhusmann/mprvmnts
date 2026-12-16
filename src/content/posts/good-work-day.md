@@ -1,7 +1,8 @@
 ---
 title: "Good work day with E"
 date: 2015-12-29T08:28:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "pinball", "pinball-restoration", "surf-champ"]
 cover: "/media/2025/03/136307678755.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Shadow complete!"
 date: 2016-08-05T14:19:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["bally", "bally-williams", "pinball", "pinball-restoration", "shadow", "the-shadow", "williams"]
 cover: "/media/2025/03/148559856085.jpg"
 ---

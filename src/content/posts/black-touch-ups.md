@@ -1,7 +1,7 @@
 ---
 title: "Black touch-ups"
 date: 2015-08-07T12:08:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/126150156710_1.jpg"
 ---

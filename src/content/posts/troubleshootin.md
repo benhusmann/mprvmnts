@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting"
 date: 2015-09-29T11:27:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball-restoration"]
 cover: "/media/2025/03/127914461755.jpg"
 ---

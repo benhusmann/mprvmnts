@@ -1,7 +1,7 @@
 ---
 title: "The Grocer: more works on panel"
 date: 2013-10-26T21:54:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "fruit", "grocer", "painting", "the-grocer", "vegetables"]
 cover: "/media/2021/11/buddhas-hand_5727666165_o-1024x683-1.png"
 ---

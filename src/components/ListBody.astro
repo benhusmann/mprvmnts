@@ -1,0 +1,91 @@
+---
+// Year-end music list (template "list"), drawn from the post's `entries`.
+import Pic from './Pic.astro';
+import MetaLine from './MetaLine.astro';
+import { coverOf, fmtDate, type Post } from '../lib/site';
+
+interface Props { post: Post }
+const { post } = Astro.props;
+const d = post.data;
+const cover = coverOf(post);
+const entries = d.entries;
+const total = entries.at(-1)?.num.split('-').pop();
+const ytId = (url?: string) => url?.match(/(?:v=|youtu\.be\/)([\w-]{11})/)?.[1];
+const spotifyEmbed = d.mix?.url?.replace('open.spotify.com/', 'open.spotify.com/embed/');
+
+// Notes are short Markdown: paragraphs, links, *italic* and **bold**.
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const md = (s: string) =>
+  s.trim().split(/\n{2,}/).map((para) =>
+    '<p>' + esc(para)
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)(?:\s+"[^"]*")?\)/g, '<a href="$2">$1</a>')
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+      .replace(/\n/g, '<br>') + '</p>').join('');
+const slugOf = (num: string) => `t${num}`;
+---
+<div class="wrap g12 list-top">
+  <div class="lt-num">
+    <MetaLine post={post} date={fmtDate(d.date)} />
+    <h1 class="lt-title"><span class="n200">{total}</span><span class="from">from {d.year}</span></h1>
+  </div>
+  {cover && <div class="lt-cover"><Pic src={cover.src} eager sizes="(min-width: 1024px) 35vw, 100vw" ratio="1/1" /></div>}
+  <div class="lt-intro">
+    <div class="prose"><slot /></div>
+    {d.mix?.url && (
+      <a class="mix facade" href={d.mix.url} data-embed={spotifyEmbed} data-h="352">
+        <span class="play" aria-hidden="true"></span>
+        <span><span class="facade-label">Play the mix</span>
+          <span class="meta">{[d.mix.minutes && `${d.mix.minutes} min`, 'Spotify'].filter(Boolean).join(' · ')}</span></span>
+      </a>
+    )}
+  </div>
+</div>
+
+<div class="wrap g12 list-main">
+<nav class="jump" aria-label="Jump to a song">
+  <ol>
+    {entries.map((e) => (
+      <li><a href={`#${slugOf(e.num)}`} data-jump={slugOf(e.num)}><span class="jn">{e.num}</span><span class="jt">{e.title}</span></a></li>
+    ))}
+  </ol>
+</nav>
+
+<div class="entries">
+  {entries.map((e) => (
+    <section class="entry" id={slugOf(e.num)}>
+      <p class="e-num">{e.num}</p>
+      <div class="e-text">
+        <h2 class="e-title"><strong>{e.title}</strong> <span class="e-artist">{e.artist}</span></h2>
+        {e.lyric && <p class="e-lyric">“{e.lyric}”</p>}
+        {e.note && <div class="e-note" set:html={md(e.note)} />}
+        {e.link && <p class="meta"><a href={e.link}>Link ↗</a></p>}
+      </div>
+      {ytId(e.video) && (
+        <div class="e-video">
+          <a class="facade facade-yt" href={e.video} data-yt={ytId(e.video)} aria-label={`Play video: ${e.title}`}>
+            <img src={`https://i.ytimg.com/vi/${ytId(e.video)}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
+            <span class="play" aria-hidden="true"></span>
+          </a>
+        </div>
+      )}
+    </section>
+  ))}
+</div>
+</div>
+
+<script>
+  // Mark the entry on screen in the jump list.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-jump]')];
+  const io = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) {
+      links.forEach((l) => {
+        const on = l.dataset.jump === e.target.id;
+        l.classList.toggle('on', on);
+        const ol = l.closest('ol')!;
+        if (on && ol.scrollWidth > ol.clientWidth) ol.scrollTo({ left: l.offsetLeft - ol.clientWidth / 2, behavior: 'smooth' });
+      });
+    }
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  document.querySelectorAll('.entry').forEach((s) => io.observe(s));
+</script>

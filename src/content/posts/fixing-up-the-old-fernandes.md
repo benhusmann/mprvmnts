@@ -1,7 +1,7 @@
 ---
 title: "Fixing up the old Fernandes"
 date: 2018-12-01T23:15:21
-categories: ["music"]
+category: "music"
 tags: ["before-and-after", "cleaning", "electric-guitar", "fernandes", "guitar"]
 cover: "/media/2020/01/IMG_20181130_200411_828.jpg"
 ---

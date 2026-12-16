@@ -1,7 +1,7 @@
 ---
 title: "Tools of the trade"
 date: 2019-04-22T17:30:00
-categories: ["art"]
+category: "art"
 tags: ["gouache", "painting", "studio", "tools", "work-space", "workshop"]
 cover: "/media/2020/01/20190411_104344-scaled.jpg"
 ---

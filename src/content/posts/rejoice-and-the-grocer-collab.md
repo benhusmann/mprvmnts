@@ -1,7 +1,7 @@
 ---
 title: "Rejoice and The Grocer collab"
 date: 2007-07-05T10:20:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["cherries", "cherry", "collab", "collaboration", "ice-craem", "ice-cream", "paste-up", "rejoice", "street-art", "sundae", "the-grocer"]
 cover: "/media/2025/08/2007-collab_rejoice4pair-o-cherries-detail_739704226_o.jpg"
 ---

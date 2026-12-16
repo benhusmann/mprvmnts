@@ -1,7 +1,8 @@
 ---
 title: "Taxi: Very clean mechs"
 date: 2017-02-20T12:28:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["mechs", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/157535222980_3-scaled.jpg"
 ---

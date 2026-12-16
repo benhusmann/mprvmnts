@@ -1,10 +1,10 @@
 ---
 title: "Sbarro in Baltimore"
 date: 2025-03-06T17:57:00
-categories: ["music"]
+category: "music"
 tags: ["music", "song"]
 cover: "/media/2025/03/sbbalt_cover.jpg"
-description: "I have been trying to make a habit to write more songs more frequently. \"Sbarro in Baltimore\" is a simple tune I wrote while on a business trip."
+excerpt: "I have been trying to make a habit to write more songs more frequently. \"Sbarro in Baltimore\" is a simple tune I wrote while on a business trip."
 draft: true
 ---
 

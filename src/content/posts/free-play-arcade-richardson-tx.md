@@ -1,7 +1,7 @@
 ---
 title: "Free Play arcade, Richardson TX"
 date: 2017-07-11T16:34:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["location-pinball", "pinball"]
 cover: "/media/2025/02/162901310005_2.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Soup Fixins"
 date: 2008-04-18T20:49:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "painting", "panel", "paste-up", "soup-fixins", "studio", "the-grocer"]
 cover: "/media/2025/08/2008-panel_soup-fixins-1_2423373947_o.jpg"
 ---

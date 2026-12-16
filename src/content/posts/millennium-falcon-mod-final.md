@@ -1,7 +1,7 @@
 ---
 title: "Millennium Falcon mod (final)"
 date: 2018-06-12T21:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["millenium-falcon", "mod", "pinball", "star-wars"]
 cover: "/media/2020/01/174842751985_0-scaled.jpg"
 ---

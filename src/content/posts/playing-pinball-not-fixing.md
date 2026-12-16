@@ -1,7 +1,7 @@
 ---
 title: "Playing pinball, not fixing"
 date: 2016-12-16T13:11:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball"]
 cover: "/media/2025/03/154565991190_0-scaled.jpg"
 ---

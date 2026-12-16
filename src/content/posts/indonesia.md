@@ -1,7 +1,7 @@
 ---
 title: "Indonesia"
 date: 2019-12-02T18:59:01
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "friendscapes", "gouache", "indonesia", "painting", "paper", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/7C5D46D0-1E69-4277-A8D0-243AEE77704C.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Big Guns: tilt mech & coin door reassembled"
 date: 2015-07-17T12:15:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "coin-door", "pinball", "pinball-restoration", "tilt-mech"]
 cover: "/media/2025/03/124384317015_2.jpg"
 ---

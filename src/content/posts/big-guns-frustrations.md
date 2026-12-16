@@ -1,7 +1,8 @@
 ---
 title: "Big Guns: frustrations"
 date: 2015-12-20T08:24:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "pinball", "pinball-restoration", "troubleshooting"]
 cover: "/media/2025/03/135557917365_0-1.jpg"
 ---

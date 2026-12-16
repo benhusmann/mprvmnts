@@ -1,7 +1,7 @@
 ---
 title: "Experiments"
 date: 2020-08-28T18:51:00
-categories: ["art"]
+category: "art"
 tags: ["abstract", "art", "experiment", "gouache", "monochromatic", "painting", "process"]
 cover: "/media/2020/08/textures-1.png"
 ---

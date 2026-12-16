@@ -1,7 +1,7 @@
 ---
 title: "Custom Big Guns cab painting"
 date: 2015-07-31T12:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "custom-paint", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/125566012485_0.jpg"
 ---

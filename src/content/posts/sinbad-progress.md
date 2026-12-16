@@ -1,7 +1,7 @@
 ---
 title: "Sinbad progress"
 date: 2016-09-02T14:08:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/149864460170_1.jpg"
 ---

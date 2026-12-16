@@ -1,7 +1,7 @@
 ---
 title: "Sunrise at sea"
 date: 2019-04-12T17:41:00
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "caribbean-sea", "cloudscape", "gouache", "landscape", "painting", "paper", "sunrise", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/20190412_164444-01.jpg"
 ---

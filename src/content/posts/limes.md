@@ -1,7 +1,7 @@
 ---
 title: "Limes"
 date: 2017-04-13T21:08:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "lime", "painting", "panel", "studio", "the-grocer"]
 cover: "/media/2025/08/2017-panel_limes_34552906191_o-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Eggplants"
 date: 2007-06-09T08:56:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "eggplant", "painting", "paste-up", "rejoice", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_eggplantjpg_1478731740_o-scaled.jpg"
 ---

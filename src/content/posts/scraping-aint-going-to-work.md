@@ -1,7 +1,7 @@
 ---
 title: "Scraping ain't going to work"
 date: 2016-09-24T13:33:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "taxi"]
 cover: "/media/2025/03/150923450065_1.jpg"
 ---

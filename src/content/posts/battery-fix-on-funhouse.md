@@ -1,7 +1,7 @@
 ---
 title: "Battery fix on Funhouse"
 date: 2017-01-23T12:57:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["battery", "funhouse", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/156300467460_3-scaled.jpg"
 ---

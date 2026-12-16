@@ -1,8 +1,10 @@
 ---
 title: "Recalibration"
 date: 2020-02-26T00:06:37
+category: "writing"
+template: "short"
 tags: ["journal", "personal-writing"]
-description: "I want more from myself. I want fewer compulsive behaviors and more mindful ones. I want wilder nights and more peaceful days. I want to be able to gain and keep momentum at will."
+excerpt: "I want more from myself. I want fewer compulsive behaviors and more mindful ones. I want wilder nights and more peaceful days. I want to be able to gain and keep momentum at will."
 ---
 
 I want more from myself. I want fewer compulsive behaviors and more mindful ones. I want wilder nights and more peaceful days. I want to be able to gain and keep momentum at will. I want my words to be received and understood just as I had intended. I want to experience deep friendships and exquisite solitude. I want power in my steps and humility in my words. I want all of this and a good night's sleep.

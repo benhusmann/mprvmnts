@@ -1,7 +1,7 @@
 ---
 title: "New pin: Spanish Eyes"
 date: 2016-01-01T08:00:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "spanish-eyes"]
 cover: "/media/2025/03/138386384395.jpg"
 ---

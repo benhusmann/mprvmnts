@@ -1,7 +1,7 @@
 ---
 title: "Backbox stripe sketch"
 date: 2015-09-16T18:56:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "custom-paint", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/129261791705.jpg"
 ---

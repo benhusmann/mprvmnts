@@ -1,7 +1,8 @@
 ---
 title: "Spanish Eyes Chime Unit Mod"
 date: 2016-03-29T15:13:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["chime-box", "chime-mod", "chime-unit", "mod", "pinball", "spanish-eyes"]
 cover: "/media/2025/03/141978803650_0-scaled.jpg"
 ---

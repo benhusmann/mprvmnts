@@ -1,7 +1,7 @@
 ---
 title: "Playing great pins and adding to my wishlist"
 date: 2016-01-03T08:16:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["balls-a-poppin", "pinball", "sinbad"]
 cover: "/media/2025/03/136513107610_0.jpg"
 ---

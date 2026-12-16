@@ -1,7 +1,7 @@
 ---
 title: "Not so precious"
 date: 2020-02-06T22:59:20
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "beach", "clouds", "landscape", "painting", "process", "sea", "wip", "wood"]
 cover: "/media/2020/02/IMG_5172.jpg"
 ---

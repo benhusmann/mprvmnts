@@ -1,7 +1,8 @@
 ---
 title: "Shadow ready to wax and reassemble"
 date: 2016-05-08T14:49:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "shadow", "translite"]
 cover: "/media/2025/03/144081601155_0.jpg"
 ---

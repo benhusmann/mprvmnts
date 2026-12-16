@@ -1,7 +1,7 @@
 ---
 title: "Swooning for Taxi"
 date: 2017-05-13T15:13:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/160646746550_0-scaled.jpg"
 ---

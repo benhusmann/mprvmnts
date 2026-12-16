@@ -1,7 +1,7 @@
 ---
 title: "Taxi drop targets done"
 date: 2017-02-16T12:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["drop-targets", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/157315626205_1.jpg"
 ---

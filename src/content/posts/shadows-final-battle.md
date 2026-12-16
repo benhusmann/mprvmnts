@@ -1,7 +1,7 @@
 ---
 title: "Shadow's Final Battle!"
 date: 2016-08-13T14:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "shadow"]
 cover: "/media/2025/03/148913341045.jpg"
 ---

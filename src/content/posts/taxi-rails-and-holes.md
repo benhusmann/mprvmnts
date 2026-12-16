@@ -1,7 +1,7 @@
 ---
 title: "Taxi: rails and holes"
 date: 2017-03-25T11:56:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["lamps", "pinball", "playfield", "taxi"]
 cover: "/media/2025/03/158893439815-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Kiwi"
 date: 2007-06-21T10:26:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "kiwi", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-The-Grocer-Kiwi.jpg"
 ---

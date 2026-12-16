@@ -1,7 +1,7 @@
 ---
 title: "Big Guns stripdown"
 date: 2014-10-18T15:25:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "teardown"]
 cover: "/media/2025/03/img_0161_16725996592_o-scaled.jpg"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "New legs for Big Guns!"
 date: 2015-08-10T11:50:00
+category: "pinball"
 tags: ["big-guns", "cabinet", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/126392268985_0.jpg"
 ---

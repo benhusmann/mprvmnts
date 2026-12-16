@@ -1,7 +1,7 @@
 ---
 title: "Big Guns backbox stuff"
 date: 2015-09-22T11:46:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "kings-chamber", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/127529205310.jpg"
 ---

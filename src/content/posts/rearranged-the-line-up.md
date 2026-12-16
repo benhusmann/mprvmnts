@@ -1,7 +1,7 @@
 ---
 title: "Rearranged the line-up"
 date: 2017-01-17T12:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "gameroom", "pinball", "shadow", "sinbad", "space-mission", "surf-champ"]
 cover: "/media/2025/03/156021207250-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Productive night"
 date: 2015-08-25T11:43:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "kings-chamber", "pinball", "pinball-restoration", "space-mission"]
 cover: "/media/2025/03/127613292725_1.jpg"
 ---

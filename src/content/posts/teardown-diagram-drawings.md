@@ -1,7 +1,7 @@
 ---
 title: "Teardown diagram drawings"
 date: 2015-09-28T11:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["diagram", "drawings", "pinball", "pinball-restoration", "process"]
 cover: "/media/2025/03/130090509581.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "My Space Mission begins"
 date: 2015-06-12T13:20:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["new-pin", "pinball", "pinball-restoration", "space-mission"]
 cover: "/media/2025/03/before-14_25066406799_o-scaled.jpeg"
 ---

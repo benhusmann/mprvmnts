@@ -1,7 +1,7 @@
 ---
 title: "Almost almost almost (Shadow)"
 date: 2016-08-04T14:19:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/03/148528361845.jpg"
 ---

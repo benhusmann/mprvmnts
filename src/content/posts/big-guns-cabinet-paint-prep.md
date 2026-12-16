@@ -1,6 +1,7 @@
 ---
 title: "Big Guns cabinet paint prep"
 date: 2015-07-08T12:51:00
+category: "pinball"
 tags: ["big-guns", "cabinet", "coin-door", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/123608223070_0.jpg"
 ---

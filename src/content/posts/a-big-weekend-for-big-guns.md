@@ -1,7 +1,8 @@
 ---
 title: "A big weekend for Big Guns"
 date: 2015-09-27T15:50:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "pinball", "pinball-restoration"]
 cover: "/media/2015/09/130095861458_7.jpg"
 ---

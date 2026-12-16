@@ -1,0 +1,94 @@
+---
+// A post page. The layout comes from the post's template (front matter
+// `template`, else the category default).
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import MetaLine from './MetaLine.astro';
+import Gallery from './Gallery.astro';
+import ListBody from './ListBody.astro';
+import Viewer from './Viewer.astro';
+import { templateOf, catOf, coverOf, excerpt, fmtDate, readTime, imagesOf, type Post } from '../lib/site';
+
+interface Props { post: Post; newer?: Post; older?: Post }
+const { post, newer, older } = Astro.props;
+const { Content, headings } = await render(post);
+const d = post.data;
+const t = templateOf(post);
+const c = catOf(post);
+const imgs = imagesOf(post);
+const toc = t === 'long' ? headings.filter((h) => h.depth === 2) : [];
+
+// Show the excerpt as a standfirst only when it isn't just the first paragraph again.
+const bodyStart = (post.body ?? '').replace(/<[^>]+>|!\[[^\]]*\]\([^)]*\)|[*_#>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 60);
+const standfirst = d.excerpt && !bodyStart.startsWith(d.excerpt.replace(/[*_]/g, '').slice(0, 40)) ? d.excerpt : undefined;
+
+const isList = t === 'list';
+const prevLabel = isList ? '← Previous year' : t === 'short' ? '← Previous poem' : `← Previous in ${c.name}`;
+const nextLabel = isList ? 'Next year →' : t === 'short' ? 'Next poem →' : `Next in ${c.name} →`;
+---
+<Base title={d.title} description={excerpt(post)} image={coverOf(post)?.src} head="post" current={c.slug}>
+  <article class:list={['post', `t-${t}`]}>
+    {t === 'image' ? (
+      <Gallery post={post} images={imgs}><Content /></Gallery>
+    ) : isList ? (
+      <ListBody post={post}><Content /></ListBody>
+    ) : t === 'short' ? (
+      <div class="wrap g12 short">
+        <div class="short-col">
+          <MetaLine post={post} />
+          <h1 class="short-title">{d.title}</h1>
+          <div class="short-body"><Content /></div>
+        </div>
+      </div>
+    ) : (
+      <div class="wrap g12 article">
+        <header class="article-head">
+          <MetaLine post={post} date={fmtDate(d.date)} extra={[imgs.length > 1 && `${imgs.length} images`]} />
+          <h1 class:list={['post-title', { long: t === 'long' }]}>{d.title}</h1>
+          {standfirst && <p class="standfirst-post">{standfirst}</p>}
+        </header>
+        <aside class="article-aside">
+          <p class="meta">{fmtDate(d.date)}<br />{readTime(post)} min read</p>
+          {toc.length > 1 && (
+            <nav class="toc" aria-label="Contents">
+              <p class="meta">Contents</p>
+              <ol>{toc.map((h, i) => <li><a href={`#${h.slug}`} data-toc={h.slug}>{i + 1} · {h.text}</a></li>)}</ol>
+            </nav>
+          )}
+        </aside>
+        <div class="prose"><Content /></div>
+      </div>
+    )}
+
+    <div class="wrap g12 after">
+      <nav class="prevnext" aria-label={`More in ${c.name}`}>
+        {older ? <a class="plain" href={`/${older.id}/`}><span class="meta">{prevLabel}</span><span class="pn-t">{older.data.title}</span></a> : <span />}
+        {isList
+          ? <a class="plain next" href="/tag/list/"><span class="meta">All lists →</span><span class="pn-t">Every year-end list</span></a>
+          : newer ? <a class="plain next" href={`/${newer.id}/`}><span class="meta">{nextLabel}</span><span class="pn-t">{newer.data.title}</span></a> : <span />}
+      </nav>
+      {d.tags.length > 0 && (
+        <p class="meta tags">Tags: {d.tags.map((tag, i) => <>{i > 0 && ', '}<a href={`/tag/${tag}/`}>{tag.replace(/-/g, ' ')}</a></>)}</p>
+      )}
+      {d.comments.length > 0 && (
+        <section class="old-comments">
+          <h2 class="meta">Comments from the old site</h2>
+          {d.comments.map((cm) => (
+            <div class="comment"><p class="meta"><strong>{cm.author}</strong> · {fmtDate(cm.date)}</p><p>{cm.text}</p></div>
+          ))}
+        </section>
+      )}
+    </div>
+  </article>
+  <Viewer />
+  {toc.length > 1 && (
+    <script>
+      // Highlight the section on screen in the contents list.
+      const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-toc]')];
+      const io = new IntersectionObserver((es) => {
+        for (const e of es) if (e.isIntersecting) links.forEach((l) => l.classList.toggle('on', l.dataset.toc === e.target.id));
+      }, { rootMargin: '0px 0px -70% 0px' });
+      links.forEach((l) => { const h = document.getElementById(l.dataset.toc!); if (h) io.observe(h); });
+    </script>
+  )}
+</Base>

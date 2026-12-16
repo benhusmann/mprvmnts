@@ -1,7 +1,7 @@
 ---
 title: "Weekend update"
 date: 2017-03-12T12:01:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball"]
 cover: "/media/2025/03/158351667550_0-scaled.jpg"
 ---

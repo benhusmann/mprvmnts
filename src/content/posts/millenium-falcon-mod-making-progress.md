@@ -1,7 +1,7 @@
 ---
 title: "Millenium Falcon mod making progress"
 date: 2018-05-21T21:41:17
-categories: ["pinball"]
+category: "pinball"
 tags: ["custom", "lighting", "millenium-falcon", "mod", "process", "star-wars", "stern"]
 cover: "/media/2020/01/174133820930_3-scaled.jpg"
 ---

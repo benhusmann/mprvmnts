@@ -1,7 +1,8 @@
 ---
 title: "Spotlights for Shadow and tidying up"
 date: 2016-08-07T14:22:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["organization", "parts", "pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/03/148621344720_1.jpg"
 ---

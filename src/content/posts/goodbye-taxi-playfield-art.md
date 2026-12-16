@@ -1,7 +1,7 @@
 ---
 title: "Goodbye Taxi playfield art"
 date: 2016-09-25T13:36:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/150943204370_3.jpg"
 ---

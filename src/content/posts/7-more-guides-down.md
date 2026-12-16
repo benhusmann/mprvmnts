@@ -1,7 +1,7 @@
 ---
 title: "7 more guides down"
 date: 2017-04-29T11:54:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/160128161390-scaled.jpg"
 ---

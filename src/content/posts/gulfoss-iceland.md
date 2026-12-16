@@ -1,7 +1,7 @@
 ---
 title: "Gulfoss, Iceland"
 date: 2019-04-15T17:52:05
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gorge", "gouache", "gulfoss", "iceland", "landscape", "painting", "paper", "tiny-landscapes", "tiny-paintings", "waterfall"]
 cover: "/media/2020/01/20190414_210657-01.jpg"
 ---

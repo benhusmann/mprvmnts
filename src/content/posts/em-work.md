@@ -1,7 +1,7 @@
 ---
 title: "EM work"
 date: 2016-02-13T07:48:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/139216325845_1.jpg"
 ---

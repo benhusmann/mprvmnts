@@ -1,7 +1,7 @@
 ---
 title: "Soldering night"
 date: 2015-10-09T11:08:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "soldering"]
 cover: "/media/2025/03/130862493150_1.jpg"
 ---

@@ -1,7 +1,8 @@
 ---
 title: "BAM! (Taxi!)"
 date: 2017-05-17T11:22:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/160590842140_1-scaled.jpg"
 ---

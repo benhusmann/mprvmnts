@@ -1,7 +1,7 @@
 ---
 title: "Chicago Street Pinball Arcade"
 date: 2015-11-27T09:48:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["chicago-street-pinball", "location-pinball", "pinball"]
 cover: "/media/2025/03/134102312105.jpg"
 ---

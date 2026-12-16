@@ -1,7 +1,7 @@
 ---
 title: "Getting back into Taxi"
 date: 2017-04-28T11:52:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/160106069520-scaled.jpg"
 ---

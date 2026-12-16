@@ -1,9 +1,10 @@
 ---
 title: "The Celebration"
 date: 2023-07-18T13:32:33
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["dreams", "nature", "poem", "poetry"]
-description: "A poem written after waking up to the sound of coyotes."
+excerpt: "A poem written after waking up to the sound of coyotes."
 ---
 
 **The Celebration**

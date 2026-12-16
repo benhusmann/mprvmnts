@@ -1,9 +1,10 @@
 ---
 title: "Three non-drug approaches for managing depression"
 date: 2019-02-25T23:53:26
+category: "writing"
 tags: ["depression", "health", "meditation"]
 cover: "/media/2019/02/goodbad_lists.jpg"
-description: "How are you going to boost yourself out of depression when it seems like moving heaven and earth just to take a shower or make a sandwich? Here are three approaches I've had success with in my life."
+excerpt: "How are you going to boost yourself out of depression when it seems like moving heaven and earth just to take a shower or make a sandwich? Here are three approaches I've had success with in my life."
 ---
 
 I’ve been dealing with recurring bouts of depression since I was a kid. I’ve been prescribed medication at different times to help out, but whether on or off medication, boosting yourself out of depression is difficult work. I’ve by no means conquered it (I can still get pretty deep if I’m not careful), but I have learned some behavioral tools along the way that help me get out of depression consistently. These tools are also great for staying out of depression if you’re prone to it like I am.

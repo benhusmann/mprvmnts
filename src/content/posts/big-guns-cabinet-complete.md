@@ -1,7 +1,8 @@
 ---
 title: "Big Guns cabinet complete"
 date: 2015-08-15T11:59:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "cabinet", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/126806109145_0.jpg"
 ---

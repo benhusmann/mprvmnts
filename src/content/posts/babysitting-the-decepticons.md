@@ -1,7 +1,7 @@
 ---
 title: "Babysitting the Decepticons"
 date: 2017-07-19T16:32:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "transformers"]
 cover: "/media/2025/02/163197687630_1.jpg"
 ---

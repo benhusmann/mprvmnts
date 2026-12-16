@@ -1,7 +1,7 @@
 ---
 title: "Roll out!"
 date: 2017-07-30T16:29:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "transformers"]
 cover: "/media/2025/02/163626866585_4-scaled.jpg"
 ---

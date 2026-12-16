@@ -1,7 +1,7 @@
 ---
 title: "Total Nuclear Annihilation"
 date: 2018-01-29T22:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["location-pinball", "pinball"]
 cover: "/media/2020/01/170333642725.jpg"
 ---

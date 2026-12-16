@@ -1,7 +1,7 @@
 ---
 title: "Repopulating is the fun part"
 date: 2015-10-11T11:13:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "playfield-repopulation", "repop"]
 cover: "/media/2025/03/131017983910_6.jpg"
 ---

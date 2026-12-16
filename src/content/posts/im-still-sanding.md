@@ -1,7 +1,7 @@
 ---
 title: "I’m still sanding"
 date: 2015-10-29T10:38:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/132212563265-scaled.jpg"
 ---

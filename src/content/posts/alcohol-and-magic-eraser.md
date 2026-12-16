@@ -1,7 +1,7 @@
 ---
 title: "Alcohol and magic eraser"
 date: 2015-07-03T12:41:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "space-mission"]
 cover: "/media/2025/03/123133288890_4.jpg"
 ---

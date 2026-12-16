@@ -1,7 +1,7 @@
 ---
 title: "Red Rock Canyon, Nevada"
 date: 2019-04-20T18:06:04
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "desert", "gouache", "landscape", "nevada", "painting", "paper", "red-rock", "red-rock-canyon", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/IMG_20190419_120508_610.jpg"
 ---

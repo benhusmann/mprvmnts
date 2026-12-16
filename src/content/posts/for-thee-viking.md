@@ -1,7 +1,7 @@
 ---
 title: "For Thee Viking"
 date: 2008-04-20T12:30:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["boat", "chicago", "painting", "paste-up", "ship", "stickers", "street-art", "the-viking", "viking"]
 cover: "/media/2025/08/2008-single_banana_for-thee-viking_2428631565_o.jpg"
 ---

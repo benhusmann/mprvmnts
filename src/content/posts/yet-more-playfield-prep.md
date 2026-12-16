@@ -1,7 +1,7 @@
 ---
 title: "Yet more playfield prep"
 date: 2015-07-07T12:50:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "space-mission"]
 cover: "/media/2025/03/123520145405_0.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Touched up some red paint"
 date: 2015-07-03T12:43:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/123168495880_0.jpg"
 ---

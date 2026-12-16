@@ -1,9 +1,10 @@
 ---
 title: "Giving Beyond Myself"
 date: 2020-07-10T06:53:33
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["personal-writing", "poem", "poetry", "reflection"]
-description: "The lump—that deep twist in my gut. I am holding too tight, even as I let go. Scooping out my melon of a belly, emptying it of everything, including hunger."
+excerpt: "The lump—that deep twist in my gut. I am holding too tight, even as I let go. Scooping out my melon of a belly, emptying it of everything, including hunger."
 ---
 
 **Giving beyond myself**

@@ -1,7 +1,8 @@
 ---
 title: "Schematics!"
 date: 2015-11-18T09:31:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["em", "learning", "pinball", "pinball-restoration", "schematics"]
 cover: "/media/2025/03/133558890700-scaled.jpg"
 ---

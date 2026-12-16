@@ -1,7 +1,7 @@
 ---
 title: "Big Guns flipper rebuilds"
 date: 2015-09-29T11:05:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "flipper-rebuild", "flipper-upgrade", "flippers", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/130120530145_1.jpg"
 ---

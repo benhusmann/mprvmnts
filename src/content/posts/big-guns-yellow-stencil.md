@@ -1,7 +1,7 @@
 ---
 title: "Big Guns yellow stencil"
 date: 2015-07-23T12:19:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "custom-paint", "pinball", "pinball-restoration", "stencil"]
 cover: "/media/2025/03/124897196240.jpg"
 ---

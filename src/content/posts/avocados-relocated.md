@@ -1,7 +1,7 @@
 ---
 title: "Avocados, relocated"
 date: 2007-08-13T11:07:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "avocado", "painting", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-08AUG_avocado_uprisejpg_1478736288_o-scaled.jpg"
 ---

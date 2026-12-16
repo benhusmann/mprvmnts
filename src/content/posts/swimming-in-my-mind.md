@@ -1,10 +1,10 @@
 ---
 title: "Swimming (in my mind)"
 date: 2020-09-25T12:05:16
-categories: ["music", "poetry"]
+category: "music"
 tags: ["audio", "mindfulness", "music", "personal-writing", "song", "songwriting", "swimming"]
 cover: "/media/2020/09/swimming_cover-1.png"
-description: "How to navigate the complex relationships between personal history and narratives, memory, and now? \"Swimming,\" is a mindful acknowledgement of this conundrum."
+excerpt: "How to navigate the complex relationships between personal history and narratives, memory, and now? \"Swimming,\" is a mindful acknowledgement of this conundrum."
 ---
 
 <div class="embed embed-video"><iframe src="https://www.youtube-nocookie.com/embed/awxYNYvmsI4\u0026feature=youtu.be" title="YouTube video" loading="lazy" allowfullscreen></iframe></div>

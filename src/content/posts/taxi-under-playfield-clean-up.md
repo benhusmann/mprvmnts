@@ -1,7 +1,7 @@
 ---
 title: "Taxi: under playfield clean-up"
 date: 2017-02-28T12:31:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "taxi"]
 cover: "/media/2025/03/157840258485_0-scaled.jpg"
 ---

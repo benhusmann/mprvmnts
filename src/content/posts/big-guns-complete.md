@@ -1,7 +1,7 @@
 ---
 title: "Big Guns, COMPLETE!"
 date: 2015-10-27T10:29:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "complete", "pinball", "pinball-restoration", "system-11", "williams"]
 cover: "/media/2025/03/132128729385_0-scaled.jpg"
 ---

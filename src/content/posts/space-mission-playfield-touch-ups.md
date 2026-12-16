@@ -1,7 +1,7 @@
 ---
 title: "Space Mission playfield touch-ups"
 date: 2015-09-08T11:33:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/128609736070_1.jpg"
 ---

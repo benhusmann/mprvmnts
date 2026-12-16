@@ -1,6 +1,7 @@
 ---
 title: "On optimizing my evening commute for speed"
 date: 2020-03-05T22:33:34
+category: "writing"
 tags: ["chicago", "walking"]
 cover: "/media/2020/03/downtown.png"
 comments:

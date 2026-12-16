@@ -1,7 +1,7 @@
 ---
 title: "Brooks Golden"
 date: 2014-08-12T20:35:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "brooks-golden", "chicago", "owls", "painting", "street-art", "studio"]
 cover: "/media/2025/08/2008-03MAR_owls-in-the-studio_2364411974_o-scaled.jpg"
 ---

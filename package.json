@@ -11,11 +11,12 @@
     "prebuild": "node scripts/import-media.mjs"
   },
   "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
-    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/inter-tight": "^5.3.1",
     "astro": "^7.5.2",
+    "rehype-raw": "^7.0.0",
     "sharp": "^0.35.6"
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: "Dang flipper bats"
 date: 2017-08-13T16:26:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "flippers", "pinball", "pinball-restoration"]
 cover: "/media/2025/02/164148964010_3-scaled.jpg"
 ---

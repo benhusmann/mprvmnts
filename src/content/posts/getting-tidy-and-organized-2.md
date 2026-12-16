@@ -1,7 +1,7 @@
 ---
 title: "Getting tidy and organized"
 date: 2018-02-11T16:08:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["process"]
 cover: "/media/2025/02/170783400130_0-scaled.jpg"
 ---

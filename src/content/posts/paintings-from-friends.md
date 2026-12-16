@@ -1,7 +1,7 @@
 ---
 title: "Paintings from friends"
 date: 2007-04-18T12:12:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "painting", "peabe", "revise", "saro", "street-art"]
 cover: "/media/2025/08/2008-04APR_my-office-wall_2423342063_o-scaled.jpg"
 ---

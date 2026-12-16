@@ -1,7 +1,7 @@
 ---
 title: "Brixie's monthly tournament"
 date: 2018-01-16T22:08:47
-categories: ["pinball"]
+category: "pinball"
 tags: ["location-pinball", "pinball", "tournament"]
 cover: "/media/2020/01/170174581070_1-scaled.jpg"
 ---

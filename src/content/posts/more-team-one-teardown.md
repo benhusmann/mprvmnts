@@ -1,7 +1,7 @@
 ---
 title: "More Team One teardown"
 date: 2017-05-29T16:48:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "team-one"]
 cover: "/media/2025/02/161047406155_3-scaled.jpg"
 ---

@@ -1,10 +1,10 @@
 ---
 title: "Drawing from nature"
 date: 2020-08-11T11:36:04
-categories: ["art"]
+category: "art"
 tags: ["art", "chicago", "day-lily", "drawing", "flowers", "hibiscus", "ink", "nature", "observational-drawing", "paper", "rose"]
 cover: "/media/2020/08/IMG_7650.jpg"
-description: "I've have been enjoying gardening and the specific wonders of nature this year. In the context of the confines of this pandemic, I am more aware of the small beauties in nature. There is more time, it seems, to look and notice and contemplate my surroundings. For even as the space I am living in doesn't change, the growing things inhabiting that space are constantly changing. I am drawn into this process."
+excerpt: "I've have been enjoying gardening and the specific wonders of nature this year. In the context of the confines of this pandemic, I am more aware of the small beauties in nature. There is more time, it seems, to look and notice and contemplate my surroundings. For even as the space I am living in doesn't change, the growing things inhabiting that space are constantly changing. I am drawn into this process."
 ---
 
 I've have been enjoying gardening and the specific wonders of nature this year. In the context of the confines of this pandemic, I am more aware of the small beauties in nature. There is more time, it seems, to look and notice and contemplate my surroundings. For even as the space I am living in doesn't change, the growing things inhabiting that space are constantly changing. I am drawn into this process.

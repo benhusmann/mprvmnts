@@ -1,7 +1,7 @@
 ---
 title: "Big Guns: cabinet stripes"
 date: 2015-08-03T12:30:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "custom-paint", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/125815790930_2.jpg"
 ---

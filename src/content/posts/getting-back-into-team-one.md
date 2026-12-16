@@ -1,7 +1,7 @@
 ---
 title: "Getting back into Team One"
 date: 2018-01-27T22:06:24
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "process", "repair", "team-one"]
 cover: "/media/2020/01/170174655830_0-scaled.jpg"
 ---

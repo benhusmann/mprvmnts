@@ -1,7 +1,7 @@
 ---
 title: "Taxi repairs and upgrades"
 date: 2018-09-02T20:34:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "repair", "system-11", "taxi", "williams"]
 cover: "/media/2020/01/177680738621_0-scaled.jpg"
 ---

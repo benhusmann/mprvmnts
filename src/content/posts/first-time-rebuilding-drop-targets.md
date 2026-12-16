@@ -1,7 +1,8 @@
 ---
 title: "First time rebuilding drop targets"
 date: 2016-09-05T14:09:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["drop-targets", "drops", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150051271785_0.jpg"
 ---

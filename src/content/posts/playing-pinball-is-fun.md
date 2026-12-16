@@ -1,7 +1,7 @@
 ---
 title: "Playing pinball is fun!"
 date: 2015-11-01T10:41:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball"]
 cover: "/media/2025/03/132378615015_1.jpg"
 ---

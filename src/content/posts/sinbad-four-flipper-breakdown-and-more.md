@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: four flipper breakdown and more"
 date: 2016-08-30T14:05:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["flippers", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/149730335355_2.jpg"
 ---

@@ -1,10 +1,11 @@
 ---
 title: "The Pilgrimage & The Presence"
 date: 2020-07-12T07:24:34
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["chicago", "personal-writing", "poem", "poetry", "sunrise"]
 cover: "/media/2020/07/IMG_7398.jpg"
-description: "A poem written as the sun rose over Lake Michigan in downtown Chicago."
+excerpt: "A poem written as the sun rose over Lake Michigan in downtown Chicago."
 ---
 
 **The Pilgrimage and The Presence**

@@ -1,7 +1,7 @@
 ---
 title: "Red Beet"
 date: 2007-07-18T10:35:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "beet", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-07JUL_beetjpg_1477878339_o-scaled.jpg"
 ---

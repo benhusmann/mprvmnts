@@ -1,7 +1,8 @@
 ---
 title: "Sinbad complete!"
 date: 2016-09-19T13:52:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["gottlieb", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150682416160_0.jpg"
 ---

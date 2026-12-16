@@ -1,7 +1,7 @@
 ---
 title: "Dorian's"
 date: 2020-05-20T16:28:43
-categories: ["art"]
+category: "art"
 tags: ["blind-contour", "dorians", "drawing"]
 cover: "/media/2020/05/dorians.png"
 ---

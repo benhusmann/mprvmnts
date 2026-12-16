@@ -1,7 +1,7 @@
 ---
 title: "More Team One vectors"
 date: 2018-08-17T20:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "process", "re-theme", "team-one"]
 cover: "/media/2020/01/177083537495.png"
 ---

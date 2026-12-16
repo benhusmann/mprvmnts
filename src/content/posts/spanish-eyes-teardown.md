@@ -1,7 +1,8 @@
 ---
 title: "Spanish Eyes teardown"
 date: 2016-02-07T16:06:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["em", "pinball", "pinball-restoration", "spanish-eyes", "teardown"]
 cover: "/media/2025/03/138958283016_6-scaled.jpg"
 ---

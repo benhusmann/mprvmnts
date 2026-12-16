@@ -1,7 +1,7 @@
 ---
 title: "Sinbad teardown"
 date: 2016-08-14T14:29:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad", "teardown"]
 cover: "/media/2025/03/148958689145_0.jpg"
 ---

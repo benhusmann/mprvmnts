@@ -1,7 +1,7 @@
 ---
 title: "Fun game on Spanish Eyes"
 date: 2016-06-07T14:57:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["center-pop", "em", "pinball", "spanish-eyes"]
 cover: "/media/2025/03/145588486375.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Big Guns board work"
 date: 2015-10-10T11:11:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "board-work", "circuit-board", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/130928362270_1.jpg"
 ---

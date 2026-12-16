@@ -1,0 +1,10 @@
+---
+// "01  Art · Apr 2026" plus optional extras ("12 images", "8 min read").
+import { catOf, catNum, fmtMonth, type Post } from '../lib/site';
+
+interface Props { post: Post; extra?: (string | false | undefined)[]; date?: string; class?: string; label?: string }
+const { post, extra = [], date, class: cls, label } = Astro.props;
+const c = catOf(post);
+const bits = [c.name + (label ? ` · ${label}` : ''), date ?? fmtMonth(post.data.date), ...extra.filter(Boolean)];
+---
+<p class:list={['meta', cls]}><span class="num code">{catNum(c)}  </span>{bits.join(' · ')}</p>

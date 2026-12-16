@@ -1,7 +1,8 @@
 ---
 title: "My Taxi playfield is a mess"
 date: 2016-09-21T13:44:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/150768361655_3.jpg"
 ---

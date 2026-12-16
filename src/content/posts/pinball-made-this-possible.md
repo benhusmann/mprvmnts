@@ -1,7 +1,8 @@
 ---
 title: "Pinball made this possible"
 date: 2017-10-29T15:06:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["rc-car", "repair"]
 cover: "/media/2025/03/166934234860_2-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Cala Ratjada, Islas Baleares"
 date: 2019-06-04T18:38:56
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "cala-ratjada", "friendscapes", "gouache", "isla-baleares", "island", "landscape", "painting", "paper", "spain", "tiny-landscapes"]
 cover: "/media/2020/01/20190604_231843-01.jpg"
 ---

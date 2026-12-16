@@ -1,7 +1,7 @@
 ---
 title: "Fog at dawn, Chicago"
 date: 2019-04-18T18:00:33
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "chicago", "favorite", "fog", "gouache", "lakeshore", "landscape", "painting", "paper", "tiny-landscapes", "urban"]
 cover: "/media/2020/01/20190417_215451-01.jpg"
 ---

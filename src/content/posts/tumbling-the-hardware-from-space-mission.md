@@ -1,7 +1,8 @@
 ---
 title: "Tumbling the hardware from Space Mission"
 date: 2015-06-30T12:57:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["hardware", "metal", "pinball", "pinball-restoration", "space-mission", "tumbler"]
 cover: "/media/2025/03/122912217185_6.jpg"
 ---

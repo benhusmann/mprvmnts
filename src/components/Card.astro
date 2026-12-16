@@ -1,0 +1,76 @@
+---
+// A post in the phone feed. Shows at most one image (two for a pair), at
+// about 800w, lazy-loaded. A post without an image gets a type card.
+import Pic from './Pic.astro';
+import MetaLine from './MetaLine.astro';
+import { cardKind } from '../lib/home';
+import { imagesOf, coverOf, excerpt, readTime, poemOf, mediaInfo, videosOf, type Post } from '../lib/site';
+
+interface Props { post: Post }
+const { post } = Astro.props;
+const kind = cardKind(post);
+const url = `/${post.id}/`;
+const imgs = imagesOf(post);
+const cover = coverOf(post);
+const d = post.data;
+const count = imgs.length > 1 ? `${imgs.length} images` : undefined;
+const video = videosOf(post)[0];
+const poster = video ? mediaInfo(video)?.poster : undefined;
+const entries = d.entries ?? [];
+---
+<article class:list={['card', `card-${kind}`]}>
+  {kind === 'list' ? (
+    <>
+      <MetaLine post={post} />
+      <a class="plain list-head" href={url}>
+        <span class="big-num">{entries.length && entries.at(-1)!.num.split('-').pop()}</span>
+        <span><span class="t">from {d.year}</span>{d.mix?.genres && <span class="meta">{d.mix.genres}</span>}</span>
+      </a>
+      <ol class="mini-list">
+        {entries.slice(0, 3).map((e) => <li><span class="meta">{e.num}</span>{e.title} – {e.artist}</li>)}
+      </ol>
+      {entries.length > 3 && <p class="meta">+ {entries.length - 3} more</p>}
+    </>
+  ) : kind === 'poem' ? (
+    <>
+      <MetaLine post={post} label="Short" />
+      <a class="plain" href={url}><p class="poem">{poemOf(post)}</p></a>
+    </>
+  ) : kind === 'music' ? (
+    <a class="plain music-row" href={url}>
+      <Pic src={cover!.src} sizes="88px" size={400} ratio="1/1" class="cover88" />
+      <span>
+        <MetaLine post={post} />
+        <span class="t">{d.title}</span>
+        <span class="meta ink">{d.bandcamp ? 'Listen on Bandcamp ↗' : 'Listen →'}</span>
+      </span>
+    </a>
+  ) : kind === 'type' ? (
+    <>
+      <MetaLine post={post} />
+      <a class="plain" href={url}><h2 class="type-title">{d.title}</h2></a>
+      <p class="lede">{excerpt(post, 160)}</p>
+      <p class="meta">{readTime(post)} min read</p>
+    </>
+  ) : (
+    <>
+      <MetaLine post={post} />
+      <a class="plain" href={url}>
+        {kind === 'pair' ? (
+          <div class="pair2">
+            {imgs.slice(0, 2).map((i) => <Pic src={i.src} sizes="50vw" size={400} ratio="1/1" />)}
+          </div>
+        ) : kind === 'video' ? (
+          <div class="bleed poster">
+            {poster ? <img src={poster} alt="" loading="lazy" decoding="async" width="800" height="450" /> : <Pic src={cover!.src} sizes="100vw" ratio="16/9" />}
+            <span class="play" aria-hidden="true"></span>
+          </div>
+        ) : (
+          <Pic src={cover!.src} sizes="100vw" ratio={kind === 'wide' ? '3/2' : '4/5'} class="bleed" />
+        )}
+        <h2 class="t">{d.title}</h2>
+      </a>
+      <p class="meta">{[count, video && '1 video'].filter(Boolean).join(' · ')}</p>
+    </>
+  )}
+</article>

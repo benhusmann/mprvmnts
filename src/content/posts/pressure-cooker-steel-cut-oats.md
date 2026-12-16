@@ -1,7 +1,8 @@
 ---
 title: "Pressure Cooker Un-soaked Steel Cut Oats"
 date: 2023-12-16T09:54:42
-categories: ["cooking"]
+category: "writing"
+template: "short"
 tags: ["pressure-cooker", "recipe", "steel-cut-oats", "unsoaked"]
 draft: true
 ---

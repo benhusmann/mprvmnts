@@ -1,9 +1,9 @@
 ---
 title: "Good in 10 (2002 version)"
 date: 2023-10-31T13:30:46
-categories: ["music"]
+category: "music"
 tags: ["2002", "best-of-list", "list", "mix", "mixtape", "music"]
-description: "I created this ten-song playlist in 2002 to epitomize my idea of \"good music.\""
+excerpt: "I created this ten-song playlist in 2002 to epitomize my idea of \"good music.\""
 ---
 
 The inspiration for "[Good in 10](/good-in-10/ "Good in 10")" was a playlist I made in 2002. Around that time I started an mp3 music blog and what follows is the inaugural post (with minor edits). It's interesting to see how my tastes have both changed and stayed pretty much the same. Here is the 2002 version of "Good in 10."

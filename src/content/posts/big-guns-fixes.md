@@ -1,7 +1,7 @@
 ---
 title: "Big Guns fixes"
 date: 2016-01-01T08:39:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball"]
 cover: "/media/2025/03/136438308875.jpg"
 ---

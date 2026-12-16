@@ -1,7 +1,7 @@
 ---
 title: "Backboxing"
 date: 2015-08-17T12:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "coin-door", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/126965057650_1.jpg"
 ---

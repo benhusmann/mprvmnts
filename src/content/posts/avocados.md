@@ -1,7 +1,7 @@
 ---
 title: "Avocados"
 date: 2007-06-22T08:32:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "avocado", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_avocado_pilsenjpg_1478735956_o-scaled.jpg"
 ---

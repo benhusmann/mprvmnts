@@ -1,10 +1,10 @@
 ---
 title: "Rethinking creative process"
 date: 2019-02-28T18:05:44
-categories: ["music"]
+category: "music"
 tags: ["journal", "music", "process", "writing"]
 cover: "/media/2019/02/20190227_104055.jpg"
-description: "I've learned a lot about making things and harnessing my creativity in the last twenty years, and I'm excited to apply what i've learned to music writing for the first time."
+excerpt: "I've learned a lot about making things and harnessing my creativity in the last twenty years, and I'm excited to apply what i've learned to music writing for the first time."
 ---
 
 ![](/media/2019/02/20190227_104055.jpg)

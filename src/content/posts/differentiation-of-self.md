@@ -1,10 +1,11 @@
 ---
 title: "Differentiation of self"
 date: 2020-06-13T20:16:00
-categories: ["art"]
+category: "art"
+template: "image-text"
 tags: ["acrylic", "art", "mindfulness", "monochromatic", "painting", "palette-cleaner", "paper", "portrait", "process", "self-portrait", "self-differentiation", "therapy"]
 cover: "/media/2020/06/img_7033-scaled.jpg"
-description: "A few years ago, I came to realize that I had a problem with self-differentiation. In my most important relationships I was being driven by a deep-seated fear of rejection and abandonment. My sense of self was WAY too tied up in others and outside forces."
+excerpt: "A few years ago, I came to realize that I had a problem with self-differentiation. In my most important relationships I was being driven by a deep-seated fear of rejection and abandonment. My sense of self was WAY too tied up in others and outside forces."
 ---
 
 ![](/media/2020/06/img_7033-scaled.jpg)

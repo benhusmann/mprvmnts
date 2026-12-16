@@ -1,7 +1,7 @@
 ---
 title: "Zucchini skateboard"
 date: 2009-03-02T21:21:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "flower", "painting", "paste-up", "skate", "skateboard", "the-grocer", "zucchini", "zucchini-flower"]
 cover: "/media/2025/08/2009-panel_baby-zucchini_SKATE.jpg"
 ---

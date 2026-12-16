@@ -1,7 +1,7 @@
 ---
 title: "Broken spinner, faulty lamp, more wood filler"
 date: 2015-07-01T12:39:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "pinball", "pinball-restoration", "surf-champ"]
 cover: "/media/2025/03/123005415195_1.jpg"
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Taxi posts puzzle, it's tricky"
 date: 2017-05-03T11:39:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "pinball-restoration", "playfield-repopulation", "taxi"]
 cover: "/media/2025/03/160285272730-scaled.jpg"
 ---

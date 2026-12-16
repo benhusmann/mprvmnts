@@ -1,7 +1,7 @@
 ---
 title: "Lemon"
 date: 2008-06-03T12:21:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "lemon", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2008-lemon3-context_2547940845_o.jpg"
 ---

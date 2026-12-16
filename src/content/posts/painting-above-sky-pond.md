@@ -1,10 +1,10 @@
 ---
 title: "Above Sky Pond"
 date: 2020-02-24T07:22:36
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "colorado", "discovery", "estes-park", "landscape", "painting", "resin", "sky-pond", "wood"]
 cover: "/media/2020/02/IMG_5305.jpg"
-description: "I am very pleased with how this painting turned out. There was a very real risk of overworking it and I managed to avoid that. I am still thinking about what i've learned with this painting, and I'll probably have to consolidate those thoughts into another post."
+excerpt: "I am very pleased with how this painting turned out. There was a very real risk of overworking it and I managed to avoid that. I am still thinking about what i've learned with this painting, and I'll probably have to consolidate those thoughts into another post."
 ---
 
 ![](/media/2020/02/IMG_5305.jpg)

@@ -1,10 +1,11 @@
 ---
 title: "Painting: River Through Mountains"
 date: 2020-02-17T17:27:38
-categories: ["art", "landscape"]
+category: "art"
+template: "image-text"
 tags: ["acrylic", "art", "color-palette", "experiment", "landscape", "mountain", "music", "painting", "process", "river", "stream", "wood"]
 cover: "/media/2020/02/River-through-Mountains-v1.jpg"
-description: "I decided to relieve myself of the impulse to make another tonal, semi-representative work by forcing myself to work with a non-representative palette. I painted this over three sessions and I feel pretty good about it."
+excerpt: "I decided to relieve myself of the impulse to make another tonal, semi-representative work by forcing myself to work with a non-representative palette. I painted this over three sessions and I feel pretty good about it."
 ---
 
 ![Painting: River Through Mountains](/media/2020/02/River-through-Mountains-v2.png)

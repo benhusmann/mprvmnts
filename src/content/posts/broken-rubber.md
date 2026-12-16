@@ -1,7 +1,8 @@
 ---
 title: "Broken rubber?"
 date: 2017-06-18T16:37:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["funhouse", "pinball"]
 cover: "/media/2025/02/162018416190_1-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Shiny pops"
 date: 2018-03-02T15:00:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pop-bumpers", "team-one"]
 cover: "/media/2025/03/171470256020_0-scaled.jpg"
 ---

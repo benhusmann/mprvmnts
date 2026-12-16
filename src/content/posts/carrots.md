@@ -1,7 +1,7 @@
 ---
 title: "Carrots"
 date: 2007-06-10T08:38:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "carrot", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_carrots-context_538846734_o.jpg"
 ---

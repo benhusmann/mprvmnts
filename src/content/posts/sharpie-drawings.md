@@ -1,7 +1,7 @@
 ---
 title: "Sharpie drawings"
 date: 2006-12-14T14:05:00
-categories: ["art"]
+category: "art"
 tags: ["drawing", "sharpie"]
 cover: "/media/2025/08/2006-history-hantics_321966773_o.jpg"
 ---

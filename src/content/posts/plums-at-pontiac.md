@@ -1,7 +1,7 @@
 ---
 title: "Plums at Pontiac"
 date: 2008-04-20T12:25:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "painting", "paste-up", "plum", "pontiac-cafe", "street-art", "the-grocer"]
 cover: "/media/2025/08/2008-The-Grocer-Plums-scaled.jpg"
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Taxi playfield comes home and the garage is a disaster"
 date: 2017-01-18T13:01:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["game-room", "pinball", "playfield", "taxi"]
 cover: "/media/2025/03/156067099640_0.jpg"
 ---

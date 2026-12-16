@@ -1,7 +1,7 @@
 ---
 title: "Loch Lake: session 2"
 date: 2020-03-02T07:11:00
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "colorado", "landscape", "painting", "process", "wood"]
 cover: "/media/2020/03/IMG_5355.jpg"
 ---

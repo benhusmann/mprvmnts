@@ -1,7 +1,7 @@
 ---
 title: "Here"
 date: 2023-06-02T14:18:00
-categories: ["music"]
+category: "music"
 tags: ["music", "song", "songwriting"]
 cover: "/media/2023/06/here.jpg"
 ---

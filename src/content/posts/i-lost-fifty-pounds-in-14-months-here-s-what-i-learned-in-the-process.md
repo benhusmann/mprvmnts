@@ -1,6 +1,7 @@
 ---
 title: "I lost fifty pounds in 14 months. Here's what I learned in the process"
 date: 2020-01-08T20:59:24
+category: "writing"
 tags: ["process"]
 draft: true
 ---

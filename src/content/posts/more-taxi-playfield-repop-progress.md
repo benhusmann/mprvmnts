@@ -1,7 +1,7 @@
 ---
 title: "More taxi playfield repop progress"
 date: 2017-05-08T11:29:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "taxi"]
 cover: "/media/2025/03/160466576135_0-scaled.jpg"
 ---

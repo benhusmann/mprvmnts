@@ -1,7 +1,7 @@
 ---
 title: "The valleys have all been filled"
 date: 2015-11-03T10:46:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/132540235200.jpg"
 ---

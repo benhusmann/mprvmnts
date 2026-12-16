@@ -1,7 +1,7 @@
 ---
 title: "Chopped the old tomato"
 date: 2019-04-03T23:52:13
-categories: ["art"]
+category: "art"
 tags: ["g", "grocer", "painting", "the-grocer", "tomato"]
 cover: "/media/2020/01/20190403_145530-scaled.jpg"
 ---

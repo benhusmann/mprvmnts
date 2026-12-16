@@ -1,7 +1,8 @@
 ---
 title: "Tumbling"
 date: 2017-05-23T16:50:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "tumbler"]
 cover: "/media/2025/02/161020572035_0-scaled.jpg"
 ---

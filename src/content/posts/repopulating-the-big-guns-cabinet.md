@@ -1,7 +1,7 @@
 ---
 title: "Repopulating the Big Guns cabinet"
 date: 2015-08-12T11:52:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["before-and-after", "big-guns", "cabinet", "pinball", "pinball-restoration", "repop"]
 cover: "/media/2025/03/126619787500_3-scaled.jpg"
 ---

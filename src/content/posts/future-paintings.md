@@ -1,7 +1,7 @@
 ---
 title: "Future paintings"
 date: 2020-02-17T06:28:00
-categories: ["art"]
+category: "art"
 tags: ["art", "panels", "priming"]
 cover: "/media/2020/02/16C87BE0-0DBC-41AF-B805-B93CB9F3CBF3.jpg"
 ---

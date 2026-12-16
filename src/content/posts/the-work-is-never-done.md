@@ -1,8 +1,9 @@
 ---
 title: "the Work is never done"
 date: 2020-03-02T17:47:00
+category: "writing"
 tags: ["journal", "meditation", "therapy"]
-description: "So it strikes me that, as much as I have changed, and continue to change, I will always make mistakes. I will never arrive, and the Work will never be finished until I am. For now, I will forgive myself and do my best not to pull the hoodie of unworthiness over my head."
+excerpt: "So it strikes me that, as much as I have changed, and continue to change, I will always make mistakes. I will never arrive, and the Work will never be finished until I am. For now, I will forgive myself and do my best not to pull the hoodie of unworthiness over my head."
 draft: true
 comments:
   - author: "Brian"

@@ -1,7 +1,7 @@
 ---
 title: "Taxi metals, polished up"
 date: 2017-03-10T12:22:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["metal", "metal-polishing", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/158257370730.jpg"
 ---

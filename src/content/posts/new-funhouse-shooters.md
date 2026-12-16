@@ -1,7 +1,7 @@
 ---
 title: "New Funhouse shooters"
 date: 2017-03-01T12:25:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["funhouse", "pinball", "shooter-rod"]
 cover: "/media/2025/03/157917473445-scaled.jpg"
 ---

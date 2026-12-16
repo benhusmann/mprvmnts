@@ -1,7 +1,7 @@
 ---
 title: "Blackout yellow drop target bank"
 date: 2016-04-10T15:11:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["blackout", "pinball"]
 cover: "/media/2025/03/142613561975_0-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Flipper buttons cleaned, bushings replaced"
 date: 2015-07-15T12:13:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["flipper-buttons", "pinball", "pinball-restoration", "surf-champ"]
 cover: "/media/2025/03/124220488915.jpg"
 ---

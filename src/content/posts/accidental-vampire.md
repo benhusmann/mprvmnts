@@ -1,7 +1,7 @@
 ---
 title: "Accidental Vampire"
 date: 2020-09-11T14:53:58
-categories: ["music", "poetry"]
+category: "music"
 tags: ["audio", "music", "personal-writing", "song", "songwriting", "writing"]
 cover: "/media/2020/09/cover_vamp-1.png"
 ---

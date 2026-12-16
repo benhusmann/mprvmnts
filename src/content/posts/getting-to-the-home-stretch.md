@@ -1,7 +1,7 @@
 ---
 title: "Getting to the home stretch"
 date: 2020-01-20T22:00:00
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "chicago", "landscape", "painting", "process", "urban", "wood"]
 cover: "/media/2020/01/IMG_4975.jpg"
 ---

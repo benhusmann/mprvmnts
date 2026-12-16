@@ -1,7 +1,7 @@
 ---
 title: "Working on a Star Wars mod"
 date: 2018-04-29T21:47:58
-categories: ["pinball"]
+category: "pinball"
 tags: ["comet-matrix", "dremel", "millenium-falcon", "mod", "star-wars", "toy", "x-wing"]
 cover: "/media/2020/01/173449999130_0-scaled.jpg"
 ---

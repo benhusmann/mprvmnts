@@ -1,7 +1,7 @@
 ---
 title: "Early watermelons"
 date: 2007-06-16T10:39:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "painting", "paste-up", "strawberry", "street-art", "the-grocer", "tomato", "watermelon"]
 cover: "/media/2025/08/2007-watermelon_fulljpg_1478741916_o.jpg"
 ---

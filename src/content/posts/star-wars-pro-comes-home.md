@@ -1,7 +1,7 @@
 ---
 title: "Star Wars (pro) comes home"
 date: 2018-03-09T21:50:38
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pro", "star-wars", "stern"]
 cover: "/media/2020/01/171794307320_2-scaled.jpg"
 ---

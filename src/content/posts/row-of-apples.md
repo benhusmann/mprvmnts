@@ -1,7 +1,7 @@
 ---
 title: "Row of Apples"
 date: 2007-06-29T14:08:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["apple", "art", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_applespontiacjpg_1477875423_o-scaled.jpg"
 ---

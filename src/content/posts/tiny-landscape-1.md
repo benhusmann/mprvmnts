@@ -1,7 +1,7 @@
 ---
 title: "Half Moon Bay (tiny landscape #1)"
 date: 2019-04-03T23:56:16
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "half-moon-bay", "landscape", "painting", "paper", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/20190402_203147-01-01.jpg"
 ---

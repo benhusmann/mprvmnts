@@ -1,7 +1,7 @@
 ---
 title: "Dune-top trees, Michigan"
 date: 2019-04-15T17:53:52
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "landscape", "michigan", "painting", "paper", "tiny-landscapes", "trees", "up", "upper-michigan"]
 cover: "/media/2020/01/20190415_230603-01.jpg"
 ---

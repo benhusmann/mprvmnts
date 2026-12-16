@@ -1,7 +1,7 @@
 ---
 title: "\"just one more thing\""
 date: 2017-03-11T12:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "playfield", "taxi"]
 cover: "/media/2025/03/158312612895_0-scaled.jpg"
 ---

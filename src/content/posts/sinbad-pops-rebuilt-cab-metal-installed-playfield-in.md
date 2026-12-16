@@ -1,7 +1,7 @@
 ---
 title: "Sinbad: pops rebuilt, cab metal installed, playfield in"
 date: 2016-09-12T13:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150355982605_3.jpg"
 ---

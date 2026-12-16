@@ -1,10 +1,10 @@
 ---
 title: "Flood Reflections at Rutherford-Sayre Park, Chicago"
 date: 2020-01-29T07:19:04
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "chicago", "city", "landscape", "painting", "park", "reflection", "sayre-park", "urban", "wood"]
 cover: "/media/2020/01/IMG_5102.jpg"
-description: "I finished this painting and I'm feeling pretty good about it. The goal was to paint 2 foot square acrylic version of the very small gouache painting I made last year (below), using only the painting as a reference rather than the original photo reference."
+excerpt: "I finished this painting and I'm feeling pretty good about it. The goal was to paint 2 foot square acrylic version of the very small gouache painting I made last year (below), using only the painting as a reference rather than the original photo reference."
 ---
 
 ![](/media/2020/01/IMG_5102.jpg)

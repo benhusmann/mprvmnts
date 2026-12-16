@@ -1,13 +1,25 @@
 ---
 import '../styles/global.css';
-import { SITE, NAV, catUrl } from '../lib/site';
+import font400 from '@fontsource/inter-tight/files/inter-tight-latin-400-normal.woff2?url';
+import font700 from '@fontsource/inter-tight/files/inter-tight-latin-700-normal.woff2?url';
+import { CATEGORIES } from '../data/categories';
+import { SITE, catNum, catUrl } from '../lib/site';
 
-interface Props { title?: string; description?: string; home?: boolean; cat?: string; image?: string }
-const { title, description = SITE.description, home = false, cat, image } = Astro.props;
-const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title}: ${SITE.description}`;
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  /** Which header to show on phones: category tiles, or the slim post bar. */
+  head?: 'tiles' | 'post';
+  /** Current category slug, or 'all' / 'archive' for the archive pages. */
+  current?: string;
+  /** Count shown in the "All" tile on archive pages (turns the tiles into a filter). */
+  allCount?: number;
+  meta?: string;
+}
+const { title, description = SITE.description, image, head = 'tiles', current, allCount, meta = SITE.description } = Astro.props;
+const pageTitle = title ? `${title} · ${SITE.title}` : `${SITE.title}: ${SITE.description}`;
 const path = Astro.url.pathname;
-const letters = 'improvements'.split('');
-const missing = new Set([0, 4, 6, 8]); // i, o, e, e
 ---
 <!doctype html>
 <html lang="en">
@@ -19,36 +31,87 @@ const missing = new Set([0, 4, 6, 8]); // i, o, e, e
     <link rel="canonical" href={new URL(path, Astro.site)} />
     <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={font400} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={font700} as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)" />
     <meta property="og:title" content={title ?? SITE.title} />
     <meta property="og:description" content={description} />
     {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+    <slot name="head" />
   </head>
-  <body class={home ? 'home' : undefined} data-cat={cat}>
-    <header class="site-header">
-      <div class="wrap">
-        <div>
-          <a class="wordmark" href="/" aria-label="mprvmnts, home">{letters.map((l, i) =>
-            missing.has(i) ? <span class="v" aria-hidden="true">{l}</span> : <span aria-hidden="true">{l}</span>
-          )}</a>
-          {home && <p class="tagline">{SITE.description}</p>}
-        </div>
-        <nav class="nav" aria-label="Categories">
-          {NAV.map((n) => (
-            <a href={catUrl(n.cat)} aria-current={path.startsWith(catUrl(n.cat)) ? 'page' : undefined}>{n.label}</a>
-          ))}
-          <a href="/archive/" aria-current={path.startsWith('/archive') ? 'page' : undefined}>archive</a>
-        </nav>
+  <body>
+    <header class="site-head wrap g12">
+      <div class="bar">
+        <a class="wordmark" href="/">mprvmnts</a>
+        {head === 'post'
+          ? <a class="back" href="/archive/">← All posts</a>
+          : <span class="meta">{meta}</span>}
+        <span class="meta desk-only">{SITE.description}</span>
       </div>
+      {head === 'tiles' && (
+        <nav class="tiles" aria-label="Categories">
+          {allCount !== undefined && (
+            <a class="tile" href="/archive/" aria-current={current === 'all' ? 'page' : undefined}><span>All</span><span>{allCount}</span></a>
+          )}
+          {CATEGORIES.map((c) => (
+            <a class="tile" href={catUrl(c)} aria-current={current === c.slug ? 'page' : undefined}>
+              <span class="num">{catNum(c)}</span><span>{c.short ?? c.name}</span>
+            </a>
+          ))}
+          {allCount === undefined && <a class="tile inv" href="/archive/"><span>Archive</span><span aria-hidden="true">→</span></a>}
+        </nav>
+      )}
+      <nav class="toprow" aria-label="Categories">
+        {CATEGORIES.map((c) => (
+          <a href={catUrl(c)} aria-current={current === c.slug ? 'page' : undefined}><span class="meta num">{catNum(c)}</span>{c.name}</a>
+        ))}
+        <a href="/archive/" aria-current={current === 'all' || current === 'archive' ? 'page' : undefined}><span class="meta">→</span>Index</a>
+      </nav>
     </header>
-    <main class="wrap">
+    <main>
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <span>© {new Date().getFullYear()} {SITE.author}</span>
-        {SITE.links.map((l) => <a href={l.href}>{l.label}</a>)}
-        <a href="/rss.xml">RSS</a>
+    <footer class="site-foot wrap">
+      <div class="cols">
+        <p class="meta note">© {new Date().getFullYear()} {SITE.author}. Thinking and making stuff since 1995.</p>
+        <div class="c1">
+          <h2>Categories</h2>
+          <ul>{CATEGORIES.map((c) => <li><a href={catUrl(c)}><span class="num meta">{catNum(c)}</span>&nbsp; {c.name}</a></li>)}</ul>
+        </div>
+        <div class="c2">
+          <h2>Elsewhere</h2>
+          <ul>
+            {SITE.elsewhere.map((l) => <li><a href={l.href}>{l.label} ↗</a></li>)}
+            <li><a href="/rss.xml">RSS</a></li>
+            <li><a href="/archive/">Archive</a></li>
+          </ul>
+        </div>
       </div>
     </footer>
+    <script>
+      // Click-to-load players: YouTube, Spotify, Bandcamp. Without JS the
+      // facade is a plain link to the video or album.
+      document.addEventListener('click', (e) => {
+        const a = (e.target as Element).closest<HTMLElement>('.facade');
+        if (!a || (e as MouseEvent).metaKey || (e as MouseEvent).ctrlKey) return;
+        const yt = a.dataset.yt;
+        let src = yt ? `https://www.youtube-nocookie.com/embed/${yt}?autoplay=1` : a.dataset.embed;
+        if (src && a.dataset.bc !== undefined) {
+          const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+          src += dark ? 'bgcol=111111/linkcol=ff5a3d/' : 'bgcol=ffffff/linkcol=d81e05/';
+        }
+        if (!src) return;
+        e.preventDefault();
+        const f = document.createElement('iframe');
+        f.src = src;
+        f.className = 'embedded' + (yt ? ' yt' : a.dataset.bc !== undefined ? ' bc' : '');
+        f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+        f.allowFullscreen = true;
+        f.title = yt ? 'YouTube video' : 'Audio player';
+        if (!yt) f.style.height = (a.dataset.h ?? '352') + 'px';
+        a.replaceWith(f);
+      });
+    </script>
   </body>
 </html>

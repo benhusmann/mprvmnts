@@ -1,0 +1,425 @@
+review,slug,title,date,old_categories,category,template,images,words,draft,note
+yes,the-roller-coaster,The Roller Coaster,2020-08-02,music + poetry,music,media,1,426,,Song with lyrics; was music + poetry
+yes,accidental-vampire,Accidental Vampire,2020-09-11,music + poetry,music,media,0,184,,Song with lyrics; was music + poetry
+yes,swimming-in-my-mind,Swimming (in my mind),2020-09-25,music + poetry,music,media,0,276,,Song with lyrics; was music + poetry
+yes,abstract-playground,Abstract playground,2019-03-13,art,photography,image,8,26,,Playground photos taken as painting reference. Photography candidate
+yes,my-1940s-detective-style,My 1940s detective style,2019-12-07,,photography,image,1,19,,Costume self-portrait for a photo project. Photography candidate
+,self-exploration-day-part-1,"Self exploration day part 1, Meditation, Ice Skating, Art Institute",2020-02-15,art,writing,image,7,0,,"Sketchbook pages photographed: Writing, kept as a photo gallery so the pages can be read full screen (Ben)"
+yes,fathers-days,Father's Days,2020-06-27,,photography,image,1,56,,"One photo collage with a short note. Photography, or keep in Writing"
+yes,macro-nature,Macro nature,2020-09-25,art,photography,image,18,36,,Phone macro-lens photos. Strong Photography candidate
+yes,big-guns-cabinet-paint-prep,Big Guns cabinet paint prep,2015-07-08,,pinball,image,4,131,,Big Guns restoration
+yes,new-legs-for-big-guns,New legs for Big Guns!,2015-08-10,,pinball,image,8,63,,Big Guns restoration
+yes,workshop-progess-update,Workshop progess update,2017-01-29,,projects,image-text,8,8,,"Workshop shelving rebuild. Projects candidate, or Pinball if this is the pinball workshop"
+yes,headboard-shelf-for-the-loft,Headboard/shelf for the loft,2018-12-27,,projects,image-text,7,71,,"Woodworking for the house. Projects candidate, or Art"
+yes,fireplace-demolition,Fireplace demolition,2019-12-29,,projects,image-text,10,81,,"House project. Projects candidate, or Writing"
+yes,designing-a-disc-golf-course,Designing a disc golf course,2024-01-31,,projects,image-text,3,203,yes,Disc golf course on your property. Projects candidate
+yes,artichokes,Artichokes,2007-06-11,,the-grocer,image-text,7,26,,Says it was painted and pasted up by The Grocer
+yes,three-practical-approaches-to-boosting-yourself-out-of-depression,Three non-drug approaches for managing depression,2019-02-25,,writing,long,1,1686,,Essay
+yes,i-lost-fifty-pounds-in-14-months-here-s-what-i-learned-in-the-process,I lost fifty pounds in 14 months. Here's what I learned in the process,2020-01-08,,writing,long,0,439,yes,Essay
+yes,setting-aside-balance,"Setting aside ""Balance"" in favor of self-awareness",2020-01-24,,writing,long,1,460,,Essay
+yes,self-exploration-day-part-2-honey-boy,"Honey Boy (Self exploration day, part 2)",2020-02-16,art,writing,long,9,267,,"Essay about seeing Honey Boy, with photos from the day. Was Art"
+yes,recalibration,Recalibration,2020-02-26,,writing,short,0,115,,Journal entry
+yes,the-work-is-never-done,the Work is never done,2020-03-02,,writing,long,0,899,yes,Essay
+yes,on-optimizing-my-evening-commute-for-speed,On optimizing my evening commute for speed,2020-03-05,,writing,long,1,566,,Essay
+yes,david-whyte-speaks-to-me,Everything Is Waiting For You (David Whyte),2020-07-01,,writing,long,0,602,yes,Essay about a poem
+yes,recipe-collard-greens-with-ham-hocks-and-beans,Collard Greens with Ham Hocks & Beans,2022-01-11,cooking,writing,long,1,614,,Recipe (was cooking)
+yes,recipe-cast-iron-skillet-pizza,Cast Iron Skillet Pizza,2022-04-26,cooking,writing,long,20,592,,"Recipe (was cooking). Mentions moving to the country, so maybe Projects"
+yes,pressure-cooker-steel-cut-oats,Pressure Cooker Un-soaked Steel Cut Oats,2023-12-16,cooking,writing,short,0,103,yes,Recipe (was cooking)
+yes,tv-shows-ive-watched,TV shows I've watched,2024-11-15,,writing,long,0,802,yes,"List-style essay, not a music list, so Writing"
+,gesture-drawings,Gesture drawings,1995-06-01,art,art,image,6,6,,
+,joes-chicken-shack,Joe's Chicken Shack,1995-06-08,art,art,image,1,24,,
+,small-abstract-paintings,Small abstract paintings,2000-08-02,art,art,image,3,94,,
+,sharpie-drawings,Sharpie drawings,2006-12-14,art,art,image,4,9,,
+,little-robot-painting,Little robot painting,2018-11-25,art,art,image,1,30,,
+,tomatoes-for-libby-process,Tomatoes for Libby (process),2018-12-17,art,art,image,1,26,,
+,iceland-painting,Iceland painting,2019-03-20,art + landscape,art,image,9,87,,Tiny landscapes (was art/landscape)
+,chopped-the-old-tomato,Chopped the old tomato,2019-04-03,art,art,image,1,81,,
+,tiny-landscape-1,Half Moon Bay (tiny landscape #1),2019-04-03,art + landscape,art,image,1,68,,Tiny landscapes (was art/landscape)
+,lake-myvatn-iceland,"Lake Myvatn, Iceland",2019-04-04,art + landscape,art,image,1,13,,Tiny landscapes (was art/landscape)
+,new-fruit-for-a-friend,New fruit for a friend,2019-04-05,art,art,image,8,64,,
+,sayre-park-chicago,"Sayre Park, Chicago",2019-04-05,art + landscape,art,image,2,31,,Tiny landscapes (was art/landscape)
+,palmquist-farm-wisconsin,"Palmquist Farm, Wisconsin",2019-04-06,art + landscape,art,image,1,0,,Tiny landscapes (was art/landscape)
+,badlands-south-dakota,"Badlands, South Dakota",2019-04-07,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,buyukada-turkey,"Buyukada, Turkey",2019-04-08,art + landscape,art,image,1,34,,Tiny landscapes (was art/landscape)
+,des-plaines-river-after-a-storm,"Des Plaines river, after a storm",2019-04-09,art + landscape,art,image,1,14,,Tiny landscapes (was art/landscape)
+,grand-marais-michigan,"Grand Marais, Michigan",2019-04-10,art + landscape,art,image,1,30,,Tiny landscapes (was art/landscape)
+,logan-square-chicago,"Logan Square, Chicago",2019-04-11,art + landscape,art,image,1,36,,Tiny landscapes (was art/landscape)
+,strokkur-geysir-iceland,"Strokkur Geysir, Iceland",2019-04-11,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,sunrise-at-sea,Sunrise at sea,2019-04-12,art + landscape,art,image,1,14,,Tiny landscapes (was art/landscape)
+,lake-michigan-wisconsin,Lake Michigan,2019-04-13,art + landscape,art,image,1,11,,Tiny landscapes (was art/landscape)
+,first-12-tiny-paintings,First 12 tiny paintings,2019-04-14,art + landscape,art,image,1,28,,Tiny landscapes (was art/landscape)
+,dune-top-trees-michigan,"Dune-top trees, Michigan",2019-04-15,art + landscape,art,image,1,12,,Tiny landscapes (was art/landscape)
+,gulfoss-iceland,"Gulfoss, Iceland",2019-04-15,art + landscape,art,image,1,8,,Tiny landscapes (was art/landscape)
+,half-moon-bay,Half Moon Bay,2019-04-17,art + landscape,art,image,2,14,,Tiny landscapes (was art/landscape)
+,fog-at-dawn-chicago,"Fog at dawn, Chicago",2019-04-18,art + landscape,art,image,1,46,,Tiny landscapes (was art/landscape)
+,indiana-windmills,Indiana windmills,2019-04-19,art + landscape,art,image,1,10,,Tiny landscapes (was art/landscape)
+,red-rock-canyon,"Red Rock Canyon, Nevada",2019-04-20,art + landscape,art,image,2,10,,Tiny landscapes (was art/landscape)
+,sunset-istanbul,"Sunset, Istanbul",2019-04-21,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,lake-superior-shoreline,Lake Superior shoreline,2019-04-22,art + landscape,art,image,1,12,,Tiny landscapes (was art/landscape)
+,tools-of-the-trade,Tools of the trade,2019-04-22,art,art,image,4,71,,
+,eight-more-paintings,Eight more paintings,2019-04-23,art + landscape,art,image,2,8,,Tiny landscapes (was art/landscape)
+,lake-superior-sundown,"Lake Superior, sundown",2019-04-23,art + landscape,art,image,1,0,,Tiny landscapes (was art/landscape)
+,iceland,Iceland,2019-04-24,art + landscape,art,image,1,7,,Tiny landscapes (was art/landscape)
+,interstate-falls-wisconsin,"Interstate Falls, Wisconsin",2019-04-26,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,view-from-a-hotel-window,View from a hotel window,2019-04-26,art + landscape,art,image,2,13,,Tiny landscapes (was art/landscape)
+,palmquist-farm-2,Palmquist Farm (2),2019-04-27,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,ayasofya,Ayasofya,2019-04-29,art + landscape,art,image,1,9,,Tiny landscapes (was art/landscape)
+,foggy-morning-grand-marais,"Foggy morning, Grand Marais",2019-04-30,art + landscape,art,image,1,11,,Tiny landscapes (was art/landscape)
+,reynisfjara-iceland,"Reynisfjara, Iceland",2019-05-01,art + landscape,art,image,1,10,,Tiny landscapes (was art/landscape)
+,chicago,Chicago,2019-05-02,art + landscape,art,image,1,11,,Tiny landscapes (was art/landscape)
+,three-sheets-of-paintings,Three sheets of paintings,2019-05-04,art + landscape,art,image,1,4,,Tiny landscapes (was art/landscape)
+,sorrento-italy,"Sorrento, Italy",2019-06-03,art + landscape,art,image,1,10,,Tiny landscapes (was art/landscape)
+,cala-ratjada-islas-baleares,"Cala Ratjada, Islas Baleares",2019-06-04,art + landscape,art,image,1,49,,Tiny landscapes (was art/landscape)
+,wildcat-canyon,Wildcat Canyon,2019-06-08,art + landscape,art,image,1,77,,Tiny landscapes (was art/landscape)
+,mount-kazbek-georgia,"Mount Kazbek, Georgia",2019-11-30,art + landscape,art,image,2,76,,Tiny landscapes (was art/landscape)
+,indonesia,Indonesia,2019-12-02,art + landscape,art,image,1,54,,Tiny landscapes (was art/landscape)
+,larger-landscapes-process,Larger landscapes (process),2020-01-02,art + landscape,art,image,3,66,,Tiny landscapes (was art/landscape)
+,boy-in-the-cactus,The boy in the cactus,2020-01-04,art,art,image,3,47,,
+,bring-in-the-lights,Bring in the lights,2020-01-05,art + landscape,art,image,1,7,,Tiny landscapes (was art/landscape)
+,painting-doodles,Painting doodles,2020-01-11,art + landscape,art,image,1,0,,Tiny landscapes (was art/landscape)
+,tree-woes,Tree woes,2020-01-12,art + landscape,art,image-text,2,185,,Tiny landscapes (was art/landscape)
+,getting-to-the-home-stretch,Getting to the home stretch,2020-01-20,art + landscape,art,image,2,15,,Tiny landscapes (was art/landscape)
+,what-am-i-trying-to-achieve,What am I trying to achieve?,2020-01-23,art,art,long,0,220,,
+,flood-reflections-at-rutherford-sayre-park-chicago,"Flood Reflections at Rutherford-Sayre Park, Chicago",2020-01-29,art + landscape,art,image,3,118,,Tiny landscapes (was art/landscape)
+,wisconsin-waterfall,Wisconsin Waterfall,2020-02-03,art + landscape,art,image,2,95,,Tiny landscapes (was art/landscape)
+,new-beginning,New Beginning,2020-02-05,art + landscape,art,image,1,46,,Tiny landscapes (was art/landscape)
+,not-so-precious,Not so precious,2020-02-06,art + landscape,art,image,2,67,,Tiny landscapes (was art/landscape)
+,another-experiment,Another experiment,2020-02-09,art + landscape,art,image,1,71,,Tiny landscapes (was art/landscape)
+,future-paintings,Future paintings,2020-02-17,art,art,image,2,73,,
+,painting-river-through-mountains,Painting: River Through Mountains,2020-02-17,art + landscape,art,image-text,1,166,,Tiny landscapes (was art/landscape)
+,starting-something-new,Starting something new,2020-02-21,art + landscape,art,image-text,3,263,,Tiny landscapes (was art/landscape)
+,a-very-good-session,A very good painting session,2020-02-23,art + landscape,art,image,2,126,,Tiny landscapes (was art/landscape)
+,painting-wild-basin,Wild Basin,2020-02-23,art + landscape,art,image,1,81,,Tiny landscapes (was art/landscape)
+,gestural-landscape-practice,Gestural landscape practice,2020-02-24,art + landscape,art,image,1,80,,Tiny landscapes (was art/landscape)
+,painting-above-sky-pond,Above Sky Pond,2020-02-24,art + landscape,art,image,1,79,,Tiny landscapes (was art/landscape)
+,a-big-scale-up,A big scale-up,2020-02-28,art + landscape,art,image-text,1,204,,Tiny landscapes (was art/landscape)
+,loch-lake-session-2,Loch Lake: session 2,2020-03-02,art + landscape,art,image,2,147,,Tiny landscapes (was art/landscape)
+,more-experiments,More painting experiments,2020-03-05,art + landscape,art,image,3,134,,Tiny landscapes (was art/landscape)
+,dorians,Dorian's,2020-05-20,art,art,image,1,90,,
+,landscape-sketches,Landscape sketches,2020-05-20,art + landscape,art,image,2,131,,Tiny landscapes (was art/landscape)
+,differentiation-of-self,Differentiation of self,2020-06-13,art,art,image-text,1,570,,
+,returning,Returning to painting,2020-06-13,art + landscape,art,image,1,95,,Tiny landscapes (was art/landscape)
+,drawing-from-nature,Drawing from nature,2020-08-11,art,art,image,20,99,,
+,may-river-and-palmetto-tree,"May river, palmetto tree",2020-08-26,art + landscape,art,image,2,131,,Tiny landscapes (was art/landscape)
+,experiments,Experiments,2020-08-28,art,art,image,2,17,,
+,obverstractions,Obverstractions,2020-11-02,art + obverstraction,art,image-text,2,228,,Was art/obverstraction
+,a-larger-journey-process-process-process,"Painting larger, process",2021-03-09,art + obverstraction,art,image,11,71,,Was art/obverstraction
+,creek-sketch,Creek sketch,2021-04-01,art + landscape,art,image,1,46,,Tiny landscapes (was art/landscape)
+,fixing-up-the-old-fernandes,Fixing up the old Fernandes,2018-12-01,music,music,media,10,55,,
+,twenty-from-eighteen,20 from 2018,2019-02-20,music,music,list,1,486,,Year-end list (Lists folded into Music)
+,rethinking-creative-process,Rethinking creative process,2019-02-28,music,music,media,1,256,,
+,mix-15-from-2019,15 from 2019,2020-01-12,music,music,list,1,1348,,Year-end list (Lists folded into Music)
+,song-here,Here,2023-06-02,music,music,media,0,208,,
+,song-cant-ignore,Can't Ignore,2023-06-20,music,music,media,0,211,,
+,good-in-10-2002-version,Good in 10 (2002 version),2023-10-31,music,music,media,0,1316,,
+,good-in-10,Good in 10 (2023 version),2023-11-02,music,music,media,0,1608,,
+,same-old-me,Same Old Me,2024-11-26,music,music,media,0,220,,
+,sbarro-in-baltimore,Sbarro in Baltimore,2025-03-06,music,music,media,0,200,yes,
+,16-from-2023,16 from 2023,2025-03-17,music,music,list,1,795,,Year-end list (Lists folded into Music)
+,16-from-2022,16 from 2022,2025-03-24,music,music,list,1,1005,,Year-end list (Lists folded into Music)
+,19-from-2024,19 from 2024,2025-03-25,music,music,list,1,1419,,Year-end list (Lists folded into Music)
+,welcome-to-your-future-happiness,Welcome To Your Future Happiness,2026-04-28,music,music,media,0,263,,
+,local-music,LOCAL MUSIC,2026-04-29,music,music,media,0,320,,
+,19-from-2025,19 from 2025,2026-07-20,music,music,list,1,1139,,Year-end list (Lists folded into Music)
+,big-guns-stripdown,Big Guns stripdown,2014-10-18,pinball,pinball,image,16,40,,
+,rusty-parts,Rusty parts,2015-03-25,pinball,pinball,image,2,50,,
+,surf-champ-before-after-photos,Surf Champ - before & after photos,2015-06-04,pinball,pinball,image-text,20,161,,
+,coin-door-teardown,Coin door teardown,2015-06-10,pinball,pinball,image,4,21,,
+,shooter-looking-good,Shooter looking good,2015-06-10,pinball,pinball,image,1,5,,
+,my-space-mission-begins,My Space Mission begins,2015-06-12,pinball,pinball,image,8,39,,
+,added-some-light-feature-mods-to-blackout,Added some light feature mods to Blackout,2015-06-29,pinball,pinball,image,12,142,,
+,tumbling-the-hardware-from-space-mission,Tumbling the hardware from Space Mission,2015-06-30,pinball,pinball,image-text,14,173,,
+,broken-spinner-faulty-lamp-more-wood-filler,"Broken spinner, faulty lamp, more wood filler",2015-07-01,pinball,pinball,image,8,115,,
+,cleaning-the-space-mission-playfield,Cleaning the Space Mission playfield,2015-07-02,pinball,pinball,image,4,126,,
+,alcohol-and-magic-eraser,Alcohol and magic eraser,2015-07-03,pinball,pinball,image,10,66,,
+,touched-up-some-red-paint,Touched up some red paint,2015-07-03,pinball,pinball,image,8,63,,
+,cabinet-repair-and-prime,Cabinet repair and prime,2015-07-04,pinball,pinball,image,4,47,,
+,final-round-of-touch-ups,Final round of touch-ups,2015-07-05,pinball,pinball,image,8,47,,
+,spinner-woes-and-a-stop-gap-solution,Spinner woes and a stop gap solution,2015-07-06,pinball,pinball,image,4,79,,
+,yet-more-playfield-prep,Yet more playfield prep,2015-07-07,pinball,pinball,image,4,114,,
+,spraying,Spraying!,2015-07-09,pinball,pinball,image,4,54,,
+,a-full-days-work,A full day’s work,2015-07-10,pinball,pinball,image,16,120,,
+,power-box-resto,Power box resto,2015-07-13,pinball,pinball,image,6,64,,
+,fixing-the-cabinet-floor,Fixing the cabinet floor,2015-07-14,pinball,pinball,image,1,79,,
+,flipper-buttons-cleaned-bushings-replaced,"Flipper buttons cleaned, bushings replaced",2015-07-15,pinball,pinball,image,1,141,,
+,big-guns-tilt-mech-coin-door-reassembled,Big Guns: tilt mech & coin door reassembled,2015-07-17,pinball,pinball,image,7,101,,
+,wet-sanding-cabinet-grills-speaker,"Wet sanding, cabinet grills, speaker",2015-07-19,pinball,pinball,image,1,68,,
+,big-guns-yellow-stencil,Big Guns yellow stencil,2015-07-23,pinball,pinball,image,1,119,,
+,cabinet-stencil-disaster,Cabinet stencil disaster,2015-07-24,pinball,pinball,image-text,3,218,,
+,a-make-it-work-moment-for-big-guns,A “Make it work” moment for Big Guns,2015-07-25,pinball,pinball,image-text,8,281,,
+,big-guns-odds-ends,Big Guns odds & ends,2015-07-27,pinball,pinball,image,1,93,,
+,custom-big-guns-cab-painting,Custom Big Guns cab painting,2015-07-31,pinball,pinball,image,2,114,,
+,masking-for-stripes,Masking for stripes,2015-08-02,pinball,pinball,image,1,91,,
+,big-guns-cabinet-stripes,Big Guns: cabinet stripes,2015-08-03,pinball,pinball,image,6,81,,
+,removing-mylar-from-around-the-pops,Removing mylar from around the pops,2015-08-06,pinball,pinball,image,1,150,,
+,black-touch-ups,Black touch-ups,2015-08-07,pinball,pinball,image,2,111,,
+,repopulating-the-big-guns-cabinet,Repopulating the Big Guns cabinet,2015-08-12,pinball,pinball,image,13,60,,
+,regraining-side-rails-more,Regraining side rails & more,2015-08-14,pinball,pinball,image,1,108,,
+,big-guns-cabinet-complete,Big Guns cabinet complete,2015-08-15,pinball,pinball,image-text,10,180,,
+,emptying-the-big-guns-backbox,Emptying the Big Guns backbox,2015-08-16,pinball,pinball,image,4,101,,
+,backboxing,Backboxing,2015-08-17,pinball,pinball,image,2,141,,
+,productive-night,Productive night,2015-08-25,pinball,pinball,image,6,121,,
+,backbox-metal,Backbox metal,2015-08-26,pinball,pinball,image,1,25,,
+,kings-chamber,King's Chamber,2015-08-28,pinball,pinball,image,1,76,,
+,playfield-touch-ups-teal-complete,Space Mission touch ups: teal complete,2015-08-30,pinball,pinball,image,2,64,,
+,space-mission-touch-ups-blue,Space Mission touch-ups: blue,2015-08-30,pinball,pinball,image,1,56,,
+,space-mission-playfield-touch-ups,Space Mission playfield touch-ups,2015-09-08,pinball,pinball,image,5,106,,
+,rolling-over,Rolling over,2015-09-09,pinball,pinball,image,1,20,,
+,finished-painting-space-mission,Finished painting Space Mission,2015-09-10,pinball,pinball,image,2,49,,
+,filling-cupped-inserts,Filling cupped inserts,2015-09-12,pinball,pinball,image,1,34,,
+,big-guns-backbox-painting-progress,Big Guns backbox painting progress,2015-09-13,pinball,pinball,image,1,7,,
+,zizzle-and-taxi,Zizzle Pirates & Taxi,2015-09-13,pinball,pinball,image,2,123,,
+,tearing-down-shadow,Tearing down Shadow,2015-09-14,pinball,pinball,image,2,16,,
+,backbox-spray-results,Backbox spray results,2015-09-16,pinball,pinball,image,4,78,,
+,backbox-stripe-sketch,Backbox stripe sketch,2015-09-16,pinball,pinball,image,2,60,,
+,weekend-progress,Weekend Progress,2015-09-20,pinball,pinball,image-text,10,412,,
+,block-sanding-and-stripe-painting,Block sanding and stripe painting,2015-09-21,pinball,pinball,image-text,2,158,,
+,big-guns-backbox-stripes-complete,Big Guns backbox stripes complete,2015-09-22,pinball,pinball,long,0,176,,
+,big-guns-backbox-stuff,Big Guns backbox stuff,2015-09-22,pinball,pinball,image,2,85,,
+,a-big-weekend-for-big-guns,A big weekend for Big Guns,2015-09-27,pinball,pinball,image-text,20,557,,
+,teardown-diagram-drawings,Teardown diagram drawings,2015-09-28,pinball,pinball,image,1,50,,
+,big-guns-flipper-rebuilds,Big Guns flipper rebuilds,2015-09-29,pinball,pinball,image,4,51,,
+,troubleshootin,Troubleshooting,2015-09-29,pinball,pinball,image,1,51,,
+,slow-and-steady-motion,Slow and steady motion,2015-10-08,pinball,pinball,image,1,122,,
+,soldering-night,Soldering night,2015-10-09,pinball,pinball,image,8,36,,
+,big-guns-board-work,Big Guns board work,2015-10-10,pinball,pinball,image,2,107,,
+,repopulating-is-the-fun-part,Repopulating is the fun part,2015-10-11,pinball,pinball,image,14,96,,
+,big-guns-even-closer,Big Guns even closer,2015-10-12,pinball,pinball,image,1,135,,
+,big-guns-assembly-complete,Big Guns: assembly complete!,2015-10-16,pinball,pinball,image,1,49,,
+,more-taxi-teardown-2,More Taxi teardown,2015-10-25,pinball,pinball,image,1,53,,
+,rotisserie-time-for-taxi,Rotisserie time for Taxi,2015-10-25,pinball,pinball,image,1,99,,
+,sad-sad-taxi-playfield,Sad sad Taxi playfield,2015-10-25,pinball,pinball,image,1,23,,
+,gameroom-pano,Gameroom pano,2015-10-26,pinball,pinball,image,1,5,yes,
+,big-guns-complete,"Big Guns, COMPLETE!",2015-10-27,pinball,pinball,image,15,71,,
+,im-still-sanding,I’m still sanding,2015-10-29,pinball,pinball,image,1,123,,
+,playing-pinball-is-fun,Playing pinball is fun!,2015-11-01,pinball,pinball,image,4,66,,
+,another-roll,Another roll,2015-11-02,pinball,pinball,image,1,101,,
+,the-valleys-have-all-been-filled,The valleys have all been filled,2015-11-03,pinball,pinball,image,1,132,,
+,taxi-hardware-sorting,Taxi: hardware sorting,2015-11-04,pinball,pinball,image,1,39,,
+,more-block-sanding-on-space-mission,More block sanding on Space Mission,2015-11-07,pinball,pinball,image,2,60,,
+,more-taxi-teardown,More Taxi teardown,2015-11-08,pinball,pinball,image,1,34,,
+,big-guns-odds-and-ends,Big Guns odds and ends,2015-11-09,pinball,pinball,image-text,1,184,,
+,yet-more-taxi-teardown,Yet more Taxi teardown,2015-11-11,pinball,pinball,image,1,29,,
+,discouraged,Discouraged,2015-11-18,pinball,pinball,long,0,202,,
+,schematics,Schematics!,2015-11-18,pinball,pinball,image-text,1,257,,
+,schematics-to-the-rescue,Schematics to the rescue!,2015-11-19,pinball,pinball,image-text,4,329,,
+,chicago-street-pinball-arcade,Chicago Street Pinball Arcade,2015-11-27,pinball,pinball,image,1,90,,
+,clear-coating-space-mission,Clear coating Space Mission,2015-12-01,pinball,pinball,image,2,71,,
+,big-guns-and-taxi-work,Big Guns and Taxi work,2015-12-08,pinball,pinball,image-text,5,195,,
+,space-mission-playfield-wet-sand-cut-and-polish,"Space Mission playfield: wet sand, cut, and polish!",2015-12-12,pinball,pinball,image,1,50,,
+,parts-from-marco,Parts from Marco,2015-12-16,pinball,pinball,image,1,67,,
+,big-guns-frustrations,Big Guns: frustrations,2015-12-20,pinball,pinball,image-text,5,436,,
+,em-odds-and-ends,EM odds and ends,2015-12-26,pinball,pinball,image-text,8,279,,
+,good-work-day,Good work day with E,2015-12-29,pinball,pinball,image-text,1,186,,
+,big-guns-fixes,Big Guns fixes,2016-01-01,pinball,pinball,image,1,54,,
+,new-pin-spanish-eyes,New pin: Spanish Eyes,2016-01-01,pinball,pinball,image,2,122,,
+,playing-great-pins-and-adding-to-my-wishlist,Playing great pins and adding to my wishlist,2016-01-03,pinball,pinball,image,6,65,,
+,pinball-hall-of-fame-part-1,Pinball Hall of Fame (part 1),2016-01-08,pinball,pinball,image,18,28,,
+,pinball-hall-of-fame-part-2,Pinball Hall of Fame (part 2),2016-01-08,pinball,pinball,image,18,27,,
+,pinball-hall-of-fame-part-3,Pinball Hall of Fame (part 3),2016-01-08,pinball,pinball,image,18,44,,
+,first-repairs-on-spanish-eyes,First repairs on Spanish Eyes,2016-01-31,pinball,pinball,long,0,126,,
+,sticking-10s-score-unstuck-and-other-spanish-eyes-troubleshooting,"Sticking 10s score unstuck, and other Spanish Eyes troubleshooting",2016-02-01,pinball,pinball,long,0,247,,
+,testing-out-different-colored-star-posts,Testing out different colored star posts,2016-02-05,pinball,pinball,image,1,46,,
+,plugging-away-at-shadow,Plugging away at Shadow,2016-02-07,pinball,pinball,image,10,137,,
+,spanish-eyes-teardown,Spanish Eyes teardown,2016-02-07,pinball,pinball,image-text,12,380,,
+,tumble-time-for-space-mission-parts,Tumble time for Space Mission parts,2016-02-08,pinball,pinball,image,4,138,,
+,space-mission-playfield-restoration-complete,Space Mission playfield restoration complete,2016-02-10,pinball,pinball,image-text,1,332,,
+,em-work,EM work,2016-02-13,pinball,pinball,image,7,20,,
+,repopulating-space-mission,Repopulating Space Mission,2016-02-13,pinball,pinball,image,8,0,,
+,space-mission-mostly-complete,"Space Mission, (mostly) complete!",2016-02-14,pinball,pinball,image,5,126,,
+,shooter-rebuild,Shooter rebuild,2016-02-20,pinball,pinball,image,1,15,,
+,spanish-eyes-touch-ups,Spanish Eyes: playfield touch ups,2016-02-27,pinball,pinball,image,9,18,,
+,space-mission-before-and-after-restoration,Space Mission: Before and After Restoration,2016-03-02,pinball,pinball,image-text,16,230,,
+,tumbler-bounty,Tumbler bounty,2016-03-03,pinball,pinball,image,1,50,,
+,rebuilding-spanish-eyes-pops,Rebuilding Spanish Eyes pops,2016-03-07,pinball,pinball,image,1,19,,
+,repopulating-and-rebuilding-spanish-eyes,Repopulating and rebuilding Spanish Eyes,2016-03-11,pinball,pinball,image,1,57,,
+,spanish-eyes-complete-and-fun-fun-fun,Spanish Eyes complete and fun fun fun,2016-03-13,pinball,pinball,image,1,31,,
+,staying-organized,Staying organized,2016-03-15,pinball,pinball,image-text,1,245,,
+,gottlieb-chime-unit-for-spanish-eyes,Gottlieb chime unit for Spanish Eyes,2016-03-18,pinball,pinball,image,1,93,,
+,shadow-cleaning-and-sanctum-repair,Shadow cleaning and sanctum repair,2016-03-25,pinball,pinball,image-text,6,176,,
+,sanctum-repair-and-more,Sanctum repair and more,2016-03-27,pinball,pinball,image-text,8,188,,
+,spanish-eyes-chime-unit-mod,Spanish Eyes Chime Unit Mod,2016-03-29,pinball,pinball,image-text,4,235,,
+,bringing-home-sinbad,Bringing home Sinbad,2016-04-02,pinball,pinball,image,1,0,yes,
+,gameroom-update,Gameroom update,2016-04-03,pinball,pinball,image,1,13,yes,
+,blackout-yellow-drop-target-bank,Blackout yellow drop target bank,2016-04-10,pinball,pinball,image,4,80,,
+,shadow-ready-to-wax-and-reassemble,Shadow ready to wax and reassemble,2016-05-08,pinball,pinball,image-text,5,253,,
+,shadow-sanctum-repair,Shadow sanctum repair,2016-05-21,pinball,pinball,image,5,60,,
+,fun-at-brixies,Fun at Brixie's,2016-06-03,pinball,pinball,image,8,20,,
+,fun-game-on-spanish-eyes,Fun game on Spanish Eyes,2016-06-07,pinball,pinball,image,1,37,,
+,gottlieb-team-one-new-to-me,Gottlieb Team One - new to me!,2016-06-12,pinball,pinball,image,5,110,,
+,good-times-playin-and-fixin,Good times playin and fixin,2016-06-30,pinball,pinball,long,0,200,,
+,cleaning-shadow-parts,Cleaning Shadow parts,2016-07-10,pinball,pinball,image,8,29,,
+,hbd-to-me,HBD (neon) to me!,2016-07-14,pinball,pinball,image,1,21,,
+,metal-metal-metal,Metal metal metal,2016-07-16,pinball,pinball,image,2,31,,
+,more-shadow-progress,More Shadow progress,2016-08-01,pinball,pinball,image,4,27,,
+,almost-almost-almost-shadow,Almost almost almost (Shadow),2016-08-04,pinball,pinball,image,1,87,,
+,shadow-complete,Shadow complete!,2016-08-05,pinball,pinball,image,1,48,,
+,spotlights-for-shadow-and-tidying-up,Spotlights for Shadow and tidying up,2016-08-07,pinball,pinball,image-text,2,195,,
+,pinball-planning-thoughts,Pinball planning thoughts,2016-08-11,pinball,pinball,long,0,404,,
+,shadows-final-battle,Shadow's Final Battle!,2016-08-13,pinball,pinball,image,1,59,,
+,sinbad-teardown,Sinbad teardown,2016-08-14,pinball,pinball,image,6,112,,
+,sinbad-progress-recap,Sinbad progress recap,2016-08-17,pinball,pinball,image,8,76,,
+,pinball-posts-from-sinbad,Pinball posts from Sinbad,2016-08-21,pinball,pinball,image,1,0,,
+,sinbad-cleaning-waxing-spraying-polishing,"Sinbad: cleaning, waxing, spraying, polishing",2016-08-28,pinball,pinball,image,4,84,,
+,sinbad-underside,Sinbad: underside,2016-08-29,pinball,pinball,image,1,12,,
+,sinbad-four-flipper-breakdown-and-more,Sinbad: four flipper breakdown and more,2016-08-30,pinball,pinball,image,6,68,,
+,sinbad-progress,Sinbad progress,2016-09-02,pinball,pinball,image,8,74,,
+,first-time-rebuilding-drop-targets,First time rebuilding drop targets,2016-09-05,pinball,pinball,image-text,8,166,,
+,sinbad-drops-completed,Sinbad drops completed,2016-09-10,pinball,pinball,image,1,92,,
+,sinbad-rebuilding-flipper-mechs,Sinbad: rebuilding flipper mechs,2016-09-10,pinball,pinball,image,1,62,,
+,sinbad-pop-stuff,Sinbad: pop stuff,2016-09-11,pinball,pinball,image,10,9,,
+,sinbad-pops-rebuilt-cab-metal-installed-playfield-in,"Sinbad: pops rebuilt, cab metal installed, playfield in",2016-09-12,pinball,pinball,image,8,95,,
+,repopulating-sinbad-progress,Repopulating Sinbad (progress),2016-09-14,pinball,pinball,image,6,8,,
+,sinbad-underside-completed,Sinbad: underside completed,2016-09-15,pinball,pinball,image,10,91,,
+,making-metal-look-great,Making metal look great,2016-09-18,pinball,pinball,image,4,70,,
+,repopulating-sinbad-and-getting-aggressive-with-the-taxi-playfield,Repopulating Sinbad and getting aggressive with the Taxi playfield,2016-09-18,pinball,pinball,image,5,62,,
+,sinbad-complete,Sinbad complete!,2016-09-19,pinball,pinball,image-text,11,545,,
+,surf-champ-drop-target-rebuild,Surf Champ drop target rebuild,2016-09-20,pinball,pinball,image,5,32,,
+,my-taxi-playfield-is-a-mess,My Taxi playfield is a mess,2016-09-21,pinball,pinball,image-text,8,600,,
+,scraping-aint-going-to-work,Scraping ain't going to work,2016-09-24,pinball,pinball,image,6,17,,
+,star-jet-bally-1963,"Star Jet, Bally (1963)",2016-09-24,pinball,pinball,image,4,24,,
+,goodbye-taxi-playfield-art,Goodbye Taxi playfield art,2016-09-25,pinball,pinball,image,8,82,,
+,taxi-wood-repairs,"Taxi, wood repairs",2016-09-26,pinball,pinball,image,6,128,,
+,sinbad-spinner-stickers,Sinbad spinner stickers,2016-09-30,pinball,pinball,image,4,66,,
+,taxi-playfield-overlay-arrives,Taxi playfield overlay arrives,2016-10-06,pinball,pinball,image,1,5,,
+,sanding-wood-patches,Sanding wood patches,2016-10-09,pinball,pinball,image,4,42,,
+,my-kids-are-getting-really-good-at-pinball,My kids are getting really good at pinball,2016-10-30,pinball,pinball,image-text,1,164,,
+,playing-pinball-not-fixing,"Playing pinball, not fixing",2016-12-16,pinball,pinball,image,4,68,,
+,space-mission-troubles,Space Mission troubles,2017-01-01,pinball,pinball,image,5,75,,
+,taxi-playfield-overlay-installed,Taxi playfield overlay installed,2017-01-09,pinball,pinball,image,4,54,,
+,space-mission-working-schematics-ftw,"Space Mission working, schematics FTW",2017-01-16,pinball,pinball,image,8,108,,
+,rearranged-the-line-up,Rearranged the line-up,2017-01-17,pinball,pinball,image,1,92,,
+,taxi-playfield-comes-home-and-the-garage-is-a-disaster,Taxi playfield comes home and the garage is a disaster,2017-01-18,pinball,pinball,image-text,2,249,,
+,battery-fix-on-funhouse,Battery fix on Funhouse,2017-01-23,pinball,pinball,image,8,70,,
+,funhouse-as-ready-as-its-going-to-be,Funhouse: as ready as it's going to be,2017-01-25,pinball,pinball,image,6,141,,
+,fun-with-funhouse-spanish-eyes-musing,"Fun with Funhouse, Spanish Eyes musing",2017-01-27,pinball,pinball,image,6,136,,
+,pinball-workspace-complete,Pinball workspace complete,2017-01-30,pinball,pinball,image,8,11,,
+,dirty-parts-need-some-love,Dirty parts need some love,2017-02-05,pinball,pinball,image,1,20,,
+,taxi-flippers-rebuilt,Taxi flippers rebuilt,2017-02-13,pinball,pinball,image,1,24,,
+,taxi-drop-targets-done,Taxi drop targets done,2017-02-16,pinball,pinball,image,4,27,,
+,taxi-very-clean-mechs,Taxi: Very clean mechs,2017-02-20,pinball,pinball,image-text,7,197,,
+,taxi-under-playfield-clean-up,Taxi: under playfield clean-up,2017-02-28,pinball,pinball,image,11,45,,
+,microswitch-nightmares,Microswitch nightmares,2017-03-01,pinball,pinball,image,4,32,,
+,new-funhouse-shooters,New Funhouse shooters,2017-03-01,pinball,pinball,image,1,35,,
+,taxi-restore-its-all-over-under-there,Taxi restore: It's all over under there,2017-03-05,pinball,pinball,image,6,93,,
+,i-dont-enjoy-polishing-metal,I don't enjoy polishing metal,2017-03-06,pinball,pinball,image,1,38,,
+,nice-looking-grill,Nice looking grill,2017-03-08,pinball,pinball,image,1,107,,
+,taxi-metals-polished-up,"Taxi metals, polished up",2017-03-10,pinball,pinball,image,1,63,,
+,just-one-more-thing,"""just one more thing""",2017-03-11,pinball,pinball,image,1,74,,
+,taxi-working-down-the-list,Taxi: working down the list,2017-03-11,pinball,pinball,image,10,138,,
+,weekend-update,Weekend update,2017-03-12,pinball,pinball,image,7,58,,
+,taxi-speaker-panel-and-interconnect-board,Taxi: speaker panel and interconnect board,2017-03-18,pinball,pinball,image,8,64,,
+,taxi-speaker-panel-mod,Taxi speaker panel mod,2017-03-19,pinball,pinball,image,1,52,,
+,taxi-rails-and-holes,Taxi: rails and holes,2017-03-25,pinball,pinball,image,1,69,,
+,finding-the-screw-holes,Finding the screw holes,2017-04-10,pinball,pinball,image,4,111,,
+,getting-back-into-taxi,Getting back into Taxi,2017-04-28,pinball,pinball,image,1,80,,
+,7-more-guides-down,7 more guides down,2017-04-29,pinball,pinball,image,1,23,,
+,taxi-moving-along,Taxi: moving along,2017-04-29,pinball,pinball,image,6,58,,
+,taxi-interconnect-board-fixed-playfield-progress,"Taxi interconnect board fixed, playfield progress",2017-04-30,pinball,pinball,image,8,77,,
+,poking-holes,Poking holes,2017-05-03,pinball,pinball,image,1,12,,
+,taxi-posts-puzzle-its-tricky,"Taxi posts puzzle, it's tricky",2017-05-03,pinball,pinball,image-text,2,288,,
+,taxi-post-puzzle-solved,Taxi post puzzle: solved!,2017-05-04,pinball,pinball,image,6,89,,
+,more-taxi-playfield-repop-progress,More taxi playfield repop progress,2017-05-08,pinball,pinball,image,10,35,,
+,cleaned-taxi-flat-plastics,Cleaned Taxi flat plastics,2017-05-09,pinball,pinball,image-text,4,195,,
+,swooning-for-taxi,Swooning for Taxi,2017-05-13,pinball,pinball,image,2,39,,
+,bam-taxi,BAM! (Taxi!),2017-05-17,pinball,pinball,image-text,10,209,,
+,taxi-before-after-pics,"Taxi, before & after pics",2017-05-17,pinball,pinball,image,20,11,,
+,em-stepper-class,EM Stepper class,2017-05-20,pinball,pinball,image,6,72,,
+,tearing-down-team-one,Tearing down Team One,2017-05-22,pinball,pinball,image,8,10,,
+,tumbling,Tumbling,2017-05-23,pinball,pinball,image-text,4,231,,
+,more-team-one-teardown,More Team One teardown,2017-05-29,pinball,pinball,image,8,44,,
+,another-rebuilt-stepper,Another rebuilt stepper,2017-05-30,pinball,pinball,image,6,77,,
+,polishing-stuff-can-be-fun,Polishing stuff can be fun,2017-05-31,pinball,pinball,image,1,40,,
+,team-one-tumbler-bounty,Team One tumbler bounty,2017-06-01,pinball,pinball,image,1,57,,
+,broken-rubber,Broken rubber?,2017-06-18,pinball,pinball,image-text,8,261,,
+,taxi-spinout-kicker-aint-kicking,Taxi spinout kicker ain’t kicking,2017-06-25,pinball,pinball,image,1,41,,
+,free-play-arcade-richardson-tx,"Free Play arcade, Richardson TX",2017-07-11,pinball,pinball,image,6,101,,
+,babysitting-the-decepticons,Babysitting the Decepticons,2017-07-19,pinball,pinball,image,6,86,,
+,roll-out,Roll out!,2017-07-30,pinball,pinball,image,10,63,,
+,shadow-bling,Shadow Bling,2017-08-10,pinball,pinball,image,6,109,,
+,dang-flipper-bats,Dang flipper bats,2017-08-13,pinball,pinball,image,8,58,,
+,tracing-team-one,Tracing Team One,2017-08-22,pinball,pinball,image,6,137,,
+,pinball-made-this-possible,Pinball made this possible,2017-10-29,pinball,pinball,image-text,8,183,,
+,getting-better-at-pinball,Getting better at pinball,2018-01-05,pinball,pinball,image,8,99,,
+,brixies-monthly-tournament,Brixie's monthly tournament,2018-01-16,pinball,pinball,image,4,123,,
+,getting-back-into-team-one,Getting back into Team One,2018-01-27,pinball,pinball,image,8,86,,
+,logan-arcade,Logan Arcade,2018-01-29,pinball,pinball,image,12,50,,
+,total-nuclear-annihilation,Total Nuclear Annihilation,2018-01-29,pinball,pinball,image,1,79,,
+,getting-tidy-and-organized-2,Getting tidy and organized,2018-02-11,pinball,pinball,image,10,134,,
+,taxi-is-back,Taxi is back!,2018-02-21,pinball,pinball,image,4,89,,
+,scrub-a-dub,Scrub-a-dub,2018-02-24,pinball,pinball,image,12,23,,
+,taxi-bell-woes,Taxi bell woes,2018-02-26,pinball,pinball,image-text,1,167,,
+,centerpoint-brewery-indianapolis,"Centerpoint Brewery, Indianapolis",2018-02-28,pinball,pinball,image,6,49,,
+,shiny-pops,Shiny pops,2018-03-02,pinball,pinball,image,4,66,,
+,star-wars-pro-comes-home,Star Wars (pro) comes home,2018-03-09,pinball,pinball,image,6,104,,
+,working-on-a-star-wars-mod,Working on a Star Wars mod,2018-04-29,pinball,pinball,image,4,120,,
+,baby-steps-m-f-mod,Baby steps (M.F. mod),2018-05-08,pinball,pinball,image,4,83,,
+,millenium-falcon-mod-making-progress,Millenium Falcon mod making progress,2018-05-21,pinball,pinball,image,10,0,,
+,pinvault-indianapolis,PinVault (Indianapolis),2018-06-05,pinball,pinball,image,16,136,,
+,millennium-falcon-mod-final,Millennium Falcon mod (final),2018-06-12,pinball,pinball,image,1,62,,
+,putting-in-pinball-work,Putting in pinball work,2018-07-28,pinball,pinball,image,10,66,,
+,team-one-vector-reconstruction-from-trace,"Team One, vector reconstruction from trace",2018-08-16,pinball,pinball,image-text,4,219,,
+,more-team-one-vectors,More Team One vectors,2018-08-17,pinball,pinball,image,1,19,,
+,vectorizing-team-one-fundamentals,Vectorizing Team One fundamentals,2018-08-21,pinball,pinball,image,4,43,,
+,updating-star-wars-code,Updating Star Wars code,2018-08-28,pinball,pinball,image,8,51,,
+,high-score-star-wars,High score: Star Wars,2018-08-29,pinball,pinball,image,1,27,yes,
+,taxi-repairs-and-upgrades,Taxi repairs and upgrades,2018-09-02,pinball,pinball,image,6,47,,
+,populated-em-playfields-are-heavy,EM playfields are heavy,2018-11-12,pinball,pinball,image,6,55,,
+,hotwiring-old-flaky-bulb-sockets,Hotwiring old flaky bulb sockets,2018-11-13,pinball,pinball,image-text,6,173,,
+,24-2,Repairing a flipper coil,2018-11-14,pinball,pinball,image-text,4,237,,
+,sinbad-baseball,Sinbad Baseball,2019-03-18,pinball,pinball,image-text,2,169,,
+,planning-a-pinball-class,Planning a pinball class,2025-03-21,pinball,pinball,image-text,1,1848,,
+,stern-dracula-pinball,Stern Dracula Pinball,2025-04-17,pinball,pinball,image,64,43,,
+,grapefruit,Grapefruit,1997-11-20,art + the-grocer,the-grocer,image-text,1,26,,
+,paintings-from-friends,Paintings from friends,2007-04-18,art + the-grocer,the-grocer,image-text,1,88,,
+,grocer-sketches,Grocer sketches,2007-06-02,art + the-grocer,the-grocer,image-text,1,10,,
+,asparagus,Asparagus,2007-06-04,art + the-grocer,the-grocer,image-text,8,67,,
+,red-onions,Red Onions,2007-06-04,art + the-grocer,the-grocer,image-text,9,33,,
+,eggplants,Eggplants,2007-06-09,art + the-grocer,the-grocer,image-text,6,51,,
+,carrots,Carrots,2007-06-10,art + the-grocer,the-grocer,image-text,9,49,,
+,radishes,Radishes,2007-06-11,art + the-grocer,the-grocer,image-text,5,26,,
+,early-watermelons,Early watermelons,2007-06-16,art + the-grocer,the-grocer,image-text,3,55,,
+,tomatoes-on-the-vine,Tomatoes on the vine,2007-06-16,art + the-grocer,the-grocer,image-text,2,13,,
+,kiwi,Kiwi,2007-06-21,art + the-grocer,the-grocer,image-text,9,69,,
+,avocados,Avocados,2007-06-22,art + the-grocer,the-grocer,image-text,5,126,,
+,cherry,Cherry,2007-06-29,art + the-grocer,the-grocer,image-text,6,78,,
+,row-of-apples,Row of Apples,2007-06-29,art + the-grocer,the-grocer,image-text,3,25,,
+,rejoice-and-the-grocer-collab,Rejoice and The Grocer collab,2007-07-05,art + the-grocer,the-grocer,image-text,7,54,,
+,the-grocer-first-works,The Grocer: first works,2007-07-10,art + the-grocer,the-grocer,image-text,10,139,,
+,horned-melon-kiwano,Horned Melon (Kiwano),2007-07-18,art + the-grocer,the-grocer,image-text,5,38,,
+,red-beet,Red Beet,2007-07-18,art + the-grocer,the-grocer,image-text,5,26,,
+,an-apple-for-big-horse,An apple for Big Horse,2007-07-24,art + the-grocer,the-grocer,image-text,7,48,,
+,nipplettos-imaginary-fruit,Nipplettos (imaginary fruit),2007-07-30,art + the-grocer,the-grocer,image-text,1,18,,
+,peabe-collab-eggplant,Peabe collab (eggplant),2007-07-30,art + the-grocer,the-grocer,image-text,5,68,,
+,the-grocer-summer-2007,The Grocer: summer 2007,2007-08-08,art + the-grocer,the-grocer,image-text,12,86,,
+,avocados-relocated,"Avocados, relocated",2007-08-13,art + the-grocer,the-grocer,image-text,1,125,,
+,grapefruit-2,Grapefruit,2007-08-13,art + the-grocer,the-grocer,image-text,10,83,,
+,mushrooms-up-high,Mushrooms up high,2007-08-22,art + the-grocer,the-grocer,image-text,5,52,,
+,trio-of-apples,Trio of apples,2007-08-22,art + the-grocer,the-grocer,image-text,2,26,,
+,stubbs-cafe-street-art-show-flyer,Stubbs Cafe - street art show flyer,2007-08-31,art + the-grocer,the-grocer,image-text,1,60,,
+,the-grocer-more-street-work,The Grocer: more street work,2007-09-04,art + the-grocer,the-grocer,image-text,13,111,,
+,ginger-and-mushroom,Ginger and Mushroom,2007-09-24,art + the-grocer,the-grocer,image-text,2,41,,
+,grocer-stickers-and-small-stuff,Grocer stickers and small stuff,2007-10-03,art + the-grocer,the-grocer,image-text,7,20,,
+,the-grocer-early-works-on-panel,The Grocer: early works on panel,2007-10-05,art + the-grocer,the-grocer,image-text,16,152,,
+,the-grocer-foursided-gallery,The Grocer @ Foursided Gallery,2007-10-05,art + the-grocer,the-grocer,image-text,1,32,,
+,soup-fixins,Soup Fixins,2008-04-18,art + the-grocer,the-grocer,image-text,9,84,,
+,for-thee-viking,For Thee Viking,2008-04-20,art + the-grocer,the-grocer,image-text,7,78,,
+,mutant-cucumber,Mutant Cucumber,2008-04-20,art + the-grocer,the-grocer,image-text,2,61,,
+,plums-at-pontiac,Plums at Pontiac,2008-04-20,art + the-grocer,the-grocer,image-text,5,33,,
+,lemon,Lemon,2008-06-03,art + the-grocer,the-grocer,image-text,5,37,,
+,zucchini-skateboard,Zucchini skateboard,2009-03-02,art + the-grocer,the-grocer,image-text,2,19,,
+,hotbox-show,HOTBOX show,2010-10-09,art + the-grocer,the-grocer,image-text,2,119,,
+,cut-watermelon,Cut Watermelon,2010-10-29,art + the-grocer,the-grocer,image-text,2,35,,
+,buddhas-hand-at-the-g40,Buddha's Hand at the G40,2011-05-16,art + the-grocer,the-grocer,image-text,6,52,,
+,the-grocer-more-works-on-panel,The Grocer: more works on panel,2013-10-26,art + the-grocer,the-grocer,image-text,14,121,,
+,red-bull-cooler,Red Bull Cooler,2014-04-18,art + the-grocer,the-grocer,image-text,5,64,,
+,brooks-golden,Brooks Golden,2014-08-12,art + the-grocer,the-grocer,image-text,6,87,,
+,orange-and-apple-on-panel,Orange and Apple on panel,2017-02-15,art + the-grocer,the-grocer,image-text,10,29,,
+,limes,Limes,2017-04-13,art + the-grocer,the-grocer,image-text,5,35,,
+,i-take-it-as-a-sign-that-i-am-truly-living,I take it as a sign that I am truly living,2020-06-25,poetry,writing,short,1,71,,
+,giving-beyond-myself,Giving Beyond Myself,2020-07-10,poetry,writing,short,0,73,,
+,the-pilgrimage-and-the-presence,The Pilgrimage & The Presence,2020-07-12,poetry,writing,short,1,89,,
+,not-now-but-soon,"Not now, but soon",2020-07-19,poetry,writing,short,0,88,,
+,the-invitation,The Invitation,2020-08-09,poetry,writing,short,1,120,,
+,keeping-watch,Keeping Watch,2021-05-23,poetry,writing,short,0,71,,
+,poem-the-celebration,The Celebration,2023-07-18,poetry,writing,short,0,36,,

@@ -1,10 +1,10 @@
 ---
 title: "Collard Greens with Ham Hocks & Beans"
 date: 2022-01-11T12:18:00
-categories: ["cooking"]
+category: "writing"
 tags: ["collard-greens", "greens", "recipe"]
 cover: "/media/2022/04/collards.jpg"
-description: "The first time I ever tried making collard greens was in 2008. The recipe and my process have evolved a lot since then, and I figured it was time to write it all out."
+excerpt: "The first time I ever tried making collard greens was in 2008. The recipe and my process have evolved a lot since then, and I figured it was time to write it all out."
 comments:
   - author: "Marialana Lenhart"
     date: 2025-06-22T08:55:20

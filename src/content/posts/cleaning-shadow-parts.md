@@ -1,7 +1,7 @@
 ---
 title: "Cleaning Shadow parts"
 date: 2016-07-10T14:39:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["cleaning", "metal", "pinball", "pinball-restoration", "shadow"]
 cover: "/media/2025/03/147208877300_1.jpg"
 ---

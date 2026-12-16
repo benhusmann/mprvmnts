@@ -1,7 +1,7 @@
 ---
 title: "First 12 tiny paintings"
 date: 2019-04-14T02:47:57
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "gouache", "landscape", "painting", "process", "tiny-landscapes", "tiny-paintings"]
 cover: "/media/2020/01/20190413_224724-scaled.jpg"
 ---

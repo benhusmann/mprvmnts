@@ -1,7 +1,7 @@
 ---
 title: "Radishes"
 date: 2007-06-11T09:27:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "painting", "paste-up", "radish", "street-art", "the-grocer"]
 cover: "/media/2025/08/2007-06JUN_radishesjpg_1478732722_o.jpg"
 ---

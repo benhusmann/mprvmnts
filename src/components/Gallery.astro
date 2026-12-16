@@ -1,0 +1,68 @@
+---
+// Image-led post (template "image"). Phone: title and text, the lead image
+// full width, then every photo as a 4-column grid of square thumbnails.
+// Desktop: title and text in a sticky left column; images run down cols
+// 4–12, landscapes full width, portraits in pairs, an odd portrait out with
+// its number beside it. Any image opens the full-screen viewer.
+import MetaLine from './MetaLine.astro';
+import { sized, srcset, fmtDate, videosOf, youtubeOf, mediaInfo, type Img, type Post } from '../lib/site';
+
+interface Props { post: Post; images: Img[] }
+const { post, images } = Astro.props;
+const d = post.data;
+const portrait = (i: Img) => i.h > i.w * 1.05;
+
+type Row = { kind: 'land' | 'pair' | 'odd'; items: { img: Img; i: number }[] };
+const rows: Row[] = [];
+for (let i = 0; i < images.length; i++) {
+  const img = images[i];
+  if (!portrait(img)) rows.push({ kind: 'land', items: [{ img, i }] });
+  else if (images[i + 1] && portrait(images[i + 1])) { rows.push({ kind: 'pair', items: [{ img, i }, { img: images[i + 1], i: i + 1 }] }); i++; }
+  else rows.push({ kind: 'odd', items: [{ img, i }] });
+}
+const sizesFor = (kind: Row['kind'], i: number) =>
+  `(min-width: 1024px) ${kind === 'land' ? 70 : kind === 'pair' ? 35 : 45}vw, ${i === 0 ? '100vw' : '25vw'}`;
+const video = videosOf(post).length + youtubeOf(post).length;
+const local = videosOf(post).map((src) => ({ src, info: mediaInfo(src) }));
+---
+<div class="wrap g12 gallery-post">
+  <aside class="g-aside">
+    <MetaLine post={post} date={fmtDate(d.date)} />
+    <h1 class="post-title">{d.title}</h1>
+    <div class="prose g-text"><slot /></div>
+    <dl class="facts">
+      <dt class="meta">Date</dt><dd>{fmtDate(d.date)}</dd>
+      <dt class="meta">Images</dt><dd>{images.length}</dd>
+      {video > 0 && <><dt class="meta">Video</dt><dd>{video}</dd></>}
+    </dl>
+  </aside>
+
+  <div class="g-flow" data-viewer-group>
+    {images.length > 1 && (
+      <p class="g-label"><span>All {images.length} photos</span><span class="meta">tap to view</span></p>
+    )}
+    {rows.map((row) => (
+      <div class:list={['g-row', row.kind]}>
+        {row.items.map(({ img, i }) => (
+          <figure class:list={['g-fig', { lead: i === 0 }]}>
+            <a href={img.src} class="vw" data-i={i} data-full={sized(img.src, 1600)} data-w={img.w} data-h={img.h} aria-label={`Open photo ${i + 1} of ${images.length}`}>
+              <img
+                src={sized(img.src, i === 0 ? 800 : 400)}
+                srcset={srcset(img.src) || undefined}
+                sizes={srcset(img.src) ? sizesFor(row.kind, i) : undefined}
+                width={img.w} height={img.h} alt={img.alt}
+                loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async"
+              />
+            </a>
+            <figcaption class="meta">{img.alt || i + 1}</figcaption>
+          </figure>
+        ))}
+      </div>
+    ))}
+    {local.map(({ src, info }) => (
+      <div class="g-video">
+        <video controls preload="none" playsinline src={src} poster={info?.poster} width={info?.w} height={info?.h}></video>
+      </div>
+    ))}
+  </div>
+</div>

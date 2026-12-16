@@ -1,7 +1,7 @@
 ---
 title: "Taxi flippers rebuilt"
 date: 2017-02-13T12:37:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["flipper-upgrade", "flippers", "pinball", "pinball-restoration", "system-11", "williams"]
 cover: "/media/2025/03/157200783720.jpg"
 ---

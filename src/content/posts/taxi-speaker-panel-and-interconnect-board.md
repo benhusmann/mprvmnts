@@ -1,7 +1,7 @@
 ---
 title: "Taxi: speaker panel and interconnect board"
 date: 2017-03-18T11:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["interconnect-board", "pinball", "speakers", "taxi"]
 cover: "/media/2025/03/158570957230_1-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Ginger and Mushroom"
 date: 2007-09-24T21:16:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "ginger", "mushroom", "painting", "paste-up", "studio", "the-grocer"]
 cover: "/media/2025/08/2007-ginger2-mushroom_1433578018_o.jpg"
 ---

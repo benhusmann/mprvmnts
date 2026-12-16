@@ -1,7 +1,7 @@
 ---
 title: "Shooter rebuild"
 date: 2016-02-20T07:53:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "shooter", "space-mission"]
 cover: "/media/2025/03/139848571960.jpg"
 ---

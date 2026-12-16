@@ -1,7 +1,7 @@
 ---
 title: "Emptying the Big Guns backbox"
 date: 2015-08-16T12:01:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/126910703715_1.jpg"
 ---

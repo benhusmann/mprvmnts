@@ -1,7 +1,7 @@
 ---
 title: "Team One tumbler bounty"
 date: 2017-06-01T16:40:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "tumbler"]
 cover: "/media/2025/02/161362007210-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Taxi, before & after pics"
 date: 2017-05-17T16:55:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["before-and-after", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/02/160808531385_8-scaled.jpg"
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Block sanding and stripe painting"
 date: 2015-09-21T10:59:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["backbox", "big-guns", "clear-coat", "custom-painting", "pinball", "pinball-restoration", "space-mission"]
 cover: "/media/2025/03/129635970955_1.jpg"
 ---

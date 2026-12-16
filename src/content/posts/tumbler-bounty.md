@@ -1,7 +1,7 @@
 ---
 title: "Tumbler bounty"
 date: 2016-03-03T15:34:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration"]
 cover: "/media/2025/03/140425965735.jpg"
 ---

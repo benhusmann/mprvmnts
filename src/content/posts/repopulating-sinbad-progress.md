@@ -1,7 +1,7 @@
 ---
 title: "Repopulating Sinbad (progress)"
 date: 2016-09-14T13:49:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150526320695_1.jpg"
 ---

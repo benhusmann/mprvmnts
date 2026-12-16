@@ -1,7 +1,7 @@
 ---
 title: "Repopulating Sinbad and getting aggressive with the Taxi playfield"
 date: 2016-09-18T13:50:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad", "taxi"]
 cover: "/media/2025/03/150620099410_1.jpg"
 ---

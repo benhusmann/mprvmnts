@@ -1,7 +1,7 @@
 ---
 title: "Tracing Team One"
 date: 2017-08-22T16:23:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "team-one"]
 cover: "/media/2025/02/164506918900_0-scaled.jpg"
 ---

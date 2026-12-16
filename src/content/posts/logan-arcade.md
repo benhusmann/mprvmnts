@@ -1,7 +1,7 @@
 ---
 title: "Logan Arcade"
 date: 2018-01-29T16:11:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["location-pinball", "pinball"]
 cover: "/media/2025/02/170294553435_2-scaled.jpg"
 ---

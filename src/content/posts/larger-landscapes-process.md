@@ -1,7 +1,7 @@
 ---
 title: "Larger landscapes (process)"
 date: 2020-01-02T19:15:59
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "landscape", "painting", "process", "wood"]
 cover: "/media/2020/01/11E50A1A-65F8-4C0C-9C6D-CBF0D8A8B787.jpg"
 ---

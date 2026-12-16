@@ -1,7 +1,8 @@
 ---
 title: "Space Mission playfield restoration complete"
 date: 2016-02-10T07:46:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["em", "pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/139117398300.jpg"
 ---

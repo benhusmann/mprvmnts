@@ -1,8 +1,10 @@
 ---
 title: "Everything Is Waiting For You (David Whyte)"
 date: 2020-07-01T12:04:53
+category: "writing"
 tags: ["changing", "clarity", "david-whyte", "everything", "insight", "poem", "poetry", "reflection"]
-description: "Like a fighter pilot who has been hunting down it’s target, circling and chasing, David’s words through the hour were the missile lock, the final poem he read flipped the safety cover off of the firing pin. Locked and loaded, ready to fire. Insight, ready for action."
+excerpt: "Like a fighter pilot who has been hunting down it’s target, circling and chasing, David’s words through the hour were the missile lock, the final poem he read flipped the safety cover off of the firing pin. Locked and loaded, ready to fire. Insight, ready for action."
+draft: true
 ---
 
 David Whyte’s writing speaks to me.

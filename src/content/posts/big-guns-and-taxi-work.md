@@ -1,7 +1,8 @@
 ---
 title: "Big Guns and Taxi work"
 date: 2015-12-08T08:18:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "lighting", "metal", "pinball", "pinball-restoration", "taxi"]
 cover: "/media/2025/03/134844490560_0.jpg"
 ---

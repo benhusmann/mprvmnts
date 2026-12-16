@@ -1,7 +1,7 @@
 ---
 title: "Baby steps (M.F. mod)"
 date: 2018-05-08T21:44:57
-categories: ["pinball"]
+category: "pinball"
 tags: ["millenium-falcon", "mod", "pinball", "star-wars"]
 cover: "/media/2020/01/173722428410_0-scaled.jpg"
 ---

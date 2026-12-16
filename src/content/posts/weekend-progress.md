@@ -1,7 +1,8 @@
 ---
 title: "Weekend Progress"
 date: 2015-09-20T10:57:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "pinball", "pinball-restoration", "space-mission", "taxi"]
 cover: "/media/2025/03/129598849467_0-scaled.jpg"
 ---

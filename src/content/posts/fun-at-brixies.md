@@ -1,7 +1,7 @@
 ---
 title: "Fun at Brixie's"
 date: 2016-06-03T14:55:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["ghostbusters", "location-pinball", "pinball", "punk", "qbert", "stargazer"]
 cover: "/media/2025/03/145384105270_2.jpg"
 ---

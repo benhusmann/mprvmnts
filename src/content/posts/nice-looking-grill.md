@@ -1,7 +1,7 @@
 ---
 title: "Nice looking grill"
 date: 2017-03-08T12:12:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball-restoration"]
 cover: "/media/2025/03/158176735815_1-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Masking for stripes"
 date: 2015-08-02T12:28:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "custom-paint", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/125729867415.jpg"
 ---

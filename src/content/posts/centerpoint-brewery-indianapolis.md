@@ -1,7 +1,7 @@
 ---
 title: "Centerpoint Brewery, Indianapolis"
 date: 2018-02-28T15:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["indianapolis", "location-pinball", "pinball"]
 cover: "/media/2025/02/171469257680_2-scaled.jpg"
 ---

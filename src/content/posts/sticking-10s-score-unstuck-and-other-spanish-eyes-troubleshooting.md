@@ -1,7 +1,8 @@
 ---
 title: "Sticking 10s score unstuck, and other Spanish Eyes troubleshooting"
 date: 2016-02-01T08:13:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["em", "pinball", "pinball-restoration", "spanish-eyes"]
 ---
 

@@ -1,61 +1,53 @@
 # Handoff: mprvmnts.com, WordPress → static Astro site
 
-Notes for picking this project up in Claude Code. Written 2026-12-15.
+Notes for picking this project up in Claude Code. Last updated 2026-12-16.
 
 ## Goal
 
-Replace Ben's WordPress site (mprvmnts.com) with a static site he can update a few times a year by writing Markdown and pushing to git. **No CMS**: Ben chose plain Markdown. Design is a placeholder: **Ben plans a full redesign later, so don't polish the current look.** Older blog archives from the same server are to be merged in later.
+Replace Ben's WordPress site (mprvmnts.com) with a static site he can update a few times a year by writing Markdown and pushing to git. **No CMS**: Ben chose plain Markdown. Older blog archives from the same server are to be merged in later.
 
-## Current state: done and tested
+## Where it stands
 
-- **Astro 7 project** (this folder). Run `npm install`, then `npm run dev` / `npm run build`. It built cleanly with all images: 932 pages in about 5 seconds.
-- **All content converted**: 424 posts in `src/content/posts/*.md`, made by `scripts/wxr-to-markdown.py` from the WordPress export (WXR) `mprvmnts.WordPress.2026-12-16.xml`. Ben has that file; it is **not** in the repo.
-  - 413 published posts. The 10 private posts and drafts have `draft: true`: they show in `npm run dev` but are never built.
-  - Posts date from 1995 to 2026. The older ones (pre-2015) came over from Tumblr earlier and are real.
-  - Categories: pinball 249, art 129 (subcategories landscape 61, the-grocer 46, obverstraction 2), music 19, poetry 10, cooking 3. 496 tags.
-  - The 18 approved comments are kept in frontmatter and shown under their posts as "Comments from the old site".
-  - The Privacy Policy page and the WordPress theme, menu and CSS items were deliberately dropped.
-- **Conversion details** (all handled by the script):
-  - Block-editor images use the full-size original, not WordPress's `-1024x768` resizes; Jetpack `i0.wp.com` CDN URLs are unwrapped.
-  - Galleries and Jetpack tiled galleries become `<div class="gallery" style="--cols:N">`.
-  - YouTube embeds become youtube-nocookie iframes, and the 6 Spotify embeds become Spotify iframes. The 2 Bandcamp players are kept as raw HTML.
-  - Two posts use `<video>` tags. The 125 MB `2025/04/IMG_9308.mov` was converted to a 19 MB H.264 `IMG_9308.mp4` (GitHub refuses files over 100 MB, and Cloudflare Pages over 25 MB). The MP4 is in the manifest and in `uploads/`; any new video over 25 MB needs the same treatment. One post has a table, converted to a Markdown table.
-  - The export contained 2 stray control characters (in a post's "do do do" quote) that break XML parsing. The script strips them.
-  - Upload URLs become `/media/YYYY/MM/file`. Links to mprvmnts.com become relative links.
-  - `media-manifest.json` lists the 1,126 upload files the posts reference.
-- **URLs match the old site**: `/slug/`, `/category/art/landscape/`, `/tag/x/`, `/page/N/`, `/rss.xml`, plus a sitemap. `public/_redirects` sends `/feed/` → `/rss.xml` and `/wp-content/uploads/*` → `/media/*`. Old `/?p=123` links are **not** redirected (query-string URLs; low priority).
+- **Phase 1, the migration: done and live.** It is on `main` at https://github.com/benhusmann/mprvmnts and deployed on Cloudflare Workers at the workers.dev address. Ben said to hold off on moving the mprvmnts.com domain and DNS.
+  - 424 posts in `src/content/posts/*.md`, converted by `scripts/wxr-to-markdown.py` from the WordPress export. Ben has that export; it is not in the repo. 10 private posts and drafts have `draft: true`.
+  - 1,126 media files in `public/media/`. The full original uploads are backed up by Ben; `uploads-audit/uploads-audit.csv` (gitignored) lists every original file.
+  - The 125 MB `2025/04/IMG_9308.mov` became a 19 MB MP4. Cloudflare's limit is 25 MB per file and GitHub's is 100 MB.
+- **Phase 2, the redesign: built, on branch `redesign`, not committed yet.** It follows `docs/design/mprvmnts-design-handoff.md` and the wireframes zip next to it. That zip's `Post-image-viewer.html` is empty, so the viewer follows the handoff text. Pushing `main` deploys, so merge only when Ben says.
 
-## Next steps, in order
+## Decisions Ben made for the redesign
 
-1. **Images.** Ben is downloading `wp-content/uploads` from the server. Run:
-   `npm run import-media -- /path/to/wp-content/uploads`
-   - This copies only the files in the manifest into `public/media/`, resizes images to 2000px on the long edge (JPEG quality 82, mozjpeg), and makes 480px WebP thumbnails in `public/thumbs/`.
-   - PNGs over 600 KB with no transparency become `.jpg`, and the posts are rewritten to match. In a test run with files pulled from the live site, that was 196 files, the total went from 1.7 GB to about 460 MB of media plus 33 MB of thumbnails, and it took about 3 minutes.
-   - The script prints any manifest files it couldn't find. When tested, all 1,126 existed.
-   - Thumbnails also regenerate on their own: `prebuild` runs `import-media` with no folder argument, which only makes missing ones.
-2. **Check that every image resolves**:
-   `grep -ohE '/media/[^)" ]+' src/content/posts/*.md | sort -u | while read p; do [ -f "public$p" ] || echo MISSING $p; done`
-3. **Look at it** with `npm run dev`, then commit and push. The repo will be about 500 MB, mostly images. That's fine for GitHub without LFS, but it's worth mentioning to Ben.
-4. **Deploy on Cloudflare Pages**: build command `npm run build`, output folder `dist`. Check the `*.pages.dev` address, then move the mprvmnts.com DNS and cancel WordPress hosting. Ben makes the DNS and hosting changes.
-5. **Old blog archives** (Ben found these on the server; format unknown).
-   - If they're WordPress exports: run `python3 scripts/wxr-to-markdown.py old.xml --source <name>`, then `import-media` with that blog's uploads folder. Watch for slug clashes, because the script appends the post id only on a clash *within one export*. Also: the manifest is merged, not replaced, and `src/data/category-paths.json` is merged too.
-   - If they're raw HTML, Tumblr or something else: write a new converter that outputs the same frontmatter format. Ask Ben whether they get their own category or a `source` label shown on the posts.
-6. **Redesign**: later, led by Ben. All the styling is in `src/styles/global.css`.
+- **Seven categories, one per post** (`category:`), in this order: 01 Art · 02 Pinball · 03 Music · 04 Projects · 05 Photography · 06 Writing · 07 The Grocer. The phone nav is two rows of four squares; the eighth is Archive. Defined in `src/data/categories.ts`.
+  - "Land" in the design handoff was renamed **Projects**.
+  - **Photography** was added. To keep eight tiles, Lists became part of Music (`category: music`, `template: list`).
+  - Old categories are gone: landscape and obverstraction went to Art, poetry and cooking to Writing.
+- **Which post goes where:** `docs/post-categories.csv`. Claude suggested, Ben approves; rows with `review=yes` still need his look. After editing the CSV, run `python3 -I scripts/apply-categories.py`. It can be run again any time.
+- **URLs:** categories at `/art/` etc., redirects from old `/category/...` and `/page/N/` addresses in `public/_redirects`. Posts kept their `/slug/` addresses.
+- **Images:** WebP at 400/800/1600px in `public/img/`, made on the Mac by `scripts/import-media.mjs` and committed. That script also makes video posters (needs ffmpeg) and `src/data/media.json` (every file's size, used for width/height and srcset).
 
-## Map of the code
+## How the redesign works
 
-- `src/content.config.ts`: the post schema (title, date, categories, tags, cover, description, draft, source, comments).
-- `src/lib/site.ts`: site settings, the `NAV` menu (art, tiny landscapes, the grocer, poetry, music, pinball, plus archive), and helpers.
-  - `getPosts()` filters out drafts in production builds.
-  - `inCategory()` includes subcategories.
-  - `coverOf()` returns the `cover` field, or else the post's first `/media/` image.
-  - `thumb()` maps `/media/x.jpg` to `/thumbs/x.jpg.webp` (the extension stays, because some posts have `x.jpg` and `x.jpeg` side by side).
-- `src/pages/`: `index` (20 posts per page), `page/[page]`, `[slug]`, `category/[...path]`, `tag/[tag]`, `archive`, `rss.xml.ts`, `404`.
-- `scripts/new-post.mjs`: `npm run new "Title" category` makes a draft post and this month's media folder.
-- `README.md`: Ben's own guide to writing posts. Keep it up to date if the workflow changes.
+- **Templates** (`template:` in front matter, or the category default): image, image-text, video, short, long, media, list. `src/components/PostPage.astro` picks the layout. README.md has the table.
+- **`src/lib/rehype-media.mjs`** reworks post HTML at build time:
+  - Images get sizes and srcset.
+  - Image runs become figures, pairs or swipe strips.
+  - The image template pulls photos out of the text into its gallery.
+  - YouTube, Spotify and Bandcamp iframes become click-to-load posters.
+  - Poems drop a bold title line that repeats the page title.
+  - Astro 7's default Markdown engine doesn't take rehype plugins, so `astro.config.mjs` uses `unified()` from `@astrojs/markdown-remark`, plus `rehype-raw` for the raw HTML in old posts.
+- **Year-end lists** keep their songs in front matter (`year`, `mix`, `entries`); `src/components/ListBody.astro` renders them. `scripts/convert-lists.py` did that conversion once and should not be run again.
+- **Home page:** Latest is the newest post. Below it, the phone feed mixes categories (`src/lib/home.ts`), and the desktop shows one band per category (`src/components/Section.astro`).
+- **Styling:** `src/styles/global.css`. The type is Inter Tight, self-hosted. Accent `#D81E05`, or `#FF5A3D` in dark mode. Dark mode follows the system setting. Grid: 12 columns from 1024px.
+
+## Next steps
+
+1. **Ben reviews** the redesign locally (`npm run dev`) and the `review=yes` rows in `docs/post-categories.csv`. Then commit on `redesign`, push, and merge to `main` to deploy.
+2. **Domain:** when Ben is ready, add mprvmnts.com to the Worker in Cloudflare, move DNS, cancel WordPress hosting. Ben does the DNS and hosting changes.
+3. **Old blog archives.** `scripts/wxr-to-markdown.py` still writes the old `categories: [...]` list and `description:`, and still merges `src/data/category-paths.json`, which no longer exists. Update it to write `category:` and `excerpt:` before importing another blog, or add the new posts to the CSV and run `apply-categories.py` afterwards. Watch for slug clashes.
+4. **The Grocer** may later link to its own site: set `href` on it in `src/data/categories.ts`.
+5. Old `/?p=123` links are not redirected (query-string URLs; low priority).
 
 ## Ben's preferences
 
 - Markdown and CSV over Word and Excel files.
 - Plain Markdown, no CMS.
-- Don't spend time on design now.
+- Commit and push only when he asks. He makes DNS and hosting changes himself.

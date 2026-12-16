@@ -1,7 +1,7 @@
 ---
 title: "Spinner woes and a stop gap solution"
 date: 2015-07-06T12:49:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "spinner", "surf-champ"]
 cover: "/media/2025/03/123430335770_1.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Cabinet repair and prime"
 date: 2015-07-04T12:45:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/123247368815_0.jpg"
 ---

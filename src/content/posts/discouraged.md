@@ -1,7 +1,8 @@
 ---
 title: "Discouraged"
 date: 2015-11-18T09:55:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["pinball-restoration"]
 ---
 

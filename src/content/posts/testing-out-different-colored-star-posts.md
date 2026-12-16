@@ -1,7 +1,7 @@
 ---
 title: "Testing out different colored star posts"
 date: 2016-02-05T16:04:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "spanish-eyes", "star-posts"]
 cover: "/media/2025/03/138778157410.jpg"
 ---

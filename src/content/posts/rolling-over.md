@@ -1,7 +1,7 @@
 ---
 title: "Rolling over"
 date: 2015-09-09T11:35:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "surf-champ"]
 cover: "/media/2025/03/128750670440.jpg"
 ---

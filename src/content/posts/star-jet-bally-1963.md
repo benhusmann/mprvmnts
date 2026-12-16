@@ -1,7 +1,7 @@
 ---
 title: "Star Jet, Bally (1963)"
 date: 2016-09-24T13:31:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["60s", "bally", "electromechanical", "pinball", "retro", "star-jet"]
 cover: "/media/2025/03/150918403540_0.jpg"
 ---

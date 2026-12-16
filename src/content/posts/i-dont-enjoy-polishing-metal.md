@@ -1,7 +1,7 @@
 ---
 title: "I don't enjoy polishing metal"
 date: 2017-03-06T12:18:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball-restoration"]
 cover: "/media/2025/03/158098965950-scaled.jpg"
 ---

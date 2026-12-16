@@ -1,7 +1,7 @@
 ---
 title: "King's Chamber"
 date: 2015-08-28T11:25:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "kings-chamber", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/127836170480.jpg"
 ---

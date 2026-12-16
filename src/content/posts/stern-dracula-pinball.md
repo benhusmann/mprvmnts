@@ -1,10 +1,10 @@
 ---
 title: "Stern Dracula Pinball"
 date: 2025-04-17T13:14:48
-categories: ["pinball"]
+category: "pinball"
 tags: ["dracula", "pinball", "stern"]
 cover: "/media/2025/04/IMG_9286.jpg"
-description: "I'm putting feelers out to see if I can trade Dracula for another Stern of a similar year. Had to take a bunch of photos and remembered just how much work we put in on this machine. It plays and looks really nice."
+excerpt: "I'm putting feelers out to see if I can trade Dracula for another Stern of a similar year. Had to take a bunch of photos and remembered just how much work we put in on this machine. It plays and looks really nice."
 ---
 
 I'm putting feelers out to see if I can trade Dracula for another Stern of a similar year. Had to take a bunch of photos and remembered just how much work we put in on this machine. It plays and looks really nice.

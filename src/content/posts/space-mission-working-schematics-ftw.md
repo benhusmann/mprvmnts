@@ -1,7 +1,7 @@
 ---
 title: "Space Mission working, schematics FTW"
 date: 2017-01-16T13:08:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["electromechanical", "pinball", "pinball-restoration", "schematics", "space-mission"]
 cover: "/media/2025/03/155992618625_1-scaled.jpg"
 ---

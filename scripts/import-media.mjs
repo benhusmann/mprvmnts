@@ -8,18 +8,22 @@
  *    resizing big images to 2000px on the long edge. Large photo PNGs (phone
  *    photos saved as PNG) become JPEGs, and posts are updated to match.
  *
- * 2) Thumbnails (runs automatically before every build):
+ * 2) Image sizes (runs automatically before every build):
  *      npm run import-media
- *    Makes a small .webp in public/thumbs/ for any image in public/media/
- *    that doesn't have one yet. Used by the home page and category grids.
+ *    Makes 400/800/1600w .webp copies in public/img/ for any image in
+ *    public/media/ that doesn't have them yet, and lists every file's size in
+ *    src/data/media.json. See makeSizes() below.
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const MEDIA = path.join(ROOT, 'public/media');
-const THUMBS = path.join(ROOT, 'public/thumbs');
+const IMGDIR = path.join(ROOT, 'public/img');
+const SIZES = [400, 800, 1600];
 const POSTS = path.join(ROOT, 'src/content/posts');
 const MAX = 2000;
 const IMG = /\.(jpe?g|png|webp|gif)$/i;
@@ -86,20 +90,62 @@ async function walk(dir) {
   return out;
 }
 
-async function makeThumbs() {
-  const files = (await walk(MEDIA)).filter((f) => IMG.test(f));
+const exec = promisify(execFile);
+const hasFfmpeg = await exec('ffmpeg', ['-version']).then(() => true, () => false);
+
+/**
+ * For every image in public/media: 400/800/1600w WebP copies in public/img/
+ * (x.jpg -> img/x.jpg-800.webp), only making ones that are missing. Writes
+ * src/data/media.json with each file's size, which the pages use for width,
+ * height and srcset. Videos get a poster frame and their duration when
+ * ffmpeg is installed (Cloudflare's build machine doesn't have it, so commit
+ * the posters).
+ */
+async function makeSizes() {
+  const files = (await walk(MEDIA)).filter((f) => !path.basename(f).startsWith('.'));
+  const data = {};
   let made = 0;
-  await pool(files, 4, async (f) => {
-    const t = path.join(THUMBS, path.relative(MEDIA, f)) + '.webp';
-    if (await exists(t)) return;
-    await fs.mkdir(path.dirname(t), { recursive: true });
-    await sharp(f, { failOn: 'none', animated: false }).rotate()
-      .resize(480, 480, { fit: 'cover', position: 'attention' }).webp({ quality: 72 }).toFile(t);
-    made++;
+  await pool(files, 6, async (f) => {
+    const rel = path.relative(MEDIA, f);
+    const key = '/media/' + rel;
+    if (IMG.test(f)) {
+      const meta = await sharp(f, { failOn: 'none' }).metadata();
+      const w = meta.width, h = meta.pageHeight ?? meta.height;
+      const entry = { w, h };
+      if (!/\.gif$/i.test(f)) {
+        entry.v = {};
+        for (const size of SIZES) {
+          const out = path.join(IMGDIR, `${rel}-${size}.webp`);
+          entry.v[size] = Math.min(size, w);
+          if (await exists(out)) continue;
+          await fs.mkdir(path.dirname(out), { recursive: true });
+          await sharp(f, { failOn: 'none' }).resize(size, null, { withoutEnlargement: true }).webp({ quality: 74 }).toFile(out);
+          made++;
+        }
+      }
+      data[key] = entry;
+    } else if (/\.(mp4|mov|m4v)$/i.test(f)) {
+      const poster = path.join(IMGDIR, `${rel}-poster.webp`);
+      const info = path.join(IMGDIR, `${rel}.json`);
+      if (hasFfmpeg && !(await exists(info))) {
+        const { stdout } = await exec('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries',
+          'stream=width,height:format=duration', '-of', 'json', f]);
+        const j = JSON.parse(stdout);
+        await fs.mkdir(path.dirname(poster), { recursive: true });
+        const { stdout: frame } = await exec('ffmpeg', ['-v', 'error', '-ss', '1', '-i', f, '-frames:v', '1', '-vf', 'scale=800:-2',
+          '-f', 'image2pipe', '-c:v', 'png', '-'], { encoding: 'buffer', maxBuffer: 64 << 20 });
+        await sharp(frame).webp({ quality: 74 }).toFile(poster);
+        await fs.writeFile(info, JSON.stringify({ w: j.streams[0].width, h: j.streams[0].height, duration: Math.round(Number(j.format.duration)) }));
+        made++;
+      }
+      if (await exists(info)) data[key] = { ...JSON.parse(await fs.readFile(info, 'utf8')), poster: '/img/' + rel + '-poster.webp' };
+    }
   });
-  console.log(`Thumbnails: ${made} new, ${files.length} images total.`);
+  const sorted = Object.fromEntries(Object.entries(data).sort(([a], [b]) => a.localeCompare(b)));
+  await fs.writeFile(path.join(ROOT, 'src/data/media.json'), JSON.stringify(sorted, null, 0).replace(/},"/g, '},\n"') + '\n');
+  console.log(`Image sizes: ${made} new files, ${Object.keys(data).length} media files listed.`);
 }
 
 const src = process.argv[2];
 if (src) await importUploads(path.resolve(src));
-await makeThumbs();
+await makeSizes();

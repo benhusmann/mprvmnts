@@ -1,7 +1,7 @@
 ---
 title: "Same Old Me"
 date: 2024-11-26T14:07:28
-categories: ["music"]
+category: "music"
 tags: ["music", "song", "songwriting"]
 cover: "/media/2024/11/Screenshot-2025-03-18-at-11.46.43-AM.png"
 ---

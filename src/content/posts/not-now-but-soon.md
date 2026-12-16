@@ -1,9 +1,10 @@
 ---
 title: "Not now, but soon"
 date: 2020-07-19T22:16:36
-categories: ["poetry"]
+category: "writing"
+template: "short"
 tags: ["peace", "personal-writing", "poem", "poetry", "process"]
-description: "Four nights ago I heard the sweet call of fantastic vision. Hope of a life well-lived and uniquely played ..."
+excerpt: "Four nights ago I heard the sweet call of fantastic vision. Hope of a life well-lived and uniquely played ..."
 ---
 
 **Not now, but soon**

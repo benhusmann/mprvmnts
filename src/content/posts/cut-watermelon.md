@@ -1,7 +1,7 @@
 ---
 title: "Cut Watermelon"
 date: 2010-10-29T20:45:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "chicago", "painting", "paste-up", "street-art", "the-grocer", "watermelon"]
 cover: "/media/2025/08/2010-single_cut-watermelon-context_5126329324_o.jpg"
 ---

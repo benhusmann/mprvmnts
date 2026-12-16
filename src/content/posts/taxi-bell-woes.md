@@ -1,7 +1,8 @@
 ---
 title: "Taxi bell woes"
 date: 2018-02-26T21:57:16
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["bell", "pinball", "repair", "taxi"]
 cover: "/media/2020/01/171335719380-scaled.jpg"
 ---

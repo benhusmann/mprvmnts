@@ -1,10 +1,11 @@
 ---
 title: "Planning a pinball class"
 date: 2025-03-21T10:02:09
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["class", "class-planning", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/glas-earth-proto.jpg"
-description: "I've been thinking a lot about putting together a pinball restoration class for 4-5 kids next school year. The other night I decided to just dictate a voice memo with all of my ideas about the class, and here are the results."
+excerpt: "I've been thinking a lot about putting together a pinball restoration class for 4-5 kids next school year. The other night I decided to just dictate a voice memo with all of my ideas about the class, and here are the results."
 ---
 
 I've been thinking a lot about putting together a pinball restoration class for 4-5 kids next school year. The idea would be to find a good restoration candidate that needs a comprehensive shop job but hopefully not much work on the playfield. The other night I decided to just dictate a voice memo with all of my ideas about the class, what we'd cover, and how it would be organized. Then I used whisper to transcribe it into text and fed it into chatGPT. I've got a long way to go, but I'm floored at how well GPT organized my thoughts into a curriculum with a few prompts.

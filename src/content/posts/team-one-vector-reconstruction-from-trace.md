@@ -1,7 +1,8 @@
 ---
 title: "Team One, vector reconstruction from trace"
 date: 2018-08-16T21:05:02
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["illustration", "process", "re-theme", "team-one"]
 cover: "/media/2020/01/177080256131_0.png"
 ---

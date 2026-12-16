@@ -1,7 +1,7 @@
 ---
 title: "Iceland painting"
 date: 2019-03-20T23:28:57
-categories: ["art", "landscape"]
+category: "art"
 tags: ["gouache", "iceland", "landscape", "mountains", "painting", "river", "wood"]
 cover: "/media/2020/01/IMG_20190401_072958_574.jpg"
 ---

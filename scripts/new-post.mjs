@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// npm run new "Post title" [category]
+// npm run new "Post title" <category>
 // Creates src/content/posts/<slug>.md and a public/media/YYYY/MM/ folder for its images.
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [title, category] = process.argv.slice(2);
-if (!title) {
-  console.log('Usage: npm run new "Post title" [category]');
+const CATS = ['art', 'pinball', 'music', 'projects', 'photography', 'writing', 'the-grocer'];
+const [title, category = 'writing'] = process.argv.slice(2);
+if (!title || !CATS.includes(category)) {
+  console.log(`Usage: npm run new "Post title" <category>\nCategories: ${CATS.join(', ')}`);
   process.exit(1);
 }
 const slug = title.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-');
@@ -23,9 +24,11 @@ fs.mkdirSync(mediaDir, { recursive: true });
 fs.writeFileSync(file, `---
 title: ${JSON.stringify(title)}
 date: ${date}
-categories: [${category ? JSON.stringify(category) : ''}]
+category: ${JSON.stringify(category)}
+# template: image        # optional: image, image-text, video, short, long, media, list
 tags: []
 # cover: /${mediaDir.replace('public/', '')}/photo.jpg
+# excerpt: Optional one-line summary for the home page and link previews
 draft: true
 ---
 

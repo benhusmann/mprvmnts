@@ -1,7 +1,7 @@
 ---
 title: "Backbox spray results"
 date: 2015-09-16T11:16:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["backbox", "big-guns", "custom-paint", "pinball", "pinball-restoration"]
 cover: "/media/2015/09/Screenshot-2025-03-06-at-12.24.38-PM.png"
 ---

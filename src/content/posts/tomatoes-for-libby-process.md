@@ -1,7 +1,7 @@
 ---
 title: "Tomatoes for Libby (process)"
 date: 2018-12-17T23:16:00
-categories: ["art"]
+category: "art"
 tags: ["acrylic", "art", "grocer", "painting", "paper", "process", "the-grocer", "tomatoes"]
 cover: "/media/2020/01/20181217_160256-scaled.jpg"
 ---

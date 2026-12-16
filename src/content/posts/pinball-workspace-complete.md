@@ -1,7 +1,7 @@
 ---
 title: "Pinball workspace complete"
 date: 2017-01-30T12:39:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["game-room", "pinball", "workshop"]
 cover: "/media/2025/03/156614331915_3-scaled.jpg"
 ---

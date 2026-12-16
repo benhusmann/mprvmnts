@@ -1,7 +1,7 @@
 ---
 title: "Painting larger, process"
 date: 2021-03-09T14:38:32
-categories: ["art", "obverstraction"]
+category: "art"
 tags: ["abstract-art", "abstraction", "acrylic", "nature", "painting", "process"]
 cover: "/media/2021/03/29A64536-BF6D-4C68-9A6F-8359DDF38827.jpg"
 ---

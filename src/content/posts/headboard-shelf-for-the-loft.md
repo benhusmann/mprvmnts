@@ -1,6 +1,7 @@
 ---
 title: "Headboard/shelf for the loft"
 date: 2018-12-27T23:19:33
+category: "projects"
 tags: ["poplar", "simple", "wordwork"]
 cover: "/media/2020/01/IMG_20181226_221424_602.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "The Grocer: summer 2007"
 date: 2007-08-08T20:58:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "chicago", "fruit", "grocer", "painting", "paste-up", "street-art", "the-grocer", "vegetables"]
 cover: "/media/2020/02/rainier-cherry-context-with-vegan-tag_662378243_o.jpg"
 ---

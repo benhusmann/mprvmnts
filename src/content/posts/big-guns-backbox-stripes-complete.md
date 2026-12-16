@@ -1,7 +1,8 @@
 ---
 title: "Big Guns backbox stripes complete"
 date: 2015-09-22T23:02:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["big-guns", "pinball", "pinball-restoration"]
 ---
 

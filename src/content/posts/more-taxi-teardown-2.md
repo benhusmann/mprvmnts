@@ -1,7 +1,7 @@
 ---
 title: "More Taxi teardown"
 date: 2015-10-25T10:27:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "taxi", "teardown"]
 cover: "/media/2015/10/131921487010-1024x1024-1.jpg"
 ---

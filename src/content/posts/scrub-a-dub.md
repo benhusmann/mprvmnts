@@ -1,7 +1,7 @@
 ---
 title: "Scrub-a-dub"
 date: 2018-02-24T21:58:54
-categories: ["pinball"]
+category: "pinball"
 tags: ["cleaning", "pinball", "repair", "team-one"]
 cover: "/media/2020/01/171271094465_0-scaled.jpg"
 ---

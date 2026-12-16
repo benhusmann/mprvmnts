@@ -1,7 +1,7 @@
 ---
 title: "Cleaning the Space Mission playfield"
 date: 2015-07-02T12:40:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "space-mission"]
 cover: "/media/2025/03/123085209650_0.jpg"
 ---

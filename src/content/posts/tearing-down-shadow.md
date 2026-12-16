@@ -1,7 +1,7 @@
 ---
 title: "Tearing down Shadow"
 date: 2015-09-14T11:15:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "shadow", "teardown"]
 cover: "/media/2025/03/129170856160_0.jpg"
 ---

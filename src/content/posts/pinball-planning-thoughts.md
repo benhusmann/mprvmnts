@@ -1,7 +1,8 @@
 ---
 title: "Pinball planning thoughts"
 date: 2016-08-11T14:23:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["pinball-restoration", "planning"]
 ---
 

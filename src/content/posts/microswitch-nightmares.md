@@ -1,7 +1,7 @@
 ---
 title: "Microswitch nightmares"
 date: 2017-03-01T12:35:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["microswitch", "pinball", "taxi"]
 cover: "/media/2025/03/157891000470_0-scaled.jpg"
 ---

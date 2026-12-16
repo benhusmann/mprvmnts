@@ -1,7 +1,7 @@
 ---
 title: "Gameroom update"
 date: 2016-04-03T15:18:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["game-room", "gameroom", "pinball"]
 cover: "/media/2025/03/142164167650.jpg"
 draft: true

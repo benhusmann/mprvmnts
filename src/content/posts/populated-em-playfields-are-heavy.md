@@ -1,7 +1,7 @@
 ---
 title: "EM playfields are heavy"
 date: 2018-11-12T18:27:42
-categories: ["pinball"]
+category: "pinball"
 tags: ["gottlieb", "pinball", "surf-champ"]
 cover: "/media/2019/02/180068184890_0-1.jpg"
 ---

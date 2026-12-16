@@ -1,7 +1,8 @@
 ---
 title: "What am I trying to achieve?"
 date: 2020-01-23T22:55:46
-categories: ["art"]
+category: "art"
+template: "long"
 tags: ["art", "journal", "painting", "process"]
 ---
 

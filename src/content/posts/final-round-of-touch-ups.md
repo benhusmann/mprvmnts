@@ -1,7 +1,7 @@
 ---
 title: "Final round of touch-ups"
 date: 2015-07-05T12:47:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/123332037075_0.jpg"
 ---

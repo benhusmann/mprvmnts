@@ -1,7 +1,7 @@
 ---
 title: "Peabe collab (eggplant)"
 date: 2007-07-30T11:37:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["art", "collab", "collaboration", "eggplant", "gallery", "painting", "peabe", "rotofugi", "the-grocer"]
 cover: "/media/2025/08/2007-collab_peabe-the-grocer-unite_967142064_o.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Sinbad progress recap"
 date: 2016-08-17T14:31:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/149244289030_3.jpg"
 ---

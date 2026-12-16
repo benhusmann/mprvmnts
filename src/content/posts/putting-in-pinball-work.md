@@ -1,7 +1,7 @@
 ---
 title: "Putting in pinball work"
 date: 2018-07-28T21:16:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["blackout", "pinball", "shadow", "sinbad", "surf-champ", "taxi"]
 cover: "/media/2020/01/176394561255_0-scaled.jpg"
 ---

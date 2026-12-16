@@ -1,7 +1,7 @@
 ---
 title: "Mount Kazbek, Georgia"
 date: 2019-11-30T18:54:04
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "georgia", "georgian-republic", "gouache", "mount-kazbek", "mountain", "painting", "paper", "tiny-landscapes"]
 cover: "/media/2020/01/IMG_4445.jpg"
 ---

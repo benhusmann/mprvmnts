@@ -1,7 +1,7 @@
 ---
 title: "The boy in the cactus"
 date: 2020-01-04T19:24:08
-categories: ["art"]
+category: "art"
 tags: ["art", "cactus", "conservatory", "desert", "drawing", "oak-park", "paper", "pen", "sketch"]
 cover: "/media/2020/01/08B2B6EA-1392-4973-A4FD-8BA2C6E78D45.jpg"
 ---

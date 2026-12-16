@@ -1,7 +1,7 @@
 ---
 title: "Funhouse: as ready as it's going to be"
 date: 2017-01-25T12:46:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["funhouse", "pinball"]
 cover: "/media/2025/03/156388261520_0.jpg"
 ---

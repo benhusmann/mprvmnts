@@ -23,15 +23,55 @@ To see it before publishing, run `npm run dev` and open http://localhost:4321. D
 ---
 title: "Rebuilding the Taxi backbox"
 date: 2026-12-20T14:00:00
-categories: ["pinball"]        # art, landscape, the-grocer, obverstraction, poetry, music, pinball, cooking
+category: "pinball"      # art, pinball, music, projects, photography, writing, the-grocer
+template: "image-text"   # optional, see below
 tags: ["taxi", "backbox"]
 cover: /media/2026/12/IMG_1234.jpg   # optional
-description: "Optional one-line summary for the home page and link previews."
+excerpt: "Optional one-line summary for the home page and link previews."
 draft: true
 ---
 ```
 
-The `cover` image is the thumbnail on the home page and category grids. Leave it out and the post's first image is used.
+`cover` is the post's picture on the home page. Leave it out and the first image is used. A post with no images still gets a proper card: its title set large, plus the first few lines.
+
+**Templates** set how a post page is laid out. Each category has a default, so add `template:` only to change it:
+
+| Template | Use it for | Default for |
+| --- | --- | --- |
+| `image` | Mostly photos, a few lines of text: a gallery with a full-screen viewer | Art, Pinball, Photography |
+| `image-text` | Photos and writing mixed together | Projects, The Grocer |
+| `long` | Essays; `##` headings become a contents list on desktop | Writing |
+| `short` | Poems: line breaks are kept exactly as written | |
+| `media` | Songs and music shares; add `bandcamp: https://…` for a Listen link | Music |
+| `video` | A post built around one YouTube video | |
+| `list` | Year-end music lists (see below) | |
+
+In image-text and long posts, two images in a row become a pair, and three or more become a strip you swipe on a phone.
+
+### Year-end lists
+
+A list keeps its songs in the header block, and the page builds the big numbers, the jump list and the players from them. Copy `src/content/posts/19-from-2025.md` and edit:
+
+```yaml
+category: "music"
+template: "list"
+year: 2026
+cover: "/media/2027/01/cover.jpg"   # square
+mix:
+  url: "https://open.spotify.com/playlist/…"
+  minutes: 110
+  genres: "folk, jazz"              # shown on the home page
+entries:
+  - num: "1"
+    title: "Song title"
+    artist: "Artist"
+    lyric: "Optional favorite line"
+    video: "https://www.youtube.com/watch?v=…"   # optional
+    note: |
+      What you think about it. Markdown links and *italics* work.
+```
+
+The intro goes in the body, under the header block.
 
 ### Things you can paste into a post
 
@@ -47,7 +87,7 @@ A grid of photos (`--cols` sets the number of columns):
 </div>
 ```
 
-A YouTube video (replace VIDEO_ID):
+A YouTube video (replace VIDEO_ID). It shows as a poster with a play button; the player loads only when tapped:
 
 ```html
 <div class="embed embed-video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="YouTube video" allowfullscreen></iframe></div>
@@ -59,7 +99,7 @@ A caption: put a line in *italics* right under an image.
 
 ## First-time setup
 
-You need Node.js 20 or newer.
+You need Node.js 22.23 or newer.
 
 ```sh
 npm install
@@ -67,16 +107,17 @@ npm run import-media -- /path/to/your/wp-content/uploads   # only if public/medi
 npm run dev
 ```
 
-`import-media` copies just the files the posts use, shrinks anything over 2000px, and turns photo-sized PNGs into JPEGs (and updates the posts to match). Run with no folder, it only makes any missing thumbnails in `public/thumbs/`, and it does that on its own before every build.
+`import-media` copies just the files the posts use, shrinks anything over 2000px, and turns photo-sized PNGs into JPEGs (and updates the posts to match). Run with no folder, it makes any missing 400/800/1600px WebP copies in `public/img/` plus a poster frame for each video, and it does that on its own before every build. Commit what it makes: Cloudflare's build machine has no ffmpeg, so it can't make the video posters.
 
-## Hosting (Cloudflare Pages)
+Videos must stay under 25 MB, Cloudflare's limit per file. Convert phone videos to MP4 first:
 
-1. Push this folder to a GitHub repo.
-2. In Cloudflare: Workers & Pages → Create → Pages → connect the repo.
-3. Build command `npm run build`, output directory `dist`.
-4. Once the `*.pages.dev` address looks right, add `mprvmnts.com` under Custom domains, then cancel the WordPress hosting.
+```sh
+ffmpeg -i IMG_1234.mov -c:v libx264 -crf 24 -maxrate 1.6M -bufsize 3.2M -r 30 -c:a aac -b:a 128k -movflags +faststart IMG_1234.mp4
+```
 
-Netlify works the same way. `public/_redirects` keeps the old `/feed/` and `/wp-content/uploads/...` links working on either host.
+## Hosting (Cloudflare)
+
+The site runs on Cloudflare Workers, connected to the GitHub repo. Every push to `main` builds (`npm run build`) and deploys (`npx wrangler deploy`, set up by `wrangler.jsonc`) on its own. The build needs the `NODE_VERSION` variable set to 24. `public/_redirects` keeps old WordPress links working: `/feed/`, `/wp-content/uploads/...`, the old `/category/...` pages and `/page/N/`.
 
 ## What's where
 
@@ -84,13 +125,17 @@ Netlify works the same way. `public/_redirects` keeps the old `/feed/` and `/wp-
 | --- | --- |
 | `src/content/posts/` | All posts, one Markdown file each |
 | `public/media/` | Images, video and audio, in WordPress's year/month folders |
-| `public/thumbs/` | Generated thumbnails (don't edit) |
-| `src/lib/site.ts` | Site name, footer links, top menu |
-| `src/styles/global.css` | All the styling; colors and fonts are at the top |
-| `src/data/category-paths.json` | Category tree (which categories sit under art) |
+| `public/img/` | Generated image sizes and video posters (don't edit) |
+| `src/data/categories.ts` | The seven categories: order, names, default templates |
+| `src/data/media.json` | Generated size of every media file (don't edit) |
+| `src/lib/site.ts` | Site name, footer links, shared helpers |
+| `src/lib/rehype-media.mjs` | Turns images, galleries and players in posts into the new layouts |
+| `src/styles/global.css` | All the styling; colors, type and grid are at the top |
+| `docs/design/` | The design handoff and wireframes |
+| `docs/post-categories.csv` | Category and template for every post; re-apply with `python3 scripts/apply-categories.py` |
 | `scripts/wxr-to-markdown.py` | The WordPress converter, kept for importing other old blogs |
 
-URLs match the old site: posts at `/slug/`, categories at `/category/art/landscape/`, tags at `/tag/gouache/`, older pages at `/page/2/`. The 18 approved comments from WordPress are kept and shown at the bottom of their posts. New posts have no comments.
+Posts keep their old addresses (`/slug/`). Categories are at `/art/`, `/pinball/` and so on, tags at `/tag/gouache/`, and every post is listed by year at `/archive/`. The 18 approved comments from WordPress are kept and shown at the bottom of their posts. New posts have no comments.
 
 ## Bringing in another old WordPress blog
 
@@ -100,4 +145,4 @@ python3 scripts/wxr-to-markdown.py old-blog.xml --source oldblog
 npm run import-media -- /path/to/old-blog/wp-content/uploads
 ```
 
-`--source` tags those posts so they can be told apart later. Check for slug clashes with existing posts before committing.
+`--source` tags those posts so they can be told apart later. Check for slug clashes with existing posts before committing. The converter still writes the old `categories: [...]` list: add the new posts to `docs/post-categories.csv` and run `python3 scripts/apply-categories.py`.

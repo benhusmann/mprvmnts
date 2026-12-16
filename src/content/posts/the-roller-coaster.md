@@ -1,10 +1,10 @@
 ---
 title: "The Roller Coaster"
 date: 2020-08-02T00:24:56
-categories: ["music", "poetry"]
+category: "music"
 tags: ["audio", "music", "roller-coaster", "rollercoaster", "song", "songwriting"]
 cover: "/media/2020/08/IMG_7628.jpg"
-description: "The Roller Coaster is the first song I've written in many years, and it's become one of my favorites to play and sing."
+excerpt: "The Roller Coaster is the first song I've written in many years, and it's become one of my favorites to play and sing."
 comments:
   - author: "Brian"
     date: 2020-08-02T20:58:14

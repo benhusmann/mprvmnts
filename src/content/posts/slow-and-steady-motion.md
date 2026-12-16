@@ -1,7 +1,7 @@
 ---
 title: "Slow and steady motion"
 date: 2015-10-08T11:07:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["flipper-rebuild", "flippers", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/130793931190.jpg"
 ---

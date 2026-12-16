@@ -1,7 +1,7 @@
 ---
 title: "Repopulating and rebuilding Spanish Eyes"
 date: 2016-03-11T15:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "spanish-eyes"]
 cover: "/media/2025/03/140896491880.jpg"
 ---

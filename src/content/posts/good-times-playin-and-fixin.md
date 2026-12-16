@@ -1,7 +1,8 @@
 ---
 title: "Good times playin and fixin"
 date: 2016-06-30T14:35:00
-categories: ["pinball"]
+category: "pinball"
+template: "long"
 tags: ["pinball"]
 ---
 

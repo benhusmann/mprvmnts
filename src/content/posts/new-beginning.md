@@ -1,7 +1,7 @@
 ---
 title: "New Beginning"
 date: 2020-02-05T23:48:31
-categories: ["art", "landscape"]
+category: "art"
 tags: ["acrylic", "art", "landscape", "painting", "process", "wip", "wood"]
 cover: "/media/2020/02/IMG_5154.jpg"
 ---

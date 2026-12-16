@@ -1,7 +1,7 @@
 ---
 title: "Taxi is back!"
 date: 2018-02-21T16:03:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "taxi"]
 cover: "/media/2025/02/171164534735_1-scaled.jpg"
 ---

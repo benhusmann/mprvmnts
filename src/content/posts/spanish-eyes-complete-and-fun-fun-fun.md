@@ -1,7 +1,7 @@
 ---
 title: "Spanish Eyes complete and fun fun fun"
 date: 2016-03-13T15:57:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["em", "middle-pop", "pinball", "pinball-restoration", "spanish-eyes", "williams"]
 cover: "/media/2025/03/140998682745.jpg"
 ---

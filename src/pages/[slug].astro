@@ -1,42 +1,30 @@
 ---
-import { render } from 'astro:content';
-import Base from '../layouts/Base.astro';
-import Meta from '../components/Meta.astro';
-import { getPosts, catRoot, excerpt, fmtDate, coverOf, type Post } from '../lib/site';
+// Every post (/<slug>/) and every category page (/<category>/) share the
+// top level, as on the old site, so one route serves both.
+import ArchivePage from '../components/ArchivePage.astro';
+import PostPage from '../components/PostPage.astro';
+import { CATEGORIES } from '../data/categories';
+import { getPosts, type Post } from '../lib/site';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return posts.map((post, i) => ({
-    params: { slug: post.id },
-    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  const postPaths = posts.map((post) => {
+    const same = posts.filter((p) => p.data.category === post.data.category);
+    const i = same.indexOf(post);
+    return { params: { slug: post.id }, props: { kind: 'post', post, newer: same[i - 1], older: same[i + 1] } };
+  });
+  const catPaths = CATEGORIES.filter((c) => !c.href).map((c) => ({
+    params: { slug: c.slug },
+    props: { kind: 'category', cat: c.slug, posts: posts.filter((p) => p.data.category === c.slug), all: posts.length },
   }));
+  return [...postPaths, ...catPaths];
 }
-interface Props { post: Post; newer?: Post; older?: Post }
-const { post, newer, older } = Astro.props;
-const { Content } = await render(post);
-const cat = post.data.categories[0] ? catRoot(post.data.categories[0]) : undefined;
+
+const props = Astro.props as
+  | { kind: 'post'; post: Post; newer?: Post; older?: Post }
+  | { kind: 'category'; cat: string; posts: Post[]; all: number };
+const cat = props.kind === 'category' ? CATEGORIES.find((c) => c.slug === props.cat)! : undefined;
 ---
-<Base title={post.data.title} description={excerpt(post)} cat={cat} image={coverOf(post)}>
-  <article>
-    <header class="post-head">
-      <Meta post={post} />
-      <h1>{post.data.title}</h1>
-    </header>
-    <div class="prose"><Content /></div>
-    {post.data.tags.length > 0 && (
-      <nav class="tags" aria-label="Tags">{post.data.tags.map((t) => <a href={`/tag/${t}/`}>{t.replace(/-/g, ' ')}</a>)}</nav>
-    )}
-    {post.data.comments.length > 0 && (
-      <section class="old-comments">
-        <h2>Comments from the old site</h2>
-        {post.data.comments.map((c) => (
-          <article><span class="meta"><strong>{c.author}</strong>, {fmtDate(c.date)}</span><p>{c.text}</p></article>
-        ))}
-      </section>
-    )}
-  </article>
-  <nav class="prevnext">
-    {older ? <a href={`/${older.id}/`}><small>Older</small>{older.data.title}</a> : <span />}
-    {newer ? <a class="next" href={`/${newer.id}/`}><small>Newer</small>{newer.data.title}</a> : <span />}
-  </nav>
-</Base>
+{props.kind === 'post'
+  ? <PostPage post={props.post} newer={props.newer} older={props.older} />
+  : <ArchivePage posts={props.posts} allCount={props.all} current={cat!.slug} title={cat!.name} heading={cat!.name} />}

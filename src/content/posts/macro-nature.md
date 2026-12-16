@@ -1,7 +1,7 @@
 ---
 title: "Macro nature"
 date: 2020-09-25T09:24:31
-categories: ["art"]
+category: "photography"
 tags: ["bones", "bug", "flowers", "fungi", "macro", "milkweed-bugs", "mushroom", "nature", "orb-weaver", "photo", "photography", "spider", "weeds"]
 cover: "/media/2020/09/FF9E6F51-F35C-43E6-B81F-D60BBDA7624B.jpg"
 ---

@@ -1,7 +1,8 @@
 ---
 title: "Schematics to the rescue!"
 date: 2015-11-19T09:34:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "pinball", "pinball-restoration", "schematics", "surf-champ"]
 cover: "/media/2025/03/133619677755_1.jpg"
 ---

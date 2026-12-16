@@ -1,7 +1,7 @@
 ---
 title: "Ayasofya"
 date: 2019-04-29T18:27:31
-categories: ["art", "landscape"]
+category: "art"
 tags: ["art", "church", "gouache", "istanbul", "landscape", "minarets", "mosque", "painting", "paper", "sunset", "tiny-landscapes", "tiny-paintings", "turkey", "urban"]
 cover: "/media/2020/01/IMG_20190428_223536_131.jpg"
 ---

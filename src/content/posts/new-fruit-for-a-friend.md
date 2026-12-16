@@ -1,7 +1,7 @@
 ---
 title: "New fruit for a friend"
 date: 2019-04-05T23:43:35
-categories: ["art"]
+category: "art"
 tags: ["acrylic", "fruit", "grocer", "painting", "paper", "paste-up", "the-grocer"]
 cover: "/media/2020/01/20190405_150640-scaled.jpg"
 ---

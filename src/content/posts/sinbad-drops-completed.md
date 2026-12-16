@@ -1,7 +1,7 @@
 ---
 title: "Sinbad drops completed"
 date: 2016-09-10T14:11:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["drop-targets", "drops", "pinball", "pinball-restoration", "sinbad"]
 cover: "/media/2025/03/150232581235.jpg"
 ---

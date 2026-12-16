@@ -1,7 +1,7 @@
 ---
 title: "Sinbad spinner stickers"
 date: 2016-09-30T13:21:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "sinbad", "spinner", "sticker"]
 cover: "/media/2025/03/151177826620_0.jpg"
 ---

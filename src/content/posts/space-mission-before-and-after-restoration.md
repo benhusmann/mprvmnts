@@ -1,7 +1,8 @@
 ---
 title: "Space Mission: Before and After Restoration"
 date: 2016-03-02T15:26:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["before-and-after", "pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/140357959422_0-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Taxi restore: It's all over under there"
 date: 2017-03-05T12:19:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "taxi", "underside"]
 cover: "/media/2025/03/158056191785_0-scaled.jpg"
 ---

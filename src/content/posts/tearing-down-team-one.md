@@ -1,7 +1,7 @@
 ---
 title: "Tearing down Team One"
 date: 2017-05-22T16:43:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "team-one"]
 cover: "/media/2025/02/160984629065_3-scaled.jpg"
 ---

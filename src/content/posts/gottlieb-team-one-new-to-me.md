@@ -1,7 +1,7 @@
 ---
 title: "Gottlieb Team One - new to me!"
 date: 2016-06-12T14:59:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["gottlieb", "pinball", "team-one", "wedge-head"]
 cover: "/media/2025/03/145857188075_2.jpg"
 ---

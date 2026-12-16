@@ -1,6 +1,7 @@
 ---
 title: "Father's Days"
 date: 2020-06-27T11:32:44
+category: "photography"
 tags: ["family", "fatherhood", "photos"]
 cover: "/media/2020/06/faters_mix_vert_2020_noLabel.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Buddha's Hand at the G40"
 date: 2011-05-16T21:02:00
-categories: ["art", "the-grocer"]
+category: "the-grocer"
 tags: ["acrylic", "art", "buddhas-hand", "g40", "painting", "paste-up", "street-art", "the-grocer"]
 cover: "/media/2025/08/2011-buddhas-hand45loving-this-detail_5724562111_o-scaled.jpg"
 ---

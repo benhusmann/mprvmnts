@@ -1,7 +1,7 @@
 ---
 title: "More block sanding on Space Mission"
 date: 2015-11-07T09:54:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/132795594410.jpg"
 ---

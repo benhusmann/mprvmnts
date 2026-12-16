@@ -1,7 +1,8 @@
 ---
 title: "Staying organized"
 date: 2016-03-15T15:55:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["organization", "pinball", "project-management"]
 cover: "/media/2025/03/141113189598.jpg"
 ---

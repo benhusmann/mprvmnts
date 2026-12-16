@@ -1,6 +1,7 @@
 ---
 title: "Workshop progess update"
 date: 2017-01-29T12:51:00
+category: "projects"
 tags: ["workshop"]
 cover: "/media/2025/03/156591067365_3-scaled.jpg"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Taxi, wood repairs"
 date: 2016-09-26T13:17:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield-repair", "taxi", "wood-repair"]
 cover: "/media/2025/03/151542079445_0.jpg"
 ---

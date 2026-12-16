@@ -1,7 +1,7 @@
 ---
 title: "Space Mission touch-ups: blue"
 date: 2015-08-30T11:31:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["pinball", "pinball-restoration", "playfield", "playfield-restoration", "space-mission"]
 cover: "/media/2025/03/128002586610.jpg"
 ---

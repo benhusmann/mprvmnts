@@ -1,7 +1,7 @@
 ---
 title: "Fun with Funhouse, Spanish Eyes musing"
 date: 2017-01-27T12:44:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["funhouse", "pinball", "spanish-eyes"]
 cover: "/media/2025/03/156443002030_2.jpg"
 ---

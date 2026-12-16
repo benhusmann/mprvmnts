@@ -1,7 +1,7 @@
 ---
 title: "Taxi interconnect board fixed, playfield progress"
 date: 2017-04-30T11:42:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["interconnect-board", "pinball", "pinball-restoration", "system-11", "taxi"]
 cover: "/media/2025/03/160178879020_3-scaled.jpg"
 ---

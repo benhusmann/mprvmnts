@@ -1,7 +1,7 @@
 ---
 title: "Another roll"
 date: 2015-11-02T10:43:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["clear-coat", "pinball", "pinball-restoration", "playfield", "playfield-restoration"]
 cover: "/media/2025/03/132407229550.jpg"
 ---

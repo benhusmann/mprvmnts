@@ -1,7 +1,7 @@
 ---
 title: "Spraying!"
 date: 2015-07-09T12:52:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["big-guns", "cabinet", "coin-door", "painting", "pinball", "pinball-restoration"]
 cover: "/media/2025/03/123705028140_0.jpg"
 ---

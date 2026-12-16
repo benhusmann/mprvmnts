@@ -1,7 +1,8 @@
 ---
 title: "Cabinet stencil disaster"
 date: 2015-07-24T12:20:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["big-guns", "cabinet", "cabinet-restoration", "custom-pain", "pinball", "pinball-restoration", "stencil"]
 cover: "/media/2025/03/124941943770_0.jpg"
 ---

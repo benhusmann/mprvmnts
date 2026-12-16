@@ -1,7 +1,8 @@
 ---
 title: "My kids are getting really good at pinball"
 date: 2016-10-30T13:25:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["pinball", "shadow"]
 cover: "/media/2025/03/152563434355_0-scaled.jpg"
 ---

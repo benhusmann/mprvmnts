@@ -1,7 +1,8 @@
 ---
 title: "EM odds and ends"
 date: 2015-12-26T08:27:00
-categories: ["pinball"]
+category: "pinball"
+template: "image-text"
 tags: ["em", "pinball", "pinball-restoration", "spinner", "surf-champ"]
 cover: "/media/2025/03/136011916755_0-scaled.jpg"
 ---

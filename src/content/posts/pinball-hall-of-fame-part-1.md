@@ -1,7 +1,7 @@
 ---
 title: "Pinball Hall of Fame (part 1)"
 date: 2016-01-08T08:05:00
-categories: ["pinball"]
+category: "pinball"
 tags: ["las-vegas", "location-pinball", "phof", "pinball", "pinball-hall-of-fame"]
 cover: "/media/2025/03/136885872835_8.jpg"
 ---
