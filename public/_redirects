@@ -1,5 +1,6 @@
 # Old WordPress URLs (Cloudflare and Netlify both read this file).
-# Exact addresses are checked before ones with *, so each old category is listed with and without its slash.
+# Each old category is listed with and without its slash. No /category/* catch-all: the live
+# service let it override these exact rules. Old category page-2 links fall through to the 404 page.
 /feed              /rss.xml        301
 /feed/             /rss.xml        301
 /wp-content/uploads/*  /media/:splat  301
@@ -23,7 +24,6 @@
 /category/cooking/              /writing/     301
 /category/uncategorized         /archive/     301
 /category/uncategorized/        /archive/     301
-/category/*                    /archive/     301
 
 # Home page pagination is gone; everything is in the archive
 /page/*            /archive/       301
