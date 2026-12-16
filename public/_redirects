@@ -1,0 +1,4 @@
+# Old WordPress URLs (Cloudflare Pages and Netlify both read this file)
+/feed              /rss.xml        301
+/feed/             /rss.xml        301
+/wp-content/uploads/*  /media/:splat  301

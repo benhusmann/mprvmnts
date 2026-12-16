@@ -1,0 +1,16 @@
+---
+import { thumb, fmtDate, coverOf, type Post } from '../lib/site';
+interface Props { posts: Post[] }
+const { posts } = Astro.props;
+---
+<ul class="grid">
+  {posts.map((p) => (
+    <li>
+      <a class="tile" href={`/${p.id}/`}>
+        {coverOf(p) ? <img src={thumb(coverOf(p))} alt="" loading="lazy" width="300" height="300" /> : <span class="noimg">{p.data.title}</span>}
+        <h2>{p.data.title}</h2>
+        <span class="meta">{fmtDate(p.data.date)}</span>
+      </a>
+    </li>
+  ))}
+</ul>

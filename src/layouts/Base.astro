@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+import { SITE, NAV, catUrl } from '../lib/site';
+
+interface Props { title?: string; description?: string; home?: boolean; cat?: string; image?: string }
+const { title, description = SITE.description, home = false, cat, image } = Astro.props;
+const pageTitle = title ? `${title} | ${SITE.title}` : `${SITE.title}: ${SITE.description}`;
+const path = Astro.url.pathname;
+const letters = 'improvements'.split('');
+const missing = new Set([0, 4, 6, 8]); // i, o, e, e
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(path, Astro.site)} />
+    <link rel="alternate" type="application/rss+xml" title={SITE.title} href="/rss.xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={title ?? SITE.title} />
+    <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+  </head>
+  <body class={home ? 'home' : undefined} data-cat={cat}>
+    <header class="site-header">
+      <div class="wrap">
+        <div>
+          <a class="wordmark" href="/" aria-label="mprvmnts, home">{letters.map((l, i) =>
+            missing.has(i) ? <span class="v" aria-hidden="true">{l}</span> : <span aria-hidden="true">{l}</span>
+          )}</a>
+          {home && <p class="tagline">{SITE.description}</p>}
+        </div>
+        <nav class="nav" aria-label="Categories">
+          {NAV.map((n) => (
+            <a href={catUrl(n.cat)} aria-current={path.startsWith(catUrl(n.cat)) ? 'page' : undefined}>{n.label}</a>
+          ))}
+          <a href="/archive/" aria-current={path.startsWith('/archive') ? 'page' : undefined}>archive</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© {new Date().getFullYear()} {SITE.author}</span>
+        {SITE.links.map((l) => <a href={l.href}>{l.label}</a>)}
+        <a href="/rss.xml">RSS</a>
+      </div>
+    </footer>
+  </body>
+</html>

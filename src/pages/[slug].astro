@@ -1,0 +1,42 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Meta from '../components/Meta.astro';
+import { getPosts, catRoot, excerpt, fmtDate, coverOf, type Post } from '../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+interface Props { post: Post; newer?: Post; older?: Post }
+const { post, newer, older } = Astro.props;
+const { Content } = await render(post);
+const cat = post.data.categories[0] ? catRoot(post.data.categories[0]) : undefined;
+---
+<Base title={post.data.title} description={excerpt(post)} cat={cat} image={coverOf(post)}>
+  <article>
+    <header class="post-head">
+      <Meta post={post} />
+      <h1>{post.data.title}</h1>
+    </header>
+    <div class="prose"><Content /></div>
+    {post.data.tags.length > 0 && (
+      <nav class="tags" aria-label="Tags">{post.data.tags.map((t) => <a href={`/tag/${t}/`}>{t.replace(/-/g, ' ')}</a>)}</nav>
+    )}
+    {post.data.comments.length > 0 && (
+      <section class="old-comments">
+        <h2>Comments from the old site</h2>
+        {post.data.comments.map((c) => (
+          <article><span class="meta"><strong>{c.author}</strong>, {fmtDate(c.date)}</span><p>{c.text}</p></article>
+        ))}
+      </section>
+    )}
+  </article>
+  <nav class="prevnext">
+    {older ? <a href={`/${older.id}/`}><small>Older</small>{older.data.title}</a> : <span />}
+    {newer ? <a class="next" href={`/${newer.id}/`}><small>Newer</small>{newer.data.title}</a> : <span />}
+  </nav>
+</Base>

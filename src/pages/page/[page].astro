@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { getPosts } from '../../lib/site';
+import { PER_PAGE } from '../index.astro';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  const pages = Math.ceil(posts.length / 20);
+  return Array.from({ length: pages - 1 }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const n = Number(Astro.params.page);
+const posts = await getPosts();
+const last = Math.ceil(posts.length / PER_PAGE);
+---
+<Base title={`Page ${n}`}>
+  <PostList posts={posts.slice((n - 1) * PER_PAGE, n * PER_PAGE)} />
+  <nav class="pager">
+    <a href={n === 2 ? '/' : `/page/${n - 1}/`}>Newer posts</a>
+    {n < last ? <a href={`/page/${n + 1}/`}>Older posts</a> : <span />}
+  </nav>
+</Base>

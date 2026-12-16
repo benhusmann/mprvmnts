@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { getPosts } from '../lib/site';
+export const PER_PAGE = 20;
+const posts = await getPosts();
+---
+<Base home>
+  <PostList posts={posts.slice(0, PER_PAGE)} />
+  {posts.length > PER_PAGE && <nav class="pager"><span /><a href="/page/2/">Older posts</a></nav>}
+</Base>

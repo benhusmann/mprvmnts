@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import { getPosts, catRoot } from '../lib/site';
+const posts = await getPosts();
+const years = new Map<number, typeof posts>();
+for (const p of posts) {
+  const y = p.data.date.getUTCFullYear();
+  years.set(y, [...(years.get(y) ?? []), p]);
+}
+const md = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Archive">
+  <h1 class="page-title">archive</h1>
+  <p class="page-sub">All {posts.length} posts, newest first.</p>
+  {[...years].map(([y, ps]) => (
+    <section class="year">
+      <h2>{y}</h2>
+      <ul>{ps.map((p) => (
+        <li data-cat={p.data.categories[0] ? catRoot(p.data.categories[0]) : undefined}>
+          <time datetime={p.data.date.toISOString()}>{md(p.data.date)}</time><a href={`/${p.id}/`}>{p.data.title}</a>
+        </li>
+      ))}</ul>
+    </section>
+  ))}
+</Base>

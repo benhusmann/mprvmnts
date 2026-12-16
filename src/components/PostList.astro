@@ -1,0 +1,20 @@
+---
+import Meta from './Meta.astro';
+import { thumb, excerpt, catRoot, coverOf, type Post } from '../lib/site';
+interface Props { posts: Post[] }
+const { posts } = Astro.props;
+---
+<ul class="list">
+  {posts.map((p) => (
+    <li data-cat={p.data.categories[0] ? catRoot(p.data.categories[0]) : undefined}>
+      <a class="entry" href={`/${p.id}/`}>
+        {coverOf(p) ? <img src={thumb(coverOf(p))} alt="" loading="lazy" width="300" height="300" /> : <span class="noimg" />}
+        <div>
+          <Meta post={p} link={false} />
+          <h2>{p.data.title}</h2>
+          <p>{excerpt(p)}</p>
+        </div>
+      </a>
+    </li>
+  ))}
+</ul>

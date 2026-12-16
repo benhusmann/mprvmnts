@@ -1,0 +1,11 @@
+{
+ "art": "art",
+ "cooking": "cooking",
+ "landscape": "art/landscape",
+ "music": "music",
+ "obverstraction": "art/obverstraction",
+ "pinball": "pinball",
+ "poetry": "poetry",
+ "the-grocer": "art/the-grocer",
+ "uncategorized": "uncategorized"
+}
