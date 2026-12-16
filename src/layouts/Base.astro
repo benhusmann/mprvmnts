@@ -64,7 +64,7 @@ const path = Astro.url.pathname;
       )}
       <nav class="toprow" aria-label="Categories">
         {CATEGORIES.map((c) => (
-          <a href={catUrl(c)} aria-current={current === c.slug ? 'page' : undefined}><span class="meta num">{catNum(c)}</span>{c.name}</a>
+          <a href={catUrl(c)} aria-current={current === c.slug ? 'page' : undefined}><span class="meta num">{catNum(c)}</span>{c.short ? <><span class="nm-long">{c.name}</span><span class="nm-short">{c.short}</span></> : c.name}</a>
         ))}
         <a href="/archive/" aria-current={current === 'all' || current === 'archive' ? 'page' : undefined}><span class="meta">→</span>Index</a>
       </nav>

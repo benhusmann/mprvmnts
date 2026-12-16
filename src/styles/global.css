@@ -110,6 +110,11 @@ a:hover { color: var(--acc); }
   .toprow a { text-decoration: none; }
   .toprow .meta { display: block; }
   .toprow [aria-current] { color: var(--acc); }
+  .toprow .nm-short { display: none; }
+}
+@media (min-width: 1024px) and (max-width: 1359px) {
+  .toprow .nm-long { display: none; }
+  .toprow .nm-short { display: inline; }
 }
 
 /* ---------- footer ---------- */
