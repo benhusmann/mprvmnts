@@ -5,3 +5,5 @@ dist/
 uploads/
 mprvmnts-site.zip
 uploads-audit/
+.trash/
+.wrangler/

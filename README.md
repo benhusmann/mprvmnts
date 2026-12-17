@@ -2,7 +2,25 @@
 
 The static version of mprvmnts.com. Every post is a Markdown file in `src/content/posts/`, every image is under `public/media/`, and [Astro](https://astro.build) turns them into plain HTML.
 
-## Writing a post
+## The editor
+
+```sh
+npm run editor
+```
+
+Opens the post editor at http://localhost:4322, with the site preview running beside it on 4321. Stop it with Ctrl+C. From there you can:
+
+- **Write a new post.** + New post asks for a title and category. New posts start hidden.
+- **Edit any post.** Title, category, layout, date, tags, summary and the text. Save with ⌘S. Year-end list songs and old comments are under *Other header fields*.
+- **Add photos and videos.** Drag them into the text, paste them, or use Photo / video. Photos are turned upright, resized to 2000px and stripped of hidden details like GPS location. Videos are converted to MP4 and stripped the same way (that needs ffmpeg). Files go in this month's `public/media/YYYY/MM/`. Choose *Make cover* on a photo to use it as the post's picture.
+- **Hide or show a post.** *Hide from site* sets `draft: true`. A hidden post's address can still be changed. Once a post is shown, its address is locked so links keep working.
+- **Delete a post.** It goes to `.trash/` (on this computer only, not in git), and the Trash button brings it back.
+- **Preview.** Shows the post as the site will, hidden posts included.
+- **Publish.** Lists what changed, then commits the posts and media and pushes them to `main`. Cloudflare rebuilds on its own. Nothing leaves your computer until you press Publish. If you're on a branch other than `main`, it pushes that branch too.
+
+The editor only answers this computer's browser, so other websites can't reach it.
+
+## Writing a post by hand
 
 ```sh
 npm run new "Rebuilding the Taxi backbox" pinball
@@ -133,6 +151,7 @@ The site runs on Cloudflare Workers, connected to the GitHub repo. Every push to
 | `src/styles/global.css` | All the styling; colors, type and grid are at the top |
 | `docs/design/` | The design handoff and wireframes |
 | `docs/post-categories.csv` | Category and template for every post; re-apply with `python3 scripts/apply-categories.py` |
+| `editor/` | The post editor (`npm run editor`): a small local server and one page |
 | `scripts/wxr-to-markdown.py` | The WordPress converter, kept for importing other old blogs |
 
 Posts keep their old addresses (`/slug/`). Categories are at `/art/`, `/pinball/` and so on, tags at `/tag/gouache/`, and every post is listed by year at `/archive/`. The 18 approved comments from WordPress are kept and shown at the bottom of their posts. New posts have no comments.
