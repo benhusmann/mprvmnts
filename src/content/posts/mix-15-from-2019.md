@@ -21,7 +21,7 @@ comments:
   - author: "Allison"
     date: 2020-01-20T06:51:45
     text: "**6. Ministry – Karen O & Danger Mouse**\nAgree re the whole being greater than the sum of its parts. Initially, this song sounds just like Tears for Fears' “Mad World” – in particular the Gary Jules cover from the *Donnie Darko* soundtrack (mixed feelings about this film but it was a brilliant musical inclusion). It quickly evaporates though, and weaves its own path. Good chill vibes. Hard to shake the T4F though!"
-  - author: "benhusmann"
+  - author: "Ben"
     date: 2020-01-22T17:48:44
     text: "I get what you're saying about the singer-songwritery lyrics, and acknowledge that this song is lyrically weak. In retrospect I wish I had chosen \"[not your lover](https://www.youtube.com/watch?v=QxNzK4vyHss),\" which is full of poetic imagery and more \"observational\" in it's take."
 year: 2019
@@ -124,6 +124,6 @@ entries:
 
 I've put together another installment of my year-end favorite song mixes - this time it's "15 songs from 2019." There are a lot of really special songs that didn't make the mix this year. I listened far and wide in 2019, but ultimately spent most of my time with several AMAZING records that came out this year (Vampire Weekend, Pavo Pavo, Tyler, The Creator, Burna Boy, Dangermouse & Karen O, Bon Iver, Leif Vollebeck).
 
-In the end, I chose these fifteen and strung them together into a one-hour mix that represents my year of music pretty well. Listen via the [Spotify version](https://open.spotify.com/user/benhusmann/playlist/0cYvmKw9LSQ0Cj5BKuaAQe?si=tq1Rv9GZRGGTVz4EktFxKA) or [Google Play version](https://play.google.com/music/playlist/AMaBXymwkOj2RGSX5hR_04b1QdhoD3dkIshlCafa-8riUGu4qUUgWKRHyk4qwiz8wHEJBSXyYA78I4OfUTn8V02a0G_2KxOkcg%3D%3D).
+In the end, I chose these fifteen and strung them together into a one-hour mix that represents my year of music pretty well. Listen via the [Spotify version](https://open.spotify.com/playlist/0cYvmKw9LSQ0Cj5BKuaAQe?si=tq1Rv9GZRGGTVz4EktFxKA) or [Google Play version](https://play.google.com/music/playlist/AMaBXymwkOj2RGSX5hR_04b1QdhoD3dkIshlCafa-8riUGu4qUUgWKRHyk4qwiz8wHEJBSXyYA78I4OfUTn8V02a0G_2KxOkcg%3D%3D).
 
 Below is the track listing, a favorite lyric from each song, and my thoughts about each song. Let me know what you think!

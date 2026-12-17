@@ -7,7 +7,6 @@ export type Post = CollectionEntry<'posts'>;
 export const SITE = {
   title: 'mprvmnts',
   description: 'thinking and making stuff',
-  author: 'Ben Husmann',
   elsewhere: [
     { label: 'Bandcamp', href: 'https://brndsil.bandcamp.com' },
   ],

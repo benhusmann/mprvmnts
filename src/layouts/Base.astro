@@ -74,7 +74,7 @@ const path = Astro.url.pathname;
     </main>
     <footer class="site-foot wrap">
       <div class="cols">
-        <p class="meta note">© {new Date().getFullYear()} {SITE.author}. Thinking and making stuff since 1995.</p>
+        <p class="meta note">Thinking and making stuff since 1995.</p>
         <div class="c1">
           <h2>Categories</h2>
           <ul>{CATEGORIES.map((c) => <li><a href={catUrl(c)}><span class="num meta">{catNum(c)}</span>&nbsp; {c.name}</a></li>)}</ul>
