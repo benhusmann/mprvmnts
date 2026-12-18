@@ -1,13 +1,14 @@
 ---
 title: "February in Chicago: Meditation, Ice Skating, Art Institute"
 date: 2020-02-15T17:11:53
-category: "photography"
+category: "writing"
 template: "image"
 tags: ["float-sixty", "headless", "ice-skating", "journal", "meditation", "mindfulness", "on-having-no-head", "sensory-deprivation-tank", "walking"]
 cover: "/media/2020/02/IMG_5255.jpg"
 excerpt: "No matter how much I fuss and fret, and renew my attempts to murder the Sovereign of the Centre by superimposing my human seven-holed features upon him, I can never succeed."
-draft: true
 ---
+
+No matter how much I fuss and fret, and renew my attempts to murder the Sovereign of the Centre by superimposing my human seven-holed features upon him, I can never succeed.
 
 ![](/media/2020/02/IMG_5208-1.jpg)
 

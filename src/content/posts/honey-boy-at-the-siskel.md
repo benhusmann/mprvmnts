@@ -3,7 +3,6 @@ title: "Honey Boy at the Siskel"
 date: 2020-02-16T17:20:26
 category: "writing"
 cover: "/media/2020/02/Screen-Shot-2020-02-18-at-11.06.54-AM.jpg"
-draft: true
 ---
 
 After a really wonderful afternoon of relaxation, meditation, journaling, and art viewing, I found myself looking for some passive entertainment. I was sitting at the Art Institute thinking about how much I had enjoyed people watching and so, rather than go see some jazz as I had planned, I walked over to the Siskel Theatre on State Street and saw Honey Boy.
