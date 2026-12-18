@@ -5,6 +5,7 @@ category: "writing"
 tags: ["goals", "journal", "meditation", "plans", "process"]
 cover: "/media/2020/01/C72E4AE3-3118-4E44-A12C-3BB2A15776C9.jpg"
 excerpt: "I've decided that I'm going to blow up my freshly created 2020 goals, and tighten them up so that this year I strive for immersive/passionate focus into just a couple of things, rather than pushing a number of larger goals forward incrementally."
+draft: true
 ---
 
 I've decided that I'm going to blow up my freshly created 2020 goals, and tighten them up so that this year I strive for immersive/passionate focus into just a couple of things, rather than pushing a number of larger goals forward incrementally.

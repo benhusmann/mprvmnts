@@ -5,6 +5,7 @@ category: "writing"
 template: "short"
 tags: ["personal-writing", "poem", "poetry", "reflection"]
 excerpt: "The lump—that deep twist in my gut. I am holding too tight, even as I let go. Scooping out my melon of a belly, emptying it of everything, including hunger."
+draft: true
 ---
 
 **Giving beyond myself**

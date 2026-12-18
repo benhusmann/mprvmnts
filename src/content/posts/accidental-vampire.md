@@ -4,6 +4,7 @@ date: 2020-09-11T14:53:58
 category: "music"
 tags: ["audio", "music", "personal-writing", "song", "songwriting", "writing"]
 cover: "/media/2020/09/cover_vamp-1.png"
+draft: true
 ---
 
 <div class="embed embed-video"><iframe src="https://www.youtube-nocookie.com/embed/HaCUJocUPPY" title="YouTube video" loading="lazy" allowfullscreen></iframe></div>

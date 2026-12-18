@@ -1,11 +1,12 @@
 ---
-title: "Self exploration day part 1, Meditation, Ice Skating, Art Institute"
+title: "February in Chicago: Meditation, Ice Skating, Art Institute"
 date: 2020-02-15T17:11:53
-category: "writing"
+category: "photography"
 template: "image"
 tags: ["float-sixty", "headless", "ice-skating", "journal", "meditation", "mindfulness", "on-having-no-head", "sensory-deprivation-tank", "walking"]
 cover: "/media/2020/02/IMG_5255.jpg"
 excerpt: "No matter how much I fuss and fret, and renew my attempts to murder the Sovereign of the Centre by superimposing my human seven-holed features upon him, I can never succeed."
+draft: true
 ---
 
 ![](/media/2020/02/IMG_5208-1.jpg)

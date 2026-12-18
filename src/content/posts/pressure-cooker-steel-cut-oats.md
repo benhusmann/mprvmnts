@@ -4,7 +4,6 @@ date: 2023-12-16T09:54:42
 category: "writing"
 template: "short"
 tags: ["pressure-cooker", "recipe", "steel-cut-oats", "unsoaked"]
-draft: true
 ---
 
 This is the way we prepare un-soaked steel cut oats in our pressure cooker. Tasty and perfectly cooked every time.
